@@ -135,9 +135,9 @@ def probe_status():
         pr = api("GET", f"/repos/{REPO}/pulls/{number}")
         print(json.dumps({"pr": number, "base": pr["base"]["ref"],
                           "mergeable_state": pr["mergeable_state"], "draft": pr["draft"]}))
-        runs = api("GET", f"/repos/{REPO}/actions/runs?event=pull_request_target&per_page=30")
+        runs = api("GET", f"/repos/{REPO}/actions/runs?event=pull_request&per_page=30")
         for run in runs["workflow_runs"]:
-            if any(p["number"] == number for p in run["pull_requests"]):
+            if run["name"] == "PR routing policy" and any(p["number"] == number for p in run["pull_requests"]):
                 print("policy", run["id"], run["status"], run["conclusion"])
         checks = api("GET", f"/repos/{REPO}/commits/{pr['head']['sha']}/check-runs")
         print("head checks:", json.dumps([{k: c.get(k) for k in ["name", "status", "conclusion"]}

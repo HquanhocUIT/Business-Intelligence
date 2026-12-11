@@ -83,7 +83,9 @@ chỉ để sửa mô tả PR. Quy tắc này áp dụng cho cả PR vào dev v�
 - Kiểm tra Row ID không rỗng/trùng/giao nhau nếu đã có file chia tập. Khi chưa có
   cả ba file, test skip; khi mới có một phần, test fail.
 - Workflow `PR routing policy`: check `PR policy` dùng **commit base** tin cậy,
-  không chạy code PR trong `pull_request_target`, không cài dependency của PR.
+  chạy bằng event `pull_request` với quyền chỉ đọc, không cài dependency của PR.
+  Dùng event này vì GitHub chặn mặc định `pull_request_target` trên các repo
+  công khai bị ảnh hưởng từ 02/12/2026; không cần mở quyền event đó để kiểm tra PR.
 - Workflow `PR format`: kiểm tra title và ba mục description từ event PR,
   không cài thư viện. Workflow dùng `pull_request`, quyền chỉ đọc và không nhận secrets.
 - `CI` là check tổng hợp, chỉ xanh nếu toàn bộ ma trận test thành công.
@@ -127,3 +129,4 @@ trước khi bật protection. Đây là bước bootstrap duy nhất; mọi tha
 
 Tham khảo cơ chế GitHub: [branch protection](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
 và [API rulesets](https://docs.github.com/en/rest/repos/rules).
+Thay đổi event: [GitHub chặn pull_request_target mặc định](https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/).

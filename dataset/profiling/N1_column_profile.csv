@@ -1,0 +1,22 @@
+﻿Column,Missing,Distinct nonblank,Max text length,Proposed source type
+Row ID,0,9994,4,INT
+Order ID,0,5009,14,TEXT
+Order Date,0,1237,10,DATE
+Ship Date,0,1334,10,DATE
+Ship Mode,0,4,14,TEXT
+Customer ID,0,793,8,TEXT
+Customer Name,0,793,22,TEXT
+Segment,0,3,11,TEXT
+Country,0,1,13,TEXT
+City,0,531,17,TEXT
+State,0,49,20,TEXT
+Postal Code,0,631,5,TEXT
+Region,0,4,7,TEXT
+Product ID,0,1862,15,TEXT
+Category,0,3,15,TEXT
+Sub-Category,0,17,11,TEXT
+Product Name,0,1850,127,TEXT
+Sales,0,5825,9,"DECIMAL(19,4)"
+Quantity,0,14,2,INT
+Discount,0,12,4,"DECIMAL(5,2)"
+Profit,0,7287,10,"DECIMAL(19,4)"

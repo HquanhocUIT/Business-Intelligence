@@ -29,7 +29,8 @@ Nếu CSV thực tế khác, ghi checksum và nguyên nhân; không sửa dữ l
 - [ ] Có ranking từ Validation; không chọn tham số bằng Test.
 - [ ] Nêu rõ Test 2017 từng được quan sát trong lần thử sơ bộ.
 - [ ] Hai người dùng Python 3.11 cùng bản vá, cài requirements trong venv và chạy chéo phần của nhau.
-- [ ] PR tính năng vào dev có `CI`, `PR policy` xanh và một approval.
+- [ ] PR có title đúng mẫu, ba mục Vấn đề/Sửa/Minh chứng có nội dung.
+- [ ] PR tính năng vào dev có `CI`, `PR policy`, `PR format` xanh; không yêu cầu approval.
 - [ ] Chỉ HquanhocUIT tạo/merge PR dev vào main; GitHub protection/ruleset đang bật.
 - [ ] README có lệnh Python thực tế; nhật ký có link file ngoài và cách ETL/restore/deploy/kết nối.
 - [ ] Ảnh từ công cụ ngoài được lưu đúng nhóm trong `evidence/`.

@@ -1,0 +1,13 @@
+﻿Metric,Expected,Actual valid rows,Status
+Total Sales Lines,9994,9994,PASS
+Total Orders,5009,5009,PASS
+Unique Customers,793,793,PASS
+Total Sales,2297200.8603,2297200.8603,PASS
+Total Profit,286397.0217,286397.0217,PASS
+Total Quantity,37873,37873,PASS
+Loss Lines,1871,1871,PASS
+Loss Rate (%),18.72,18.72,PASS
+Profit Margin (%),12.47,12.47,PASS
+Average Order Value,458.6147,458.6147,PASS
+Average Discount (%),15.62,15.62,PASS
+Product IDs with multiple mappings,32,32,PASS

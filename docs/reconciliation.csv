@@ -1,0 +1,15 @@
+scope,metric,expected_from_plan,sql_server,ssas,mdx,power_bi,excel_pivot,status,notes
+all,Total Sales Lines,9994,,,,,,pending,
+all,Total Orders,5009,,,,,,pending,
+all,Unique Customers,793,,,,,,pending,
+all,Total Sales,2297200.8603,,,,,,pending,
+all,Total Profit,286397.0217,,,,,,pending,
+all,Total Quantity,37873,,,,,,pending,
+all,Loss Lines,1871,,,,,,pending,
+all,Loss Rate,0.1872,,,,,,pending,Expected is rounded display value
+all,Profit Margin,0.1247,,,,,,pending,Expected is rounded display value
+all,Average Order Value,458.6147,,,,,,pending,
+all,Average Discount,0.1562,,,,,,pending,Expected is rounded display value
+Furniture_2017,Total Sales,,,,,,,pending,Use identical filters on every tool
+Furniture_2017,Total Profit,,,,,,,pending,Use identical filters on every tool
+Furniture_2017,Total Orders,,,,,,,pending,Use identical filters on every tool

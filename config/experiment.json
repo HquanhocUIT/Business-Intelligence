@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "source_encoding": "cp1252",
+  "source_date_format": "%m/%d/%Y",
+  "row_id_column": "Row ID",
+  "order_date_column": "Order Date",
+  "target": "IsLoss",
+  "target_rule": "Profit < 0",
+  "split_years": {
+    "train": [2014, 2015],
+    "validation": [2016],
+    "test": [2017]
+  },
+  "features_16": [
+    "Sales", "Quantity", "Discount", "Category", "Sub-Category",
+    "Product Name", "Segment", "Ship Mode", "City", "State",
+    "Postal Code", "Region", "Year", "Quarter", "Month", "Weekday"
+  ],
+  "features_15_drop": ["Weekday"],
+  "categorical_features": [
+    "Category", "Sub-Category", "Product Name", "Segment", "Ship Mode",
+    "City", "State", "Postal Code", "Region"
+  ],
+  "weekday_convention": "Monday=0, Sunday=6",
+  "feature_selection": {
+    "method": "permutation_importance",
+    "dataset": "validation",
+    "scoring": "f1",
+    "status": "Weekday removal comes from the preliminary plan; rerun and save evidence"
+  },
+  "test_previously_observed": true
+}

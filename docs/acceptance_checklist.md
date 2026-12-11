@@ -1,0 +1,39 @@
+# Checklist nghiệm thu
+
+Các số chuẩn dưới đây lấy từ kế hoạch DOCX, **chưa được xác minh lại trên CSV**.
+Nếu CSV thực tế khác, ghi checksum và nguyên nhân; không sửa dữ liệu để ép khớp.
+
+| Chỉ số | Theo kế hoạch |
+| --- | ---: |
+| Sales lines | 9994 |
+| Distinct OrderID | 5009 |
+| Distinct CustomerID | 793 |
+| Total Sales | 2297200.8603 |
+| Total Profit | 286397.0217 |
+| Total Quantity | 37873 |
+| Loss Lines | 1871 |
+| Loss Rate (hiển thị) | 18.72% |
+| Profit Margin (hiển thị) | 12.47% |
+| Average Order Value | 458.6147 |
+| Average Discount (hiển thị) | 15.62% |
+
+- [ ] Ghi nguồn tải CSV, SHA-256, encoding, số dòng/cột và khoảng năm.
+- [ ] Chốt phiên bản công cụ, schema và nguồn kết nối Power BI.
+- [ ] Full Refresh hai lượt: RowID duy nhất, số đọc = số nạp + số loại.
+- [ ] Hai lượt có cùng số dòng, tổng Sales, Profit, Quantity.
+- [ ] Restore `.bak`; deploy/process hoặc restore `.abf` trên máy người còn lại.
+- [ ] Đủ câu 01–10 trên Cube Browser, MDX, Power BI; lưu phạm vi lọc.
+- [ ] Đối chiếu SQL, SSAS, MDX, Power BI, Excel trên toàn bộ dữ liệu và Furniture năm 2017.
+- [ ] Lưu Row ID chia tập; kiểm tra không giao nhau và đúng năm.
+- [ ] Baseline + KNN 16/15 + RF 16/15 có seed, tham số, phiên bản, confusion matrix, Accuracy, Precision, Recall, F1 lớp 1.
+- [ ] Có ranking từ Validation; không chọn tham số bằng Test.
+- [ ] Nêu rõ Test 2017 từng được quan sát trong lần thử sơ bộ.
+- [ ] Hai người dùng Python 3.11 cùng bản vá, cài requirements trong venv và chạy chéo phần của nhau.
+- [ ] PR tính năng vào dev có `CI`, `PR policy` xanh và một approval.
+- [ ] Chỉ HquanhocUIT tạo/merge PR dev vào main; GitHub protection/ruleset đang bật.
+- [ ] README có lệnh Python thực tế; nhật ký có link file ngoài và cách ETL/restore/deploy/kết nối.
+- [ ] Ảnh từ công cụ ngoài được lưu đúng nhóm trong `evidence/`.
+- [ ] Báo cáo DOCX/PDF tối đa 100 trang, đủ ảnh minh chứng và backup.
+- [ ] Người nộp tự kiểm tra quyền thư mục chia sẻ theo yêu cầu môn học.
+
+Ghi số đo thực tế vào `docs/reconciliation.csv`; ô trống là chưa đo, không phải 0.

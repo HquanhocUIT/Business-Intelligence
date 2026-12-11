@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+config/local.json
+.vs/
+*.suo
+*.user
+bin/
+obj/
+*.log
+~$*
+# Keep deliverables (.pbix, .xlsx, .bak, .abf) visible; use Git LFS or shared storage.

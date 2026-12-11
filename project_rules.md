@@ -21,11 +21,11 @@ Project BI, backup và báo cáo ngoài workspace ghi link tại `docs/handover.
 - Dùng repo `HquanhocUIT/Business-Intelligence` theo luồng **feature → dev → main**.
 - `dev` là nhánh tích hợp. Nguyên tạo PR từ nhánh riêng vào `dev`, không tạo PR
   tính năng trực tiếp vào `main`. Quân cũng dùng PR vào `dev` cho phần mình làm.
-- PR vào `dev` cần `CI`, `PR policy` thành công, một approval của người khác và
+- PR vào `dev` cần `CI`, `PR policy`, `PR format` thành công, một approval của người khác và
   giải quyết các thảo luận. Có commit mới thì approval cũ bị hủy.
 - Chỉ **Quân — tài khoản `HquanhocUIT`** tạo PR `dev → main` và merge vào `main`.
   PR vào `main` chỉ nhận head `dev` từ chính repo này và tác giả `HquanhocUIT`.
-- `main` yêu cầu PR và hai check thành công kể cả với admin; không bắt approval
+- `main` yêu cầu PR và ba check thành công kể cả với admin; không bắt approval
   riêng ở bước phát hành vì Quân không thể tự approve PR do mình tạo.
 - GitHub giới hạn cập nhật `main` cho vai trò admin, hiện chỉ có `HquanhocUIT`.
   Giữ Nguyên ở quyền collaborator Write, không cấp Admin hoặc quyền bypass.
@@ -34,6 +34,12 @@ Project BI, backup và báo cáo ngoài workspace ghi link tại `docs/handover.
 - Nhánh ví dụ: `nguyen/knn`, `quan/random-forest`, `quan/feature-selection`.
 - Pull trước khi làm, commit theo thay đổi nhỏ; xem `git diff` trước khi push.
 - Tạo nhánh tính năng từ `dev`; chọn base `dev` khi mở PR và kiểm tra kết quả CI.
+- Title PR: `type(scope): mô tả ngắn` hoặc `type: mô tả ngắn`, tối đa 100 ký tự.
+  Type: `feat`, `fix`, `docs`, `test`, `ci`, `refactor`, `perf`, `build`, `chore`, `revert`.
+- Description bắt buộc có đúng ba mục theo thứ tự: `## 1. Vấn đề`,
+  `## 2. Sửa`, `## 3. Minh chứng`, mỗi mục có nội dung thật.
+  Minh chứng có thể là lệnh test và kết quả, ảnh/log, link CI hoặc kiểm tra thủ công.
+  Không để trống, chỉ ghi TODO hay giữ comment mẫu. Xem ví dụ tại `docs/git_workflow.md`.
 - Không force-push vào `main` hoặc ghi đè thay đổi người khác khi xử lý conflict.
 - Đổi dữ liệu, danh sách biến, cách chia tập hoặc requirements phải báo người còn lại.
 - Project BI/báo cáo ngoài workspace thống nhất một người sửa mỗi lần; ghi link,

@@ -110,6 +110,17 @@ CI chạy khi push mọi nhánh (kể cả trước khi mở PR) và khi cập n
 CI dùng Python 3.11 trên Windows và Ubuntu: cài requirements, `pip check`,
 biên dịch code, kiểm thử hợp đồng dữ liệu/cấu hình và smoke test môi trường ML.
 Check riêng `PR policy` kiểm tra hướng PR và tác giả PR phát hành bằng code
-ở nhánh đích. Chưa có CSV thì kiểm tra Row ID chia tập được skip rõ ràng;
+ở nhánh đích. Check `PR format` kiểm tra title dạng `type(scope): mô tả`
+hoặc `type: mô tả` (tối đa 100 ký tự) và description đủ ba mục có nội dung:
+
+```markdown
+## 1. Vấn đề
+## 2. Sửa
+## 3. Minh chứng
+```
+
+Ví dụ title: `ci(pr): kiểm tra title và description`. Template có hướng dẫn
+điền từng mục; sửa title/description sẽ chạy lại check mà không cần commit mới.
+Chưa có các file Row ID chia tập thì test tương ứng được skip rõ ràng;
 chưa kiểm chứng chất lượng mô hình hoặc số liệu Superstore thực tế.
 Chi tiết bảo vệ nhánh và cách đồng bộ sau phát hành ở `docs/git_workflow.md`.

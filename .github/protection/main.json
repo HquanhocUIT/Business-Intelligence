@@ -3,7 +3,8 @@
     "strict": true,
     "checks": [
       {"context": "CI", "app_id": 15368},
-      {"context": "PR policy", "app_id": 15368}
+      {"context": "PR policy", "app_id": 15368},
+      {"context": "PR format", "app_id": 15368}
     ]
   },
   "enforce_admins": true,

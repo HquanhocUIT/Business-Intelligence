@@ -4,19 +4,20 @@ Repo: `HquanhocUIT/Business-Intelligence`. Quân là chủ repo `HquanhocUIT`;
 Nguyên dùng tài khoản riêng với quyền collaborator Write, không dùng chung
 tài khoản chủ repo. Email không đủ để xác định username GitHub hay mời collaborator.
 
-## Phát triển và review
+## Phát triển và merge
 
 1. Lấy `dev` mới nhất, tạo nhánh `nguyen/<viec>` hoặc `quan/<viec>` từ `dev`.
 2. Chạy `python -m pip check`, `python -m unittest discover -s tests -v` bằng venv.
    Push nhánh lên GitHub cũng tự chạy CI để kiểm tra trước khi mở PR.
 3. Push nhánh tính năng và mở PR **base dev**.
-4. CI và PR policy phải xanh, người còn lại approve, giải quyết thảo luận.
-   Commit mới làm mất approval cũ. Merge vào `dev` sau khi đủ điều kiện.
+4. CI, PR policy và PR format phải xanh, nhánh cập nhật, giải quyết thảo luận.
+   Không yêu cầu review hoặc approval của người khác. Merge vào `dev` khi đủ điều kiện.
 5. Khi sẵn sàng phát hành, **HquanhocUIT** tạo PR **head dev → base main**.
    Sau khi các check xanh, chỉ HquanhocUIT thực hiện merge.
 
-`main` không đòi một approval cho PR phát hành: chủ repo là người tạo PR và
-không thể tự approve. Việc review tính năng đã được yêu cầu ở `dev`.
+Cả `dev` và `main` đều yêu cầu 0 approval; không có yêu cầu code-owner review
+hay last-push approval. Người có quyền merge có thể merge PR sau khi các điều
+kiện CI và bảo vệ nhánh được đáp ứng.
 Nguyên không được tạo PR tính năng vào `main`, kể cả khi CI Python xanh.
 Không bật tự động xóa nhánh để giữ `dev` sau khi merge.
 
@@ -28,11 +29,53 @@ git fetch origin
 git switch -c quan/sync-main origin/dev
 git merge origin/main
 git push -u origin quan/sync-main
-# Mở PR quan/sync-main -> dev, chạy CI và review như bình thường.
+# Mở PR quan/sync-main -> dev và đợi các check bắt buộc thành công.
 ```
 
 Không mở PR `main → dev` trực tiếp vì policy chỉ cho phép luồng phát triển trên.
 Chỉ đồng bộ khi có commit cần đưa về dev; không tạo PR rỗng.
+
+## Title và description của PR
+
+Title theo mẫu `type(scope): mô tả ngắn` hoặc `type: mô tả ngắn`, tối đa
+100 ký tự, một dòng. Type viết thường, chọn một trong:
+`feat`, `fix`, `docs`, `test`, `ci`, `refactor`, `perf`, `build`, `chore`, `revert`.
+Scope không bắt buộc; nếu có thì dùng chữ thường không dấu, số, `_` hoặc `-`,
+ví dụ `knn`, `data_mining`, `pr`. Có thể thêm `!` trước dấu `:` khi có thay đổi
+không tương thích. Phần mô tả nêu thay đổi cụ thể, viết tiếng Việt hoặc tiếng Anh.
+
+Ví dụ title:
+
+- `feat(knn): thêm huấn luyện với 15 biến`
+- `fix(dataset): giữ mã bưu chính ở dạng chuỗi`
+- `ci(pr): kiểm tra title và description`
+- `chore: phát hành kết quả từ dev sang main`
+
+Description dùng đúng ba heading cấp 2, theo thứ tự dưới đây. Có thể thêm
+bullet hoặc heading cấp 3 trong từng mục; mỗi mục phải có nội dung thực tế.
+
+```markdown
+## 1. Vấn đề
+PR chưa kiểm tra định dạng nên thiếu thông tin để review.
+
+## 2. Sửa
+Thêm CI kiểm tra title và ba mục description, cập nhật PR template.
+
+## 3. Minh chứng
+Đã chạy python -m unittest discover -s tests -v: các test thành công.
+Kèm link CI hoặc ảnh/log kiểm tra nếu có.
+```
+
+Mục 1 nêu tình huống/ảnh hưởng; mục 2 nêu thay đổi và kết quả sau sửa;
+mục 3 ghi lệnh kiểm tra và kết quả, link CI, ảnh/log hoặc kiểm tra thủ công.
+PR chỉ sửa docs vẫn ghi nội dung đã đọc lại và cách đối chiếu đường dẫn.
+Không để mục trống hoặc chỉ giữ comment hướng dẫn, checkbox rỗng, `TODO`,
+`TBD`, `N/A`, `...`. Không dùng heading trong code block để thay heading thật.
+
+Template nằm tại `.github/PULL_REQUEST_TEMPLATE.md`. Check `PR format` chạy
+lại khi mở PR, sửa title/description, push commit mới, mở lại hoặc chuyển sang
+ready for review. Sửa title/description rồi đợi check mới; không cần tạo commit
+chỉ để sửa mô tả PR. Quy tắc này áp dụng cho cả PR vào dev và main.
 
 ## CI kiểm tra gì
 
@@ -41,7 +84,11 @@ Chỉ đồng bộ khi có commit cần đưa về dev; không tạo PR rỗng.
 - Kiểm tra Row ID không rỗng/trùng/giao nhau nếu đã có file chia tập. Khi chưa có
   cả ba file, test skip; khi mới có một phần, test fail.
 - Workflow `PR routing policy`: check `PR policy` dùng **commit base** tin cậy,
-  không chạy code PR trong `pull_request_target`, không cài dependency của PR.
+  chạy bằng event `pull_request` với quyền chỉ đọc, không cài dependency của PR.
+  Dùng event này vì GitHub chặn mặc định `pull_request_target` trên các repo
+  công khai bị ảnh hưởng từ 02/12/2026; không cần mở quyền event đó để kiểm tra PR.
+- Workflow `PR format`: kiểm tra title và ba mục description từ event PR,
+  không cài thư viện. Workflow dùng `pull_request`, quyền chỉ đọc và không nhận secrets.
 - `CI` là check tổng hợp, chỉ xanh nếu toàn bộ ma trận test thành công.
 - Thêm kiểm thử vào `tests/` cùng code ML thực tế khi triển khai; smoke test
   synthetic hiện tại không chứng minh hiệu năng hay kết quả trên CSV Superstore.
@@ -62,8 +109,8 @@ Cần có Git, quyền admin và credential GitHub đã đăng nhập.
 
 | Nhánh | Quy tắc |
 | --- | --- |
-| dev | Bắt buộc PR, 1 approval, check `CI` và `PR policy`, nhánh cập nhật, giải quyết thảo luận |
-| main | Bắt buộc PR từ dev do HquanhocUIT tạo, check `CI` và `PR policy`, nhánh cập nhật, giải quyết thảo luận |
+| dev | Bắt buộc PR, 0 approval, check `CI`, `PR policy`, `PR format`, nhánh cập nhật, giải quyết thảo luận |
+| main | Bắt buộc PR từ dev do HquanhocUIT tạo, check `CI`, `PR policy`, `PR format`, nhánh cập nhật, giải quyết thảo luận |
 | Cả hai | Áp dụng protection cả admin; cấm force-push và xóa |
 
 Ruleset riêng `main-owner-only` chặn cập nhật main với mọi người trừ vai trò
@@ -72,8 +119,8 @@ chỉ áp dụng quy tắc cập nhật; không bỏ qua yêu cầu PR/check c�
 Không cấp Admin cho Nguyên hoặc tài khoản khác nếu muốn giữ quyền merge main
 chỉ cho chủ repo. Chủ repo vẫn có khả năng sửa setting quản trị.
 
-CODEOWNERS yêu cầu thông báo review với thay đổi CI/chính sách; không bật
-required code-owner review để tránh PR do chủ repo tạo bị kẹt tự approve.
+Không dùng CODEOWNERS để tự động yêu cầu review. Trách nhiệm từng người được
+ghi trong README và project_rules; phân công không tạo điều kiện approval khi merge.
 
 ## Khởi tạo repo trống
 
@@ -83,3 +130,4 @@ trước khi bật protection. Đây là bước bootstrap duy nhất; mọi tha
 
 Tham khảo cơ chế GitHub: [branch protection](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
 và [API rulesets](https://docs.github.com/en/rest/repos/rules).
+Thay đổi event: [GitHub chặn pull_request_target mặc định](https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/).

@@ -1,0 +1,4 @@
+﻿Split,Expected rows,Actual rows,Expected loss,Actual loss,Status
+Train,4095,4095,774,774,PASS
+Validation,2587,2587,477,477,PASS
+Test,3312,3312,620,620,PASS

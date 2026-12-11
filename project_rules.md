@@ -26,7 +26,8 @@ Project BI, backup và báo cáo ngoài workspace ghi link tại `docs/handover.
 - Chỉ **Quân — tài khoản `HquanhocUIT`** tạo PR `dev → main` và merge vào `main`.
   PR vào `main` chỉ nhận head `dev` từ chính repo này và tác giả `HquanhocUIT`.
 - `main` yêu cầu PR và ba check thành công kể cả với admin; không yêu cầu approval.
-- GitHub giới hạn cập nhật `main` cho vai trò admin, hiện chỉ có `HquanhocUIT`.
+- GitHub giới hạn cập nhật `main` cho tài khoản `HquanhocUIT` (User ID 205644525).
+  Tài khoản này được miễn riêng quy tắc chặn cập nhật; vẫn phải qua PR và đủ ba check.
   Giữ Nguyên ở quyền collaborator Write, không cấp Admin hoặc quyền bypass.
 - Cả `dev` và `main` cấm push trực tiếp, force-push và xóa nhánh. Quyền merge
   được thực thi bằng protection/ruleset trên GitHub; chi tiết ở `docs/git_workflow.md`.

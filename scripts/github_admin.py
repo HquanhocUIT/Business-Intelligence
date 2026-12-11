@@ -2,6 +2,7 @@
 
 import argparse
 import base64
+from functools import lru_cache
 import json
 from pathlib import Path
 import subprocess
@@ -12,9 +13,10 @@ REPO = "HquanhocUIT/Business-Intelligence"
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def api(method, path, payload=None):
+@lru_cache(maxsize=1)
+def github_token():
     credentials = subprocess.run(
-        ["git", "credential", "fill"],
+        ["git", "-c", f"safe.directory={ROOT.as_posix()}", "credential", "fill"],
         input="protocol=https\nhost=github.com\n\n",
         text=True, capture_output=True, check=True,
     )
@@ -22,10 +24,14 @@ def api(method, path, payload=None):
     token = fields.get("password")
     if not token:
         raise RuntimeError("Git Credential Manager did not return a GitHub credential")
+    return token
+
+
+def api(method, path, payload=None):
     request = urllib.request.Request(
         "https://api.github.com" + path,
         data=json.dumps(payload).encode() if payload is not None else None,
-        headers={"Authorization": "Bearer " + token,
+        headers={"Authorization": "Bearer " + github_token(),
                  "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
                  "Content-Type": "application/json", "User-Agent": "BI-Superstore-setup"},
         method=method,

@@ -113,11 +113,17 @@ Cần có Git, quyền admin và credential GitHub đã đăng nhập.
 | main | Bắt buộc PR từ dev do HquanhocUIT tạo, check `CI`, `PR policy`, `PR format`, nhánh cập nhật, giải quyết thảo luận |
 | Cả hai | Áp dụng protection cả admin; cấm force-push và xóa |
 
-Ruleset riêng `main-owner-only` chặn cập nhật main với mọi người trừ vai trò
-Repository Admin. Chỉ HquanhocUIT đang có vai trò này. Bypass của ruleset đó
-chỉ áp dụng quy tắc cập nhật; không bỏ qua yêu cầu PR/check của branch protection.
-Không cấp Admin cho Nguyên hoặc tài khoản khác nếu muốn giữ quyền merge main
-chỉ cho chủ repo. Chủ repo vẫn có khả năng sửa setting quản trị.
+Ruleset riêng `main-owner-only` chặn cập nhật main với mọi người trừ tài khoản
+`HquanhocUIT` (User ID 205644525), dùng `actor_type: User`, `bypass_mode: exempt`.
+Miễn áp dụng chỉ dành cho quy tắc `update` trong ruleset này; không bỏ qua
+yêu cầu PR/check của branch protection. Chủ repo có thể merge bình thường khi
+các điều kiện đó đã đạt, không cần chọn bypass toàn bộ yêu cầu trong giao diện.
+Không cấp Admin hay quyền sửa ruleset cho cộng tác viên nếu muốn giữ cấu hình này.
+Chủ repo vẫn có khả năng sửa setting quản trị.
+
+Nếu tất cả check đã xanh nhưng hiện `Cannot update this protected ref`, kiểm tra
+ruleset này đang miễn đúng User ID của chủ repo, thay vì chỉ cấp bypass `always`
+cho vai trò admin. Không tắt các check để giải quyết lỗi quyền cập nhật.
 
 Không dùng CODEOWNERS để tự động yêu cầu review. Trách nhiệm từng người được
 ghi trong README và project_rules; phân công không tạo điều kiện approval khi merge.

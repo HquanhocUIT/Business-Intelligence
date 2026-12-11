@@ -65,13 +65,13 @@ def configure():
     user = api("GET", "/user")
     if user["login"].lower() != "hquanhocuit":
         raise RuntimeError("Only the repository owner should apply this configuration")
-    # Branch protection has NO admin bypass: both CI checks and a PR are required.
+    # Branch protection has NO admin bypass: all required checks and a PR remain mandatory.
     for branch in ["dev", "main"]:
         payload = json.loads((ROOT / f".github/protection/{branch}.json").read_text())
         api("PUT", f"/repos/{REPO}/branches/{branch}/protection", payload)
         print(f"Configured required PR/checks on {branch}")
-    # This separate ruleset restricts updates/merges to main to the admin role.
-    # Its admin bypass applies ONLY to the update rule, never the protection above.
+    # Exempt only the named owner from this separate main-update restriction.
+    # Exemption never applies to the PR/check requirements in branch protection.
     payload = json.loads((ROOT / ".github/protection/main-owner.json").read_text())
     existing = api("GET", f"/repos/{REPO}/rulesets")
     matches = [rule for rule in existing if rule["name"] == payload["name"]]
@@ -79,7 +79,7 @@ def configure():
         api("PUT", f"/repos/{REPO}/rulesets/{matches[0]['id']}", payload)
     else:
         api("POST", f"/repos/{REPO}/rulesets", payload)
-    print("Restricted main updates to repository admin (currently HquanhocUIT only)")
+    print("Restricted main updates to HquanhocUIT; required PR/checks still apply")
     api("PATCH", f"/repos/{REPO}", {"default_branch": "main",
         "delete_branch_on_merge": False, "allow_auto_merge": False})
 

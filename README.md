@@ -1,126 +1,133 @@
-# BI Superstore — Nguyên & Quân
+# Superstore Retail Analytics
 
-Workspace VS Code tập trung vào dữ liệu và Data Mining bằng Python 3.11.
-SSIS, SSAS, MDX, Power BI, Excel và báo cáo làm bằng công cụ bên ngoài;
-chụp minh chứng rồi lưu vào `evidence/` theo từng phần.
+**Sales performance, profitability, and loss-risk analysis**
 
-## Cây thư mục
+A two-person academic case study investigating where retail revenue translates into profit, which sales lines incur losses, and how reporting can support a review of discount policies. The planned solution connects business questions and shared KPI definitions with a SQL Server data warehouse, BI reporting, and Python classification models.
+
+**Status: In development.** The repository currently provides the project structure, experiment configuration, collaboration standards, and automated quality checks. Warehouse scripts, dashboards, trained models, and business findings are pending implementation and evidence.
+
+[Business questions](#business-questions-and-decision-context) · [Architecture](#planned-architecture) · [Dataset](#dataset-and-analytical-grain) · [Getting started](#getting-started) · [Team](#team-and-ownership)
+
+## Business questions and decision context
+
+Revenue alone does not explain profitability. This project examines performance across time, products, customer segments, geography, shipping methods, and discount bands. The intended audience is retail managers reviewing sales performance and potentially unprofitable transactions.
+
+| Business question | Measures and analytical context | Intended decision support |
+| --- | --- | --- |
+| When are sales and profit strongest? | Sales by YearMonth; profit by YearQuarter | Compare seasonal performance and planning periods |
+| Which categories warrant further investigation? | Sales, profit margin, loss rate, and sales-line count by category/subcategory | Prioritize product groups for margin review |
+| How do losses vary with discounts? | Loss rate and volume by discount band; profit within Furniture | Identify discount bands for policy review |
+| How does performance differ across customer segments and regions? | Profit by segment; margin by region; loss lines by state | Compare the contribution and risk profile of business segments |
+| Which shipping methods serve the most orders? | Distinct Order ID by Ship Mode | Describe the order fulfillment mix |
+
+These questions define the analysis scope, rather than completed findings. Discount-related comparisons will describe associations; they will not establish a causal effect of discounting on profit.
+
+The business analysis approach follows **question → KPI definition → dimensions and filters → evidence → recommendation**. The [project rules](project_rules.md) define the ten reporting questions, while the [acceptance checklist](docs/acceptance_checklist.md) records what must be demonstrated before delivery.
+
+## Planned architecture
+
+```mermaid
+flowchart LR
+    A[Sample Superstore CSV] --> B[SSIS: staging and full refresh]
+    B --> C[SQL Server: star schema]
+    C --> D[SSAS Multidimensional and MDX]
+    C --> E[Power BI reporting]
+    D --> F[Excel Pivot analysis]
+    A --> G[Python: shared features and temporal splits]
+    G --> H[Baseline, KNN and Random Forest]
+```
+
+The warehouse will use one `FactSales` table and six dimensions: Date, Product, Customer, Geography, Ship Mode, and Discount. SQL Server, SSAS, MDX, Power BI, and Excel results will be reconciled under identical filters. The final Power BI connection source is subject to course requirements.
+
+| Workstream | Scope | Current state |
+| --- | --- | --- |
+| Business analysis | Reporting questions, KPI definitions, ownership, acceptance criteria | Documented |
+| Data engineering and BI | Profiling, dimensional modeling, SSIS, SSAS, MDX, Power BI, Excel | Planned; implementation evidence pending |
+| Data analysis and modeling | Shared features, temporal evaluation, baseline, KNN/RF comparison | Experiment configuration defined; training code and results pending |
+| Reproducibility and collaboration | Python version, pinned dependencies, CI, PR standards, protected branches | Established; see [Git workflow](docs/git_workflow.md) |
+
+## Dataset and analytical grain
+
+The project uses the Sample Superstore retail dataset. The following descriptive snapshot was checked against the local source CSV:
+
+| Attribute | Value |
+| --- | --- |
+| Sales lines | 9,994 |
+| Source columns | 21 |
+| Distinct orders | 5,009 |
+| Distinct customers | 793 |
+| Order date range | 2014-01-03 to 2017-12-30 |
+| Analytical grain | One sales line within an order |
+
+`Row ID` identifies a sales line; `Order ID` can appear on multiple lines. Order counts therefore use distinct Order IDs. Postal codes and business identifiers remain strings. The original CSV is preserved unchanged, read with `cp1252` encoding, and dates are parsed as `MM/dd/yyyy`.
+
+The source CSV is supplied separately and is not currently versioned in this repository. Place the agreed file at `dataset/raw/Superstore.csv`. Its SHA-256 is `58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97` for the snapshot above. This file-level check does not replace profiling or reconciliation of the eventual warehouse and reports.
+
+## Shared KPI definitions
+
+| KPI | Definition |
+| --- | --- |
+| Total Sales / Total Profit | Sum of Sales / sum of Profit |
+| Total Orders | Distinct count of Order ID |
+| Profit Margin | Total Profit / Total Sales |
+| Loss Lines | Number of sales lines with Profit < 0 |
+| Loss Rate | Loss Lines / Total Sales Lines |
+| Average Order Value | Total Sales / Total Orders |
+
+Ratios are calculated from aggregated values within the selected filter context. A zero denominator returns a blank result. Cross-tool reconciliation uses four decimal places for monetary values and two decimal places for displayed percentages. Definitions and additional measures are maintained in [project_rules.md](project_rules.md); measured results belong in [the reconciliation table](docs/reconciliation.csv).
+
+## Planned loss-risk classification
+
+The modeling task is to classify whether an individual sales line is likely to incur a loss at order time: `IsLoss = 1` when `Profit < 0`.
+
+- **Comparison:** majority-class baseline, KNN, and Random Forest, with 16-feature and 15-feature variants.
+- **Temporal split:** train on 2014–2015, validate on 2016, and test on 2017. Both models share the same Row IDs.
+- **Leakage control:** exclude Profit, the target, identifiers, customer names, and actual shipping dates from the inputs. Fit preprocessing on training data during model selection.
+- **Feature selection:** permutation importance on validation data, scored by F1 for the loss class. The preliminary 15-feature configuration removes Weekday and requires supporting experiment evidence.
+- **Evaluation:** confusion matrix, Accuracy, Precision, Recall, and F1 for the loss class; save parameters, seed, dependency versions, and input-data identity for each run.
+
+The configuration is recorded in [config/experiment.json](config/experiment.json). Sales is included under the assumption that its post-discount value is available at order time. The 2017 test set was viewed during preliminary exploration; the final report must disclose that limitation. No final model-performance claims are made at this stage.
+
+## Repository guide
 
 ```text
-BI_Superstore/
-├── dataset/                       # Dữ liệu chung của cả hai
-│   ├── raw/                       # CSV gốc, giữ nguyên
-│   ├── processed/                 # Dữ liệu đã làm sạch
-│   ├── features/                  # Dữ liệu/danh sách biến 16 và 15 biến
-│   ├── splits/                    # Row ID train/validation/test chung
-│   ├── dictionary/                # Ý nghĩa cột, quy tắc xử lý
-│   ├── profiling/                 # Kết quả kiểm tra dữ liệu
-│   └── quality_logs/              # Dòng lỗi và lý do
-├── data_mining/                    # Code Python trong VS Code
-│   ├── src/
-│   │   ├── common/                # Đọc dữ liệu, preprocess, metrics chung
-│   │   ├── baseline/              # Dự đoán lớp phổ biến
-│   │   ├── feature_selection/     # Quân: chọn biến
-│   │   ├── knn/                   # Nguyên: KNN 16/15 biến
-│   │   └── random_forest/         # Quân: RF 16/15 biến
-│   ├── notebooks/                # Thăm dò nếu cần
-│   ├── models/                   # Mô hình đã lưu
-│   ├── results/
-│   │   ├── baseline/
-│   │   ├── feature_selection/
-│   │   ├── knn/
-│   │   └── random_forest/
-│   └── requirements.txt          # Dẫn về requirements gốc
-├── evidence/                      # Minh chứng từ công cụ bên ngoài
-│   ├── ssis/
-│   ├── ssas/
-│   ├── mdx/
-│   ├── power_bi/
-│   ├── excel_pivot/
-│   ├── report/
-│   └── videos/                   # Tùy chọn
-├── config/
-│   └── experiment.json           # Seed, chia tập, bộ biến
-├── docs/                         # Kế hoạch gốc, bàn giao, bảng đối chiếu
-├── .github/                      # CI, PR template và cấu hình bảo vệ nhánh
-├── scripts/                      # Kiểm tra hướng PR, công cụ quản trị GitHub
-├── tests/                        # Kiểm thử cấu hình, môi trường ML, PR policy
-├── requirements.txt              # Phiên bản thư viện chung
-├── .python-version               # 3.11
-├── project_rules.md
-└── README.md
+dataset/        Raw and processed data, features, split Row IDs, profiling, and quality logs
+data_mining/    Shared Python code, baseline, feature selection, KNN/RF, models, and results
+evidence/       Screenshots and demonstrations from SSIS, SSAS, MDX, Power BI, and Excel
+config/         Shared experiment configuration
+docs/           Project plan, acceptance criteria, handover records, and reconciliation
+scripts/        PR validation and repository administration
+tests/          Configuration, dependency, ML runtime, and PR validation tests
+.github/        CI workflows, PR template, code ownership, and branch protection definitions
 ```
 
-Thư mục trống có `.gitkeep` để giữ cấu trúc khi đưa lên Git.
+BI work is performed in its respective desktop applications. Original projects, database/cube backups, and final reports are handed over through the locations recorded in [docs/handover.md](docs/handover.md). The `evidence/` directories will contain screenshots when those deliverables are available.
 
-## Thiết lập Python 3.11 (PowerShell)
+## Getting started
 
-Cài Python 3.11 x64, mở terminal ở gốc `BI_Superstore`:
+Requirements: Git and Python **3.11 x64**. The commands below use Windows PowerShell:
 
 ```powershell
-py -3.11 --version
+git clone https://github.com/HquanhocUIT/Business-Intelligence.git BI_Superstore
+cd BI_Superstore
 py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe --version
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m pip check
-```
-
-Nếu máy không có lệnh `py`, dùng đường dẫn tới `python.exe` của Python 3.11
-để tạo venv. Nếu đã có `.venv` Python 3.10, đổi tên venv đó trước khi tạo mới.
-Trong VS Code chọn interpreter `.venv\Scripts\python.exe`.
-Hai người dùng cùng bản vá 3.11.x, ghi số cụ thể ở `docs/tool_versions.md`.
-
-Requirements khóa phiên bản cho xử lý CSV và ML. Jupyter/thư viện biểu đồ
-chưa được thêm; nếu cần, cả hai thống nhất phiên bản rồi cập nhật file gốc.
-Hiện workspace mới có bộ khung, chưa có CSV hoặc script huấn luyện.
-
-## Cách làm chung
-
-1. Đặt CSV gốc ở `dataset/raw`, ghi nguồn và kết quả profiling.
-2. Lưu dữ liệu xử lý, features và Row ID chia tập trong `dataset/` để cả hai dùng chung.
-3. Nguyên làm KNN; Quân làm feature selection và Random Forest. Dùng chung
-   `config/experiment.json`, code `data_mining/src/common` và baseline.
-4. Lưu metrics/tham số theo run trong `data_mining/results/<model>/<run_id>/`.
-5. Làm SSIS/SSAS/Power BI/Excel bằng công cụ tương ứng rồi chụp ảnh vào `evidence/`.
-   Với câu nghiệp vụ, đặt tên ví dụ `01_sales_by_month.png` và ghi bộ lọc.
-6. Điền bảng `docs/reconciliation.csv` và nhật ký `docs/handover.md`.
-
-Project gốc bên ngoài (`.sln`, `.dtproj`, `.dwproj`, `.pbix`, `.xlsx`), backup
-`.bak`/`.abf` và báo cáo cuối lưu tại nơi nhóm thống nhất; ghi link bàn giao
-trong `docs/handover.md`. Khi nộp bài, gom các file đó theo yêu cầu môn học.
-Ảnh evidence dùng để minh chứng, không thay thế các file phải nộp.
-
-## Git và CI trước khi merge
-
-Repo: [Business-Intelligence](https://github.com/HquanhocUIT/Business-Intelligence).
-Luồng chung: **nhánh tính năng → dev → main**.
-Nguyên mở PR vào `dev`, có CI xanh và một review trước khi merge.
-Chỉ Quân (`HquanhocUIT`) tạo và merge PR `dev → main`.
-
-```powershell
-git switch dev
-git pull --ff-only origin dev
-git switch -c nguyen/knn
-# Sửa code, chạy kiểm tra, commit rồi push nhánh này và mở PR base dev.
 .\.venv\Scripts\python.exe -m pip check
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
 
-CI chạy khi push mọi nhánh (kể cả trước khi mở PR) và khi cập nhật PR.
-CI dùng Python 3.11 trên Windows và Ubuntu: cài requirements, `pip check`,
-biên dịch code, kiểm thử hợp đồng dữ liệu/cấu hình và smoke test môi trường ML.
-Check riêng `PR policy` kiểm tra hướng PR và tác giả PR phát hành bằng code
-ở nhánh đích. Check `PR format` kiểm tra title dạng `type(scope): mô tả`
-hoặc `type: mô tả` (tối đa 100 ký tự) và description đủ ba mục có nội dung:
+Select `.venv\Scripts\python.exe` as the VS Code interpreter. If the `py` launcher is unavailable, use the path to the Python 3.11 executable to create the environment. Contributors use the same Python patch version and the root [requirements.txt](requirements.txt). SQL Server, SSIS, SSAS, Power BI, and Excel are installed separately; record their versions in [docs/tool_versions.md](docs/tool_versions.md).
 
-```markdown
-## 1. Vấn đề
-## 2. Sửa
-## 3. Minh chứng
-```
+There is no training or ETL entry point yet. The tests validate the shared configuration, installed dependencies, synthetic ML runtime, and PR standards. The split-file test is skipped until Row ID files are provided; passing CI does not establish accuracy on Superstore data or validate the BI deliverables.
 
-Ví dụ title: `ci(pr): kiểm tra title và description`. Template có hướng dẫn
-điền từng mục; sửa title/description sẽ chạy lại check mà không cần commit mới.
-Chưa có các file Row ID chia tập thì test tương ứng được skip rõ ràng;
-chưa kiểm chứng chất lượng mô hình hoặc số liệu Superstore thực tế.
-Chi tiết bảo vệ nhánh và cách đồng bộ sau phát hành ở `docs/git_workflow.md`.
+## Team and ownership
+
+| Contributor | Assigned responsibilities |
+| --- | --- |
+| **Quân — [HquanhocUIT](https://github.com/HquanhocUIT)** | SSAS Multidimensional, MDX, Excel Pivot, feature selection, Random Forest, and repository quality controls |
+| **Nguyên** | Data profiling, star schema, SQL Server warehouse, SSIS, Power BI, and KNN |
+| **Shared** | KPI alignment, baseline, reconciliation, peer review, documentation, and final report |
+
+The table records ownership, not completion. Implementation evidence and handover confirmation will be added as work progresses.
+
+Contributions follow **feature branch → dev → main**. Feature PRs require peer review; only `HquanhocUIT` opens and merges release PRs from `dev` to `main`. Required checks are `CI`, `PR policy`, and `PR format`. PR descriptions use **1. Vấn đề / 2. Sửa / 3. Minh chứng**. See the [Git workflow and PR examples](docs/git_workflow.md) for the full process.

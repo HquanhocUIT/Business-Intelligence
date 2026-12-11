@@ -21,12 +21,11 @@ Project BI, backup và báo cáo ngoài workspace ghi link tại `docs/handover.
 - Dùng repo `HquanhocUIT/Business-Intelligence` theo luồng **feature → dev → main**.
 - `dev` là nhánh tích hợp. Nguyên tạo PR từ nhánh riêng vào `dev`, không tạo PR
   tính năng trực tiếp vào `main`. Quân cũng dùng PR vào `dev` cho phần mình làm.
-- PR vào `dev` cần `CI`, `PR policy`, `PR format` thành công, một approval của người khác và
-  giải quyết các thảo luận. Có commit mới thì approval cũ bị hủy.
+- PR vào `dev` cần `CI`, `PR policy`, `PR format` thành công, nhánh cập nhật và
+  giải quyết các thảo luận. Không yêu cầu người khác review hoặc approve.
 - Chỉ **Quân — tài khoản `HquanhocUIT`** tạo PR `dev → main` và merge vào `main`.
   PR vào `main` chỉ nhận head `dev` từ chính repo này và tác giả `HquanhocUIT`.
-- `main` yêu cầu PR và ba check thành công kể cả với admin; không bắt approval
-  riêng ở bước phát hành vì Quân không thể tự approve PR do mình tạo.
+- `main` yêu cầu PR và ba check thành công kể cả với admin; không yêu cầu approval.
 - GitHub giới hạn cập nhật `main` cho vai trò admin, hiện chỉ có `HquanhocUIT`.
   Giữ Nguyên ở quyền collaborator Write, không cấp Admin hoặc quyền bypass.
 - Cả `dev` và `main` cấm push trực tiếp, force-push và xóa nhánh. Quyền merge

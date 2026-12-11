@@ -98,7 +98,7 @@ config/         Shared experiment configuration
 docs/           Project plan, acceptance criteria, handover records, and reconciliation
 scripts/        PR validation and repository administration
 tests/          Configuration, dependency, ML runtime, and PR validation tests
-.github/        CI workflows, PR template, code ownership, and branch protection definitions
+.github/        CI workflows, PR template, and branch protection definitions
 ```
 
 BI work is performed in its respective desktop applications. Original projects, database/cube backups, and final reports are handed over through the locations recorded in [docs/handover.md](docs/handover.md). The `evidence/` directories will contain screenshots when those deliverables are available.
@@ -126,8 +126,8 @@ There is no training or ETL entry point yet. The tests validate the shared confi
 | --- | --- |
 | **Quân — [HquanhocUIT](https://github.com/HquanhocUIT)** | SSAS Multidimensional, MDX, Excel Pivot, feature selection, Random Forest, and repository quality controls |
 | **Nguyên** | Data profiling, star schema, SQL Server warehouse, SSIS, Power BI, and KNN |
-| **Shared** | KPI alignment, baseline, reconciliation, peer review, documentation, and final report |
+| **Shared** | KPI alignment, baseline, reconciliation, cross-checking, documentation, and final report |
 
 The table records ownership, not completion. Implementation evidence and handover confirmation will be added as work progresses.
 
-Contributions follow **feature branch → dev → main**. Feature PRs require peer review; only `HquanhocUIT` opens and merges release PRs from `dev` to `main`. Required checks are `CI`, `PR policy`, and `PR format`. PR descriptions use **1. Vấn đề / 2. Sửa / 3. Minh chứng**. See the [Git workflow and PR examples](docs/git_workflow.md) for the full process.
+Contributions follow **feature branch → dev → main**. PRs require no reviewer approval; they can be merged after the required checks pass, the branch is up to date, and any discussions are resolved. Only `HquanhocUIT` opens and merges release PRs from `dev` to `main`. Required checks are `CI`, `PR policy`, and `PR format`. PR descriptions use **1. Vấn đề / 2. Sửa / 3. Minh chứng**. See the [Git workflow and PR examples](docs/git_workflow.md) for the full process.

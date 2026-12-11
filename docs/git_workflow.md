@@ -4,19 +4,20 @@ Repo: `HquanhocUIT/Business-Intelligence`. Quân là chủ repo `HquanhocUIT`;
 Nguyên dùng tài khoản riêng với quyền collaborator Write, không dùng chung
 tài khoản chủ repo. Email không đủ để xác định username GitHub hay mời collaborator.
 
-## Phát triển và review
+## Phát triển và merge
 
 1. Lấy `dev` mới nhất, tạo nhánh `nguyen/<viec>` hoặc `quan/<viec>` từ `dev`.
 2. Chạy `python -m pip check`, `python -m unittest discover -s tests -v` bằng venv.
    Push nhánh lên GitHub cũng tự chạy CI để kiểm tra trước khi mở PR.
 3. Push nhánh tính năng và mở PR **base dev**.
-4. CI, PR policy và PR format phải xanh, người còn lại approve, giải quyết thảo luận.
-   Commit mới làm mất approval cũ. Merge vào `dev` sau khi đủ điều kiện.
+4. CI, PR policy và PR format phải xanh, nhánh cập nhật, giải quyết thảo luận.
+   Không yêu cầu review hoặc approval của người khác. Merge vào `dev` khi đủ điều kiện.
 5. Khi sẵn sàng phát hành, **HquanhocUIT** tạo PR **head dev → base main**.
    Sau khi các check xanh, chỉ HquanhocUIT thực hiện merge.
 
-`main` không đòi một approval cho PR phát hành: chủ repo là người tạo PR và
-không thể tự approve. Việc review tính năng đã được yêu cầu ở `dev`.
+Cả `dev` và `main` đều yêu cầu 0 approval; không có yêu cầu code-owner review
+hay last-push approval. Người có quyền merge có thể merge PR sau khi các điều
+kiện CI và bảo vệ nhánh được đáp ứng.
 Nguyên không được tạo PR tính năng vào `main`, kể cả khi CI Python xanh.
 Không bật tự động xóa nhánh để giữ `dev` sau khi merge.
 
@@ -28,7 +29,7 @@ git fetch origin
 git switch -c quan/sync-main origin/dev
 git merge origin/main
 git push -u origin quan/sync-main
-# Mở PR quan/sync-main -> dev, chạy CI và review như bình thường.
+# Mở PR quan/sync-main -> dev và đợi các check bắt buộc thành công.
 ```
 
 Không mở PR `main → dev` trực tiếp vì policy chỉ cho phép luồng phát triển trên.
@@ -108,7 +109,7 @@ Cần có Git, quyền admin và credential GitHub đã đăng nhập.
 
 | Nhánh | Quy tắc |
 | --- | --- |
-| dev | Bắt buộc PR, 1 approval, check `CI`, `PR policy`, `PR format`, nhánh cập nhật, giải quyết thảo luận |
+| dev | Bắt buộc PR, 0 approval, check `CI`, `PR policy`, `PR format`, nhánh cập nhật, giải quyết thảo luận |
 | main | Bắt buộc PR từ dev do HquanhocUIT tạo, check `CI`, `PR policy`, `PR format`, nhánh cập nhật, giải quyết thảo luận |
 | Cả hai | Áp dụng protection cả admin; cấm force-push và xóa |
 
@@ -118,8 +119,8 @@ chỉ áp dụng quy tắc cập nhật; không bỏ qua yêu cầu PR/check c�
 Không cấp Admin cho Nguyên hoặc tài khoản khác nếu muốn giữ quyền merge main
 chỉ cho chủ repo. Chủ repo vẫn có khả năng sửa setting quản trị.
 
-CODEOWNERS yêu cầu thông báo review với thay đổi CI/chính sách; không bật
-required code-owner review để tránh PR do chủ repo tạo bị kẹt tự approve.
+Không dùng CODEOWNERS để tự động yêu cầu review. Trách nhiệm từng người được
+ghi trong README và project_rules; phân công không tạo điều kiện approval khi merge.
 
 ## Khởi tạo repo trống
 

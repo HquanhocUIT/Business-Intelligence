@@ -4,7 +4,7 @@
 
 A two-person academic case study investigating where retail revenue translates into profit, which sales lines incur losses, and how reporting can support a review of discount policies. The planned solution connects business questions and shared KPI definitions with a SQL Server data warehouse, BI reporting, and Python classification models.
 
-**Status: In development.** The repository currently provides the project structure, experiment configuration, collaboration standards, and automated quality checks. Warehouse scripts, dashboards, trained models, and business findings are pending implementation and evidence.
+**Status: In development.** N0-N4 warehouse/SSIS work is completed with manual evidence and live read-only validation; N5 backup is checksum-verified. See [handover](docs/handover.md) for delivery, evidence boundaries and receiver restore steps. The repository currently provides the project structure, experiment configuration, collaboration standards, and automated quality checks. Warehouse SQL and SSIS artifacts are handed over outside Git; dashboards and cross-tool reporting remain pending. Teammate Random Forest code and result artifacts are versioned.
 
 [Business questions](#business-questions-and-decision-context) · [Architecture](#planned-architecture) · [Dataset](#dataset-and-analytical-grain) · [Getting started](#getting-started) · [Team](#team-and-ownership)
 
@@ -42,8 +42,8 @@ The warehouse will use one `FactSales` table and six dimensions: Date, Product, 
 | Workstream                        | Scope                                                                     | Current state                                                       |
 | --------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------- |
 | Business analysis                 | Reporting questions, KPI definitions, ownership, acceptance criteria      | Documented                                                          |
-| Data engineering and BI           | Profiling, dimensional modeling, SSIS, SSAS, MDX, Power BI, Excel         | Planned; implementation evidence pending                            |
-| Data analysis and modeling        | Shared features, temporal evaluation, baseline, KNN/RF comparison         | Experiment configuration defined; training code and results pending |
+| Data engineering and BI           | Profiling, dimensional modeling, SSIS, SSAS, MDX, Power BI, Excel         | N0-N5 warehouse delivery verified; SSAS/reporting pending                            |
+| Data analysis and modeling        | Shared features, temporal evaluation, baseline, KNN/RF comparison         | RF and feature-selection code/results present; KNN pending |
 | Reproducibility and collaboration | Python version, pinned dependencies, CI, PR standards, protected branches | Established; see [Git workflow](docs/git_workflow.md)               |
 
 ## Dataset and analytical grain
@@ -118,7 +118,7 @@ py -3.11 -m venv .venv
 
 Select `.venv\Scripts\python.exe` as the VS Code interpreter. If the `py` launcher is unavailable, use the path to the Python 3.11 executable to create the environment. Contributors use the same Python patch version and the root [requirements.txt](requirements.txt). SQL Server, SSIS, SSAS, Power BI, and Excel are installed separately; record their versions in [docs/tool_versions.md](docs/tool_versions.md).
 
-There is no training or ETL entry point yet. The tests validate the shared configuration, installed dependencies, synthetic ML runtime, and PR standards. The split-file test is skipped until Row ID files are provided; passing CI does not establish accuracy on Superstore data or validate the BI deliverables.
+Random Forest and feature-selection entry points are in data_mining/src. SSIS ETL runs through the external SSDT project recorded in docs/handover.md. The tests validate the shared configuration, installed dependencies, synthetic ML runtime, and PR standards. Delivered Row ID split files are checked for overlap; passing CI does not establish accuracy on Superstore data or validate the BI deliverables.
 
 ## Team and ownership
 

@@ -1,8 +1,8 @@
 # N2 — Data Dictionary & Star Schema
 
 Project: BI Superstore | Nguyên & Quân  
-Status: Proposed schema contract for review before N3.  
-Basis: final project plan and Nguyên's N1 terminal output (PASS). Raw CSV was not independently inspected for this document.
+Status: Implemented in SQL Server; read-only live verification on 2026-12-12.  
+Basis: N1 profiling rerun PASS; live SQL catalog, counts and KPIs checked on 2026-12-12.
 
 ## 1. Source and grain
 
@@ -10,8 +10,8 @@ Basis: final project plan and Nguyên's N1 terminal output (PASS). Raw CSV was n
 - SHA256 reported by N1: `58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97`.
 - 9,994 valid lines, 21 source columns; Order Date from 2014-01-03 to 2017-12-30; Ship Date from 2014-01-07 to 2018-01-05.
 - Grain: one FactSales row per source Row ID (one order line, not one order).
-- Target database proposed: `SuperstoreDW`. Staging may reside in schema `stg` within the same database; warehouse tables in `dbo`.
-- Raw staging preserves all 21 columns as text prior to typed validation. CSV remains unchanged. Keep Unicode strings in the DW. Text column lengths below are proposed upper bounds; verify against N1 column profile before creating tables.
+- Implemented database: `SuperstoreDW`. Staging resides in schema `stg` within the same database; warehouse tables in `dbo`.
+- Raw staging uses 21 nullable NVARCHAR(4000) columns plus identity StageRowKey; SSIS converts source DT_STR cp1252 to DT_WSTR(255) prior to typed validation. CSV remains unchanged. Keep Unicode strings in the DW. Column types below match the implemented schema.
 
 ## 2. Star schema
 
@@ -147,7 +147,7 @@ Discount groups:
 
 ## 7. N1 expected/observed acceptance values
 
-From Nguyên's terminal log, not independently reproduced here:
+From Nguyên's terminal log, now independently reproduced by profiling and live SQL checks:
 
 | Metric | Value |
 |---|---:|
@@ -165,4 +165,4 @@ From Nguyên's terminal log, not independently reproduced here:
 | Train / Validation / Test | 4095 / 2587 / 3312 |
 | Loss lines by split | 774 / 477 / 620 |
 
-N2 completion: confirm text lengths and discount precision using `dataset/profiling` evidence, confirm schema contract with Quân, and record actual SQL Server/SSIS environment before N3.
+Implemented counts: FactSales 9994, DimDate 1458, DimProduct 1894, DimCustomer 793, DimGeography 604, DimShipMode 4, DimDiscount 12. Six enabled/trusted fact FKs. BIN2 collation. ETL trims lookup text and retains existing dimension keys. See docs/handover.md for delivery and receiver instructions.

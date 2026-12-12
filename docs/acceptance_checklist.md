@@ -1,6 +1,6 @@
 # Checklist nghiệm thu
 
-Các số chuẩn dưới đây lấy từ kế hoạch DOCX, **chưa được xác minh lại trên CSV**.
+Acceptance values below were reproduced by N1 profiling and live SQL read-only checks on 2026-12-12.
 Nếu CSV thực tế khác, ghi checksum và nguyên nhân; không sửa dữ liệu để ép khớp.
 
 | Chỉ số | Theo kế hoạch |
@@ -38,3 +38,5 @@ Nếu CSV thực tế khác, ghi checksum và nguyên nhân; không sửa dữ l
 - [ ] Người nộp tự kiểm tra quyền thư mục chia sẻ theo yêu cầu môn học.
 
 Ghi số đo thực tế vào `docs/reconciliation.csv`; ô trống là chưa đo, không phải 0.
+
+N0?N4 manual acceptance: 15/15 PASS (N4_20); build 0 errors/warnings (N4_22). N5 backup + VERIFYONLY WITH CHECKSUM PASS; teammate restore/cube processing pending. See docs/handover.md for historical versus newly executed checks.

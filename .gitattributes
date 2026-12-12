@@ -6,6 +6,8 @@
 *.sql text eol=lf
 *.mdx text eol=lf
 *.csv text eol=lf
+# Preserve raw source bytes and their SHA-256 across platforms.
+/dataset/raw/** -text -eol
 *.docx binary
 *.pdf binary
 *.pbix binary

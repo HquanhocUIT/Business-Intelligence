@@ -12,13 +12,13 @@ A two-person academic case study investigating where retail revenue translates i
 
 Revenue alone does not explain profitability. This project examines performance across time, products, customer segments, geography, shipping methods, and discount bands. The intended audience is retail managers reviewing sales performance and potentially unprofitable transactions.
 
-| Business question | Measures and analytical context | Intended decision support |
-| --- | --- | --- |
-| When are sales and profit strongest? | Sales by YearMonth; profit by YearQuarter | Compare seasonal performance and planning periods |
-| Which categories warrant further investigation? | Sales, profit margin, loss rate, and sales-line count by category/subcategory | Prioritize product groups for margin review |
-| How do losses vary with discounts? | Loss rate and volume by discount band; profit within Furniture | Identify discount bands for policy review |
-| How does performance differ across customer segments and regions? | Profit by segment; margin by region; loss lines by state | Compare the contribution and risk profile of business segments |
-| Which shipping methods serve the most orders? | Distinct Order ID by Ship Mode | Describe the order fulfillment mix |
+| Business question                                                 | Measures and analytical context                                               | Intended decision support                                      |
+| ----------------------------------------------------------------- | ----------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| When are sales and profit strongest?                              | Sales by YearMonth; profit by YearQuarter                                     | Compare seasonal performance and planning periods              |
+| Which categories warrant further investigation?                   | Sales, profit margin, loss rate, and sales-line count by category/subcategory | Prioritize product groups for margin review                    |
+| How do losses vary with discounts?                                | Loss rate and volume by discount band; profit within Furniture                | Identify discount bands for policy review                      |
+| How does performance differ across customer segments and regions? | Profit by segment; margin by region; loss lines by state                      | Compare the contribution and risk profile of business segments |
+| Which shipping methods serve the most orders?                     | Distinct Order ID by Ship Mode                                                | Describe the order fulfillment mix                             |
 
 These questions define the analysis scope, rather than completed findings. Discount-related comparisons will describe associations; they will not establish a causal effect of discounting on profit.
 
@@ -39,40 +39,40 @@ flowchart LR
 
 The warehouse will use one `FactSales` table and six dimensions: Date, Product, Customer, Geography, Ship Mode, and Discount. SQL Server, SSAS, MDX, Power BI, and Excel results will be reconciled under identical filters. The final Power BI connection source is subject to course requirements.
 
-| Workstream | Scope | Current state |
-| --- | --- | --- |
-| Business analysis | Reporting questions, KPI definitions, ownership, acceptance criteria | Documented |
-| Data engineering and BI | Profiling, dimensional modeling, SSIS, SSAS, MDX, Power BI, Excel | Planned; implementation evidence pending |
-| Data analysis and modeling | Shared features, temporal evaluation, baseline, KNN/RF comparison | Experiment configuration defined; training code and results pending |
-| Reproducibility and collaboration | Python version, pinned dependencies, CI, PR standards, protected branches | Established; see [Git workflow](docs/git_workflow.md) |
+| Workstream                        | Scope                                                                     | Current state                                                       |
+| --------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| Business analysis                 | Reporting questions, KPI definitions, ownership, acceptance criteria      | Documented                                                          |
+| Data engineering and BI           | Profiling, dimensional modeling, SSIS, SSAS, MDX, Power BI, Excel         | Planned; implementation evidence pending                            |
+| Data analysis and modeling        | Shared features, temporal evaluation, baseline, KNN/RF comparison         | Experiment configuration defined; training code and results pending |
+| Reproducibility and collaboration | Python version, pinned dependencies, CI, PR standards, protected branches | Established; see [Git workflow](docs/git_workflow.md)               |
 
 ## Dataset and analytical grain
 
 The project uses the Sample Superstore retail dataset. The following descriptive snapshot was checked against the local source CSV:
 
-| Attribute | Value |
-| --- | --- |
-| Sales lines | 9,994 |
-| Source columns | 21 |
-| Distinct orders | 5,009 |
-| Distinct customers | 793 |
-| Order date range | 2014-01-03 to 2017-12-30 |
-| Analytical grain | One sales line within an order |
+| Attribute          | Value                          |
+| ------------------ | ------------------------------ |
+| Sales lines        | 9,994                          |
+| Source columns     | 21                             |
+| Distinct orders    | 5,009                          |
+| Distinct customers | 793                            |
+| Order date range   | 2014-01-03 to 2017-12-30       |
+| Analytical grain   | One sales line within an order |
 
 `Row ID` identifies a sales line; `Order ID` can appear on multiple lines. Order counts therefore use distinct Order IDs. Postal codes and business identifiers remain strings. The original CSV is preserved unchanged, read with `cp1252` encoding, and dates are parsed as `MM/dd/yyyy`.
 
-The source CSV is supplied separately and is not currently versioned in this repository. Place the agreed file at `dataset/raw/Superstore.csv`. Its SHA-256 is `58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97` for the snapshot above. This file-level check does not replace profiling or reconciliation of the eventual warehouse and reports.
+The source CSV is versioned at [dataset/raw/Superstore.csv](dataset/raw/Superstore.csv), so both contributors use the same input after cloning the repository. Its SHA-256 is `58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97` for the snapshot above. Git preserves the original raw-file bytes. This file-level check does not replace profiling or reconciliation of the eventual warehouse and reports.
 
 ## Shared KPI definitions
 
-| KPI | Definition |
-| --- | --- |
-| Total Sales / Total Profit | Sum of Sales / sum of Profit |
-| Total Orders | Distinct count of Order ID |
-| Profit Margin | Total Profit / Total Sales |
-| Loss Lines | Number of sales lines with Profit < 0 |
-| Loss Rate | Loss Lines / Total Sales Lines |
-| Average Order Value | Total Sales / Total Orders |
+| KPI                        | Definition                            |
+| -------------------------- | ------------------------------------- |
+| Total Sales / Total Profit | Sum of Sales / sum of Profit          |
+| Total Orders               | Distinct count of Order ID            |
+| Profit Margin              | Total Profit / Total Sales            |
+| Loss Lines                 | Number of sales lines with Profit < 0 |
+| Loss Rate                  | Loss Lines / Total Sales Lines        |
+| Average Order Value        | Total Sales / Total Orders            |
 
 Ratios are calculated from aggregated values within the selected filter context. A zero denominator returns a blank result. Cross-tool reconciliation uses four decimal places for monetary values and two decimal places for displayed percentages. Definitions and additional measures are maintained in [project_rules.md](project_rules.md); measured results belong in [the reconciliation table](docs/reconciliation.csv).
 
@@ -122,11 +122,11 @@ There is no training or ETL entry point yet. The tests validate the shared confi
 
 ## Team and ownership
 
-| Contributor | Assigned responsibilities |
-| --- | --- |
-| **Quân — [HquanhocUIT](https://github.com/HquanhocUIT)** | SSAS Multidimensional, MDX, Excel Pivot, feature selection, Random Forest, and repository quality controls |
-| **Nguyên** | Data profiling, star schema, SQL Server warehouse, SSIS, Power BI, and KNN |
-| **Shared** | KPI alignment, baseline, reconciliation, cross-checking, documentation, and final report |
+| Contributor                         | Assigned responsibilities                                                                                  |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| **Quân — 24521446@gm.uit.edu.vn**   | SSAS Multidimensional, MDX, Excel Pivot, feature selection, Random Forest, and repository quality controls |
+| **Nguyên - 24521171@gm.uit.edu.vn** | Data profiling, star schema, SQL Server warehouse, SSIS, Power BI, and KNN                                 |
+| **Shared**                          | KPI alignment, baseline, reconciliation, cross-checking, documentation, and final report                   |
 
 The table records ownership, not completion. Implementation evidence and handover confirmation will be added as work progresses.
 

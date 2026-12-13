@@ -108,3 +108,9 @@ Keep .bak, SSIS project/.ispac, .vs/bin/obj and user settings outside Git.
 - Dự án chỉnh sửa được đặt tại `E:\project\BI-Superstore-Deliverables\powerbi\Superstore_BI\Superstore_BI.pbip`.
 - Đã refresh SuperstoreDW bằng Windows Authentication trên máy Nguyên, đối chiếu SQL và DAX với 189/189 kiểm tra PASS.
 - [Hướng dẫn mở, đổi tham số SQL, refresh và chạy nghiệm thu](N6_POWER_BI.md). Quân xác minh kết nối trên máy nhận khi chạy chéo. Cache và thông tin xác thực cấp máy nằm ngoài Git.
+
+## N7 Power BI report
+
+- PBIP chỉnh sửa được tại `E:\project\BI-Superstore-Deliverables\powerbi\Superstore_BI\Superstore_BI.pbip`. Bản PBIX từ Power BI Desktop Save As tại `E:\project\BI-Superstore-Deliverables\powerbi\Superstore_BI.pbix`.
+- Xác minh lại 189 kiểm tra N6, 458 giá trị SQL–DAX N7 và 86 giá trị đọc từ ảnh MDX đã lưu của Quân. [Hướng dẫn N7 và bộ lọc](N7_POWER_BI.md) · [Biên bản nghiệm thu](../evidence/power_bi/N7_09_Final_Acceptance_Test.csv).
+- Đối chiếu đầy đủ cần kết quả SSAS Superstore Sales và ba Pivot `Sales_Profit_By_Time`, `Category_Region`, `BQ10_Ship_Mode`. [Bảng đối chiếu chung](reconciliation.csv).

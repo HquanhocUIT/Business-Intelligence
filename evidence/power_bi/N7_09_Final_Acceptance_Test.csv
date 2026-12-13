@@ -1,0 +1,43 @@
+TestID,Acceptance,Observed,Result,Evidence
+REFRESH-ALL,Refresh production Import model in Desktop,Desktop Home > Refresh; saved after successful completion. All 7 table counts matched SQL.,PASS,evidence/power_bi/N7_N6_Regressions.csv
+N6-ACCEPTANCE,Rerun existing N6 acceptance,"189/189 passed, including 108 aggregated KPI values in nine contexts.",PASS,evidence/power_bi/N7_N6_Regressions.csv
+TMDL-LOAD,Deserialize TMDL from disk,Read-only MCP ConnectFolder successfully loaded production definition.,PASS,evidence/power_bi/N7_N6_Regressions.csv
+PBIR-VALIDATE,Validate PBIR with Report Authoring CLI,"0 errors, 14 warnings: compact dropdowns visible on Desktop and unavailable public schema versions on existing objects.",PASS,External: N7_PBIR_Validation.json
+N7-SQL-DAX,Compare full N7 result groups,"458/458 values, covering 257 grouped rows, KPI and reconciliation values.",PASS,evidence/power_bi/N7_SQL_DAX_Detail.csv
+N7-BQ,Verify ten business questions,10/10 questions reconciled on all relevant groups using live SQL and DAX.,PASS,evidence/power_bi/N7_08_Business_Question_Validation.csv
+MDX-ARCHIVE,Compare legible archived MDX values and BQ01 first place,86/86 numerical values match. The visible BQ01 highest-ranked member is 201711; Sales is truncated.,PASS,docs/reconciliation.csv
+P01-RENDER,Render original Executive Overview,"Six cards, four charts, and three slicers rendered. Chronological monthly trend and all-data KPIs visible.",PASS,evidence/power_bi/N7_01_Executive_Overview.png
+P01-FILTER,Filter 2017 and Furniture on Executive Overview,"564 orders, 403 customers, loss rate 34.26%, profit margin 1.40%, all four charts updated.",PASS,evidence/power_bi/N7_01A_Executive_Overview_Filtered.png
+P01-REGION,Select West on Executive Overview,"1,611 orders, 686 customers, loss rate 9.93%, profit margin 14.94%; returned to all data.",PASS,evidence/power_bi/N7_N6_Regressions.csv
+P02-RENDER,Render Trends,All six data visuals rendered with categorical monthly axis and ranked bars.,PASS,evidence/power_bi/N7_02_Sales_Profit_Trends.png
+P02-FILTER,Filter Trends via separate Year and Category dropdowns,"Year 2017 gives 1,687 orders; adding Furniture gives 564. Fixed Time Matrix continues to show 2014–2017.",PASS,evidence/power_bi/N7_02A_Sales_Profit_Trends_Filtered.png
+P02-TIME,Collapse and re-expand 2017 Q4,"201711 visible with $118,447.83 and $9,690.10. Exact values in SQL–DAX detail.",PASS,evidence/power_bi/N7_10_Excel_Reconciliation_Time.png
+P03-RENDER,Render Product Performance,"Category charts, red negative SubCategory margins, BQ06 Tables (203/319), product detail Matrix.",PASS,evidence/power_bi/N7_03_Product_Performance.png
+P03-DRILL,Expand the product hierarchy,Expanded Technology > Copiers in Desktop; actual individual products rendered.,PASS,evidence/power_bi/N7_07_Drill_Down.png
+P04-RENDER,Render Geography & Customers,All four BQ charts and BQ10 table. State bar supports scrolling through full result set.,PASS,evidence/power_bi/N7_04_Geography_Customers.png
+P04-SHIP,Ship Mode chart and distinct grand total,"Standard Class 2,994 and grand total 5,009, sorted by order count.",PASS,evidence/power_bi/N7_12_Excel_Reconciliation_Ship_Mode.png
+P05-RENDER,Render Discount and Loss Analysis,Discount groups in dimension order; signed profit and margin bars; Furniture negative-profit groups only.,PASS,evidence/power_bi/N7_05_Discount_Loss_Analysis.png
+P05-FIXED,Change DiscountGroup to 0% while checking BQ08,"General report shows 0 loss lines and 0.00%, BQ08 still shows both negative-profit Furniture groups.",PASS,evidence/power_bi/N7_06_Filter_Interaction.png
+P06-FIXED,Render both Category × Region visuals under the same scope,"Page filter locked to 2017; all 4 regions, 3 categories and row/column/grand totals visible.",PASS,evidence/power_bi/N7_11_Excel_Reconciliation_Category_Region_2017.png
+P07-RENDER,Render preserved N6 page,N6 Model Validation reopened in Desktop Bridge as seventh tab.,PASS,External: N7_N6_Render_Check.png
+NO-FACTS,Test valid calendar keys whose intersection has no transactions,2017 and 201601 executed in both engines; KPI results NULL/BLANK. Tested at data level.,PASS,evidence/power_bi/N7_N6_Regressions.csv
+NAV-TABS,Navigate via native report tabs,"Production canvas selected through native tabs, all seven reports rendered via Desktop Bridge.",PASS,evidence/power_bi/N7_01_Executive_Overview.png
+PBIP-REOPEN,Reopen saved PBIP and verify all-data defaults,"Closed production Desktop instance, opened saved PBIP in a new instance, observed initial Executive Overview with 5,009 orders.",PASS,evidence/power_bi/N7_01_Executive_Overview.png
+PBIX-SAVE,Create deliverable PBIX through Desktop Save As,"Native Save As wrote 793813 bytes; Desktop showed the exact PBIX path and a clean state. ZIP CRC, seven PBIR pages and DataModel verified.",PASS,External: powerbi/Superstore_BI.pbix
+SHA256,"Preserve Executive Overview, N6 page and semantic model",SHA-256 matched all protected report-page and TMDL files against pre-task backup.,PASS,External: backups/N7_master_before_20261214_013337
+PYTHON,Run repository tests and dependency check,21/21 unittest tests and pip check passed.,PASS,
+SSAS-LIVE,Compare actual results against the teammate cube,"Need SSAS output grouped for BQ01–10, Time, Category × Region 2017 and Ship Mode.",PENDING,docs/reconciliation.csv
+EXCEL-LIVE,Compare actual Excel Pivot results,"Need actual Sales_Profit_By_Time, Category_Region and BQ10_Ship_Mode worksheets or equivalent exports.",PENDING,docs/reconciliation.csv
+PNG-01,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_01_Executive_Overview.png
+PNG-02,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_01A_Executive_Overview_Filtered.png
+PNG-03,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_02_Sales_Profit_Trends.png
+PNG-04,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_02A_Sales_Profit_Trends_Filtered.png
+PNG-05,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_02B_Time_Hierarchy_DrillDown.png
+PNG-06,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_03_Product_Performance.png
+PNG-07,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_04_Geography_Customers.png
+PNG-08,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_05_Discount_Loss_Analysis.png
+PNG-09,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_06_Filter_Interaction.png
+PNG-10,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_07_Drill_Down.png
+PNG-11,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_10_Excel_Reconciliation_Time.png
+PNG-12,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_11_Excel_Reconciliation_Category_Region_2017.png
+PNG-13,Capture and inspect production Power BI Desktop evidence,Native Bridge image 2602 × 1430; scope and data legible.,PASS,evidence/power_bi/N7_12_Excel_Reconciliation_Ship_Mode.png

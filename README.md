@@ -4,7 +4,7 @@
 
 A two-person academic case study investigating where retail revenue translates into profit, which sales lines incur losses, and how reporting can support a review of discount policies. The planned solution connects business questions and shared KPI definitions with a SQL Server data warehouse, BI reporting, and Python classification models.
 
-**Status: In development.** N0-N4 warehouse/SSIS work is completed with manual evidence and live read-only validation; N5 backup is checksum-verified. See [handover](docs/handover.md) for delivery, evidence boundaries and receiver restore steps. The repository currently provides the project structure, experiment configuration, collaboration standards, and automated quality checks. Warehouse SQL and SSIS artifacts are handed over outside Git; dashboards and cross-tool reporting remain pending. Teammate Random Forest code and result artifacts are versioned.
+**Status: In development.** N0-N4 warehouse/SSIS work is completed with manual evidence and live read-only validation; N5 backup is checksum-verified. See [handover](docs/handover.md) for delivery, evidence boundaries and receiver restore steps. The repository currently provides the project structure, experiment configuration, collaboration standards, and automated quality checks. Warehouse SQL, SSIS, and the editable Power BI project are delivered outside Git. The [N6 model and validation guide](docs/N6_POWER_BI.md) records the verified Import model, DAX and reconciliation. The [N7 dashboard and validation guide](docs/N7_POWER_BI.md) records five analytical pages, ten verified business questions, and SQL–DAX comparisons. Full Excel and live SSAS comparisons remain pending. Teammate Random Forest code and result artifacts are versioned.
 
 [Business questions](#business-questions-and-decision-context) · [Architecture](#planned-architecture) · [Dataset](#dataset-and-analytical-grain) · [Getting started](#getting-started) · [Team](#team-and-ownership)
 
@@ -42,7 +42,7 @@ The warehouse will use one `FactSales` table and six dimensions: Date, Product, 
 | Workstream                        | Scope                                                                     | Current state                                                       |
 | --------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------- |
 | Business analysis                 | Reporting questions, KPI definitions, ownership, acceptance criteria      | Documented                                                          |
-| Data engineering and BI           | Profiling, dimensional modeling, SSIS, SSAS, MDX, Power BI, Excel         | N0-N5 warehouse delivery verified; SSAS/reporting pending                            |
+| Data engineering and BI           | Profiling, dimensional modeling, SSIS, SSAS, MDX, Power BI, Excel         | N0–N7 warehouse, Power BI model and dashboards verified locally. Excel and live SSAS comparisons pending                            |
 | Data analysis and modeling        | Shared features, temporal evaluation, baseline, KNN/RF comparison         | RF and feature-selection code/results present; KNN pending |
 | Reproducibility and collaboration | Python version, pinned dependencies, CI, PR standards, protected branches | Established; see [Git workflow](docs/git_workflow.md)               |
 

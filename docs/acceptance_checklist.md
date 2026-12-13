@@ -40,3 +40,5 @@ Nếu CSV thực tế khác, ghi checksum và nguyên nhân; không sửa dữ l
 Ghi số đo thực tế vào `docs/reconciliation.csv`; ô trống là chưa đo, không phải 0.
 
 N0?N4 manual acceptance: 15/15 PASS (N4_20); build 0 errors/warnings (N4_22). N5 backup + VERIFYONLY WITH CHECKSUM PASS; teammate restore/cube processing pending. See docs/handover.md for historical versus newly executed checks.
+
+N6 đã mở và refresh trong Power BI Desktop. [Hướng dẫn và kết quả N6](N6_POWER_BI.md) ghi 189/189 kiểm tra đạt, gồm đối chiếu SQL–DAX, ảnh model và trang kiểm tra có dữ liệu thực. Các mục đối chiếu liên công cụ vẫn theo trạng thái trong bảng checklist.

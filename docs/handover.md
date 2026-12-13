@@ -102,3 +102,9 @@ set CM_SuperstoreCSV to the local CSV and CM_SuperstoreDW to the local restored 
 Review package EncryptSensitiveWithUserKey protection on the receiver; no SQL password
 is needed for Windows auth. SQL ? placeholders require the documented RunID/error bindings.
 Keep .bak, SSIS project/.ispac, .vs/bin/obj and user settings outside Git.
+
+## N6 Power BI semantic model
+
+- Dự án chỉnh sửa được đặt tại `E:\project\BI-Superstore-Deliverables\powerbi\Superstore_BI\Superstore_BI.pbip`.
+- Đã refresh SuperstoreDW bằng Windows Authentication trên máy Nguyên, đối chiếu SQL và DAX với 189/189 kiểm tra PASS.
+- [Hướng dẫn mở, đổi tham số SQL, refresh và chạy nghiệm thu](N6_POWER_BI.md). Quân xác minh kết nối trên máy nhận khi chạy chéo. Cache và thông tin xác thực cấp máy nằm ngoài Git.

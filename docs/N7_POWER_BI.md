@@ -1,6 +1,6 @@
 # N7 Power BI dashboard
 
-Power BI Desktop 2.160.1233.0 mở dự án tại `E:\project\BI-Superstore-Deliverables\powerbi\Superstore_BI\Superstore_BI.pbip`. Power BI dùng Import từ bảy bảng `dbo` trong `SuperstoreDW` qua Windows Authentication. Hai thư mục `.Report` và `.SemanticModel` đi cùng PBIP. N7.1 do người dùng tạo thủ công. Các trang còn lại được thiết kế với hỗ trợ tự động hóa PBIR và kiểm tra bằng Desktop Bridge. [Định nghĩa mô hình và KPI N6](N6_POWER_BI.md).
+Power BI Desktop 2.160.1233.0 mở dự án tại `deliverables/powerbi/Superstore_BI/Superstore_BI.pbip`. Power BI dùng Import từ bảy bảng `dbo` trong `SuperstoreDW` qua Windows Authentication. Hai thư mục `.Report` và `.SemanticModel` đi cùng PBIP. N7.1 do người dùng tạo thủ công. Các trang còn lại được thiết kế với hỗ trợ tự động hóa PBIR và kiểm tra bằng Desktop Bridge. [Định nghĩa mô hình và KPI N6](N6_POWER_BI.md).
 
 ## Trang và bộ lọc
 
@@ -49,9 +49,9 @@ Refresh chạy trong Power BI Desktop với Windows Authentication. SQL SELECT t
 
 1. Mở `Superstore_BI.pbip` trong Power BI Desktop. Giữ `.Report` và `.SemanticModel` cạnh tệp này. Trang Executive Overview là đích mở mặc định trong PBIR.
 2. Nếu chuyển máy, dùng **Home → Transform data ▼ → Edit parameters**. Đặt `WarehouseServer` theo instance của người nhận và `WarehouseDatabase` theo tên database. Áp dụng thay đổi, chọn Windows Authentication bằng tài khoản được cấp quyền đọc, rồi **Refresh**.
-3. Bản PBIX tại `E:\project\BI-Superstore-Deliverables\powerbi\Superstore_BI.pbix` được tạo qua **File → Save as → Browse this device**, rồi chọn **Power BI file (*.pbix)**. Đã xác minh tệp, toàn vẹn gói, dữ liệu Import và bảy định nghĩa trang. PBIP là nguồn chỉnh sửa và đã được đóng rồi mở lại thành công.
-4. Để kiểm tra lại, chạy SQL và DAX lưu trong `powerbi/N6_Validation` và `powerbi/N7_Validation`. Mở năm trang, trang Excel và N6. Kiểm tra BQ08 khi đổi slicer và mở rộng Matrix thời gian đến 201711. Tên tệp minh chứng và kết quả thao tác nằm trong biên bản nghiệm thu.
+3. Bản PBIX tại `deliverables/powerbi/Superstore_BI.pbix` được tạo qua **File → Save as → Browse this device**, rồi chọn **Power BI file (*.pbix)**. Đã xác minh tệp, toàn vẹn gói, dữ liệu Import và bảy định nghĩa trang. PBIP là nguồn chỉnh sửa và đã được đóng rồi mở lại thành công.
+4. Để kiểm tra lại, chạy SQL và DAX lưu trong `deliverables/powerbi/N6_Validation` và `deliverables/powerbi/N7_Validation`. Mở năm trang, trang Excel và N6. Kiểm tra BQ08 khi đổi slicer và mở rộng Matrix thời gian đến 201711. Tên tệp minh chứng và kết quả thao tác nằm trong biên bản nghiệm thu.
 
-Backup nguồn trước N7 tại `powerbi/backups/N7_master_before_20261214_013337`, đã so hash 67 tệp. Checkpoint theo trang và ảnh cũ tại `powerbi/backups/N7_page_checkpoints_20261214`. Dự án PBIP/PBIX và cache nằm ngoài Git. [Hướng dẫn bảo vệ N7](N7_POWER_BI_DEFENSE_GUIDE.md).
+Backup nguồn trước N7 tại `deliverables/powerbi/backups/N7_master_before_20261214_013337`, đã so hash 67 tệp. Checkpoint theo trang và ảnh cũ tại `deliverables/powerbi/backups/N7_page_checkpoints_20261214`. Dự án PBIP/PBIX và cache nằm ngoài Git. [Hướng dẫn bảo vệ N7](N7_POWER_BI_DEFENSE_GUIDE.md).
 
 Power BI Desktop hiển thị đủ nhãn và hộp chọn mặc dù validator báo chiều cao dropdown nhỏ. Tổng cộng validator ghi 0 lỗi và 14 cảnh báo, trong đó có hai nhóm schema public chưa tải được từ các định nghĩa do Desktop ghi. Ảnh `N7_02A` ghi nhận kiểm thử lọc trước khi bổ sung màu đỏ theo dấu cho biểu đồ quý. Nội dung, số liệu và ngữ cảnh của ảnh giữ nguyên theo lần chụp.

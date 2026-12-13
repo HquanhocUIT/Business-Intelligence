@@ -14,3 +14,5 @@
 *.xlsx binary
 *.bak binary
 *.abf binary
+# Preserve the original manual N7 validation export, including its CRLF and final empty line.
+evidence/power_bi/N7_02C_Time_Business_Question_Validation.csv -text whitespace=cr-at-eol,-blank-at-eof

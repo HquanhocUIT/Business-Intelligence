@@ -16,6 +16,9 @@ Dùng một bộ dữ liệu và code chung. Kế hoạch DOCX trong `docs/` là
 tham khảo; số liệu và kết quả sơ bộ phải được kiểm chứng bằng lần chạy thực tế.
 Project BI, backup và báo cáo ngoài workspace ghi link tại `docs/handover.md`.
 
+- Trên máy Nguyên, toàn bộ công việc thực hiện trong duy nhất `E:\project\Business-Intelligence`. Chuyển nhánh ngay trong workspace này. Chỉ tạo clone, worktree hoặc thư mục dự án bên ngoài khi người dùng cấp phép rõ ràng.
+- Lưu bản bàn giao, công cụ cài riêng và tệp tạm của máy vào `deliverables/`, `.tools/` và `.tmp/` trong repo. Các thư mục này được Git bỏ qua. Đường dẫn tương đối tính từ checkout hiện tại để giữ nguyên cách thiết lập của Quân.
+
 ## 2. Git và bàn giao
 
 - Dùng repo `HquanhocUIT/Business-Intelligence` theo luồng **feature → dev → main**.

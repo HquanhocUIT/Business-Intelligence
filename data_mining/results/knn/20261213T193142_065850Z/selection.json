@@ -1,0 +1,29 @@
+{
+  "primary_feature_set": "features_15",
+  "selection_order": {
+    "f1_loss": "descending",
+    "recall_loss": "descending",
+    "precision_loss": "descending",
+    "n_neighbors": "ascending",
+    "metric": "ascending",
+    "weights": "ascending",
+    "feature_set": "ascending"
+  },
+  "selected": [
+    {
+      "feature_set": "features_15",
+      "n_neighbors": 7,
+      "weights": "distance",
+      "metric": "manhattan"
+    },
+    {
+      "feature_set": "features_16",
+      "n_neighbors": 5,
+      "weights": "distance",
+      "metric": "manhattan"
+    }
+  ],
+  "positive_class": 1,
+  "threshold": 0.5,
+  "comparison": "strictly greater than"
+}

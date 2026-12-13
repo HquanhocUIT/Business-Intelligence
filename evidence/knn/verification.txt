@@ -1,0 +1,37 @@
+No broken requirements found.
+compileall: PASS
+test_export_preserves_exact_row_identity (test_knn.KNNContractTests.test_export_preserves_exact_row_identity) ... ok
+test_feature_sets_preserve_source_contract (test_knn.KNNContractTests.test_feature_sets_preserve_source_contract) ... ok
+test_shared_target_and_temporal_populations (test_knn.KNNContractTests.test_shared_target_and_temporal_populations) ... ok
+test_grid_metric_compatibility_and_reload (test_knn.KNNPipelineTests.test_grid_metric_compatibility_and_reload) ... ok
+test_positive_class_mapping_and_metrics (test_knn.KNNPipelineTests.test_positive_class_mapping_and_metrics) ... ok
+test_scaler_and_encoder_learn_only_training_values (test_knn.KNNPipelineTests.test_scaler_and_encoder_learn_only_training_values) ... ok
+test_shared_runtime_fits_models_and_handles_unseen_categories (test_ml_environment.MLRuntimeTests.test_shared_runtime_fits_models_and_handles_unseen_categories) ... ok
+test_crlf_and_decomposed_unicode_are_supported (test_pr_format.PullRequestFormatTests.test_crlf_and_decomposed_unicode_are_supported) ... ok
+test_duplicate_section_rejected (test_pr_format.PullRequestFormatTests.test_duplicate_section_rejected) ... ok
+test_empty_placeholder_or_comment_only_section_rejected (test_pr_format.PullRequestFormatTests.test_empty_placeholder_or_comment_only_section_rejected) ... ok
+test_headings_inside_comments_or_code_are_ignored (test_pr_format.PullRequestFormatTests.test_headings_inside_comments_or_code_are_ignored) ... ok
+test_invalid_titles (test_pr_format.PullRequestFormatTests.test_invalid_titles) ... ok
+test_missing_or_reordered_sections (test_pr_format.PullRequestFormatTests.test_missing_or_reordered_sections) ... ok
+test_screenshot_link_or_test_log_counts_as_evidence (test_pr_format.PullRequestFormatTests.test_screenshot_link_or_test_log_counts_as_evidence) ... ok
+test_valid_titles_with_scope_and_vietnamese (test_pr_format.PullRequestFormatTests.test_valid_titles_with_scope_and_vietnamese) ... ok
+test_deleted_head_repo_rejected (test_pr_policy.PullRequestPolicyTests.test_deleted_head_repo_rejected) ... ok
+test_feature_to_dev_allowed (test_pr_policy.PullRequestPolicyTests.test_feature_to_dev_allowed) ... ok
+test_feature_to_main_rejected_even_for_owner (test_pr_policy.PullRequestPolicyTests.test_feature_to_main_rejected_even_for_owner) ... ok
+test_fork_named_dev_cannot_promote_to_main (test_pr_policy.PullRequestPolicyTests.test_fork_named_dev_cannot_promote_to_main) ... ok
+test_main_to_dev_rejected (test_pr_policy.PullRequestPolicyTests.test_main_to_dev_rejected) ... ok
+test_other_author_cannot_promote_dev_to_main (test_pr_policy.PullRequestPolicyTests.test_other_author_cannot_promote_dev_to_main) ... ok
+test_owner_can_promote_dev_to_main (test_pr_policy.PullRequestPolicyTests.test_owner_can_promote_dev_to_main) ... ok
+test_unexpected_base_repo_or_branch_rejected (test_pr_policy.PullRequestPolicyTests.test_unexpected_base_repo_or_branch_rejected) ... ok
+test_delivered_split_row_ids_do_not_overlap (test_project_contract.ProjectContractTests.test_delivered_split_row_ids_do_not_overlap) ... ok
+test_installed_dependencies_match_shared_pins (test_project_contract.ProjectContractTests.test_installed_dependencies_match_shared_pins) ... ok
+test_shared_features_exclude_target_and_identifiers (test_project_contract.ProjectContractTests.test_shared_features_exclude_target_and_identifiers) ... ok
+test_temporal_split_is_ordered_and_disjoint (test_project_contract.ProjectContractTests.test_temporal_split_is_ordered_and_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.447s
+
+OK
+PASS features_16: 3312 source-aligned predictions, metrics and exact model replay
+PASS features_15: 3312 source-aligned predictions, metrics and exact model replay
+PASS reproducibility: validation grid, selections, test metrics and exact exports match

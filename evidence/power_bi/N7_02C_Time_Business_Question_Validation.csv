@@ -1,0 +1,4 @@
+BusinessQuestionID,OriginalQuestion,Visual,SQLPeriod,SQLValue,DAXPeriod,DAXValue,Result,Interpretation
+01,Tháng có doanh thu cao nhất — YearMonth,Monthly Sales Trend,201711,118447.8250,201711,118447.8250,PASS,Tháng 11 năm 2017 đạt doanh thu cao nhất trong 48 tháng
+02,Quý có lợi nhuận cao nhất — YearQuarter,Quarterly Profit Performance,20164,38139.8593,20164,38139.8593,PASS,Quý 4 năm 2016 đạt tổng lợi nhuận cao nhất trong 16 quý
+

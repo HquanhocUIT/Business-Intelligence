@@ -68,7 +68,7 @@ Test 2017 được giữ ngoài mọi lựa chọn và bước fit của N8, nh�
 
 ## Bàn giao và tái lập
 
-Run cục bộ chính nằm tại **E:/project/BI-Superstore-Deliverables/knn/20261213T193142_065850Z**. Hai CSV test_predictions_features_15.csv và test_predictions_features_16.csv có 3.312 dòng mỗi file. Khóa logic sau khi gộp là (Model, FeatureSet, RowID). RowID giữ đúng khóa nguồn. OrderID là chuỗi và OrderDate dùng yyyy-mm-dd. Split=test, Model=knn. ActualIsLoss và PredictedIsLoss là 0/1. LossProbability là tỷ trọng phiếu lớp 1, Threshold=0.50 và IsCorrect là Boolean. N9 có thể join về FactSales theo RowID và lọc hoặc giữ grain theo model và feature set để tránh nhân đôi dòng khi gộp hai thí nghiệm.
+Run cục bộ chính nằm tại **deliverables/knn/20261213T193142_065850Z**. Hai CSV test_predictions_features_15.csv và test_predictions_features_16.csv có 3.312 dòng mỗi file. Khóa logic sau khi gộp là (Model, FeatureSet, RowID). RowID giữ đúng khóa nguồn. OrderID là chuỗi và OrderDate dùng yyyy-mm-dd. Split=test, Model=knn. ActualIsLoss và PredictedIsLoss là 0/1. LossProbability là tỷ trọng phiếu lớp 1, Threshold=0.50 và IsCorrect là Boolean. N9 có thể join về FactSales theo RowID và lọc hoặc giữ grain theo model và feature set để tránh nhân đôi dòng khi gộp hai thí nghiệm.
 
 Hai pipeline knn_features_15.joblib và knn_features_16.joblib chứa preprocessing và các quan sát fit đã biến đổi. Các file này và CSV từng dòng chỉ ở thư mục bàn giao cục bộ. Git chứa số liệu tổng hợp, metadata, code và biểu đồ. [Metadata, phiên bản và checksum](../data_mining/results/knn/20261213T193142_065850Z/run.json)
 
@@ -78,19 +78,19 @@ Chạy từ repo bằng Python 3.11.9 và requirements đã pin. Dùng .venv hi�
 py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 $python = '.\.venv\Scripts\python.exe'
-$artifacts = 'E:/project/BI-Superstore-Deliverables/knn'
-& $python -m data_mining.src.knn.experiment --output-dir $artifacts
-$run = (Get-ChildItem $artifacts -Directory | Sort-Object Name | Select-Object -Last 1).FullName
+$artifacts = 'deliverables/knn'
+& $python -m data_mining.src.knn
+$run = (Get-ChildItem $artifacts -Directory | Where-Object Name -Match '^\d{8}T' | Sort-Object Name | Select-Object -Last 1).FullName
 & $python -m data_mining.src.knn.verify_run $run
 & $python -m pip check
 & $python -m compileall -q data_mining scripts tests
 & $python -m unittest discover -s tests -v
 ```
 
-Lệnh experiment thực hiện tuning, khóa tham số, refit, đánh giá và xuất file trong một thư mục run mới. Để đối chiếu hai lần chạy, truyền thêm --compare-to với thư mục run trước vào verify_run. Để vẽ lại biểu đồ, cài matplotlib riêng ở thư mục công cụ, ngoài môi trường requirements chung.
+Lệnh data_mining.src.knn thực hiện tuning, khóa tham số, refit, đánh giá và xuất file trong một thư mục run mới. Để đối chiếu hai lần chạy, truyền thêm --compare-to với thư mục run trước vào verify_run. Để vẽ lại biểu đồ, cài matplotlib riêng ở thư mục công cụ, ngoài môi trường requirements chung.
 
 ```powershell
-$plotTools = 'E:/project/BI-Superstore-Deliverables/knn-tools'
+$plotTools = '.tools/knn-tools'
 & $python -m pip install --target $plotTools -c requirements.txt matplotlib==3.10.8
 $env:PYTHONPATH = $plotTools
 & $python -m data_mining.src.knn.plot_results $run "$run/figures"
@@ -113,6 +113,6 @@ Remove-Item Env:PYTHONPATH
 | N8.8 Export và tái lập | PASS | Hai file CSV đủ và duy nhất RowID từng bộ, reload hai pipeline lặp lại đúng điểm và lớp. Hai lần chạy khớp cả grid nếu loại thời lượng, lựa chọn, metric và CSV dự đoán. |
 | Regression | PASS | 27/27 unit tests, gồm 21 test cũ và 6 test N8. pip check và compileall thành công. |
 | Tài liệu | PASS | Báo cáo, lệnh tái lập, hướng dẫn bảo vệ và hợp đồng bàn giao trong Git. |
-| N8.9 Git | PENDING tại thời điểm ghi báo cáo | Kết quả CI và merge được ghi trên PR vào dev. |
+| N8.9 Git | PASS | PR #22 vào dev, CI Windows và Ubuntu, PR policy và PR format đạt. |
 
 Codex hỗ trợ đọc repository, viết pipeline và kiểm thử, thực thi thí nghiệm, tạo biểu đồ từ output và soạn tài liệu. Log regression, xác minh export và validation RF nằm cùng thư mục bàn giao. N9 sẽ đọc CSV dự đoán để đối chiếu RF và tích hợp Power BI.

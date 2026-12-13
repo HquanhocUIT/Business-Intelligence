@@ -2,7 +2,7 @@
 
 ## Dự án và nguồn dữ liệu
 
-Dự án chỉnh sửa được nằm tại `E:\project\BI-Superstore-Deliverables\powerbi\Superstore_BI\Superstore_BI.pbip`. Power BI Desktop 2.160.1233.0 mở và refresh dự án thành công trên máy Nguyên. N6 dùng Import từ `DESKTOP-03BTI4P\HOANGNGUYEN`, cơ sở dữ liệu `SuperstoreDW`, qua Windows Authentication. Repo hiện chưa ghi nhận yêu cầu bắt buộc Power BI dùng SSAS Cube. Nguồn kết nối cuối cùng dùng khi nộp vẫn theo xác nhận của giảng viên.
+Dự án chỉnh sửa được nằm tại `deliverables/powerbi/Superstore_BI/Superstore_BI.pbip`. Power BI Desktop 2.160.1233.0 mở và refresh dự án thành công trên máy Nguyên. N6 dùng Import từ `DESKTOP-03BTI4P\HOANGNGUYEN`, cơ sở dữ liệu `SuperstoreDW`, qua Windows Authentication. Repo hiện chưa ghi nhận yêu cầu bắt buộc Power BI dùng SSAS Cube. Nguồn kết nối cuối cùng dùng khi nộp vẫn theo xác nhận của giảng viên.
 
 PBIP liên kết semantic model TMDL và report PBIR. Bảy phân vùng M đọc đúng bảy bảng dbo qua `Sql.Database(WarehouseServer, WarehouseDatabase)`. Thông tin xác thực được Power BI quản lý trên máy chạy. Cache và thiết lập cá nhân trong `.pbi` không đưa vào Git hoặc gói chia sẻ.
 
@@ -50,7 +50,7 @@ PBIP liên kết semantic model TMDL và report PBIR. Bảy phân vùng M đọc
 
 Power BI Desktop 2.160.1233.0 có thể ghi lại shortcut thiếu $schema và phiên bản schema report/visual chưa có ở URL công khai khi lưu. Tệp bàn giao đã được đưa về các schema công khai mà Report Authoring CLI xác thực được. Cần chạy lại validator sau các lần lưu tiếp theo.
 
-Đã chạy truy vấn SQL chỉ đọc và các truy vấn DAX thực tế qua MCP ở chế độ chỉ đọc sau khi Desktop refresh. [Biên bản CSV](../evidence/power_bi/N6_07_Final_Acceptance_Test.csv) có **189 PASS, 0 FAIL**, gồm 108 đối chiếu giá trị ở chín ngữ cảnh và 81 kiểm tra bảng, relationship, metadata và chất lượng. Tiền dùng dung sai 0,00005, Average Order Value dùng 10⁻⁹, phần trăm dưới dạng phân số dùng 10⁻¹², và số đếm phải khớp tuyệt đối. Với ngữ cảnh không có dòng, đối chiếu SQL NULL với DAX BLANK. Truy vấn, kết quả thô và metadata ở `E:\project\BI-Superstore-Deliverables\powerbi\N6_Validation`.
+Đã chạy truy vấn SQL chỉ đọc và các truy vấn DAX thực tế qua MCP ở chế độ chỉ đọc sau khi Desktop refresh. [Biên bản CSV](../evidence/power_bi/N6_07_Final_Acceptance_Test.csv) có **189 PASS, 0 FAIL**, gồm 108 đối chiếu giá trị ở chín ngữ cảnh và 81 kiểm tra bảng, relationship, metadata và chất lượng. Tiền dùng dung sai 0,00005, Average Order Value dùng 10⁻⁹, phần trăm dưới dạng phân số dùng 10⁻¹², và số đếm phải khớp tuyệt đối. Với ngữ cảnh không có dòng, đối chiếu SQL NULL với DAX BLANK. Truy vấn, kết quả thô và metadata ở `deliverables/powerbi/N6_Validation`.
 
 | Bộ lọc | Sales lines | Orders | Customers | Sales | Profit | Loss rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |

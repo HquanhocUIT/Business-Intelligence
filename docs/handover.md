@@ -114,3 +114,12 @@ Keep .bak, SSIS project/.ispac, .vs/bin/obj and user settings outside Git.
 - PBIP chỉnh sửa được tại `E:\project\BI-Superstore-Deliverables\powerbi\Superstore_BI\Superstore_BI.pbip`. Bản PBIX từ Power BI Desktop Save As tại `E:\project\BI-Superstore-Deliverables\powerbi\Superstore_BI.pbix`.
 - Xác minh lại 189 kiểm tra N6, 458 giá trị SQL–DAX N7 và 86 giá trị đọc từ ảnh MDX đã lưu của Quân. [Hướng dẫn N7 và bộ lọc](N7_POWER_BI.md) · [Biên bản nghiệm thu](../evidence/power_bi/N7_09_Final_Acceptance_Test.csv).
 - Đối chiếu đầy đủ cần kết quả SSAS Superstore Sales và ba Pivot `Sales_Profit_By_Time`, `Category_Region`, `BQ10_Ship_Mode`. [Bảng đối chiếu chung](reconciliation.csv).
+
+
+## N8 KNN classification
+
+Run 20261213T193142_065850Z contains the validation grid, 2017 test evaluation and two verified prediction exports. The 15-feature configuration was selected on Validation 2016. Its test F1 for the loss class was 0.8231.
+
+The local delivery folder is E:/project/BI-Superstore-Deliverables/knn/20261213T193142_065850Z. It contains test_predictions_features_15.csv and test_predictions_features_16.csv (3,312 sales lines each) plus the matching joblib pipelines. Join by source RowID and retain Model and FeatureSet as experiment identifiers. The row-level exports and fitted models stay in local storage.
+
+[N8 evaluation, reproduction and acceptance](N8_KNN.md) · [Vietnamese defense guide](N8_KNN_DEFENSE_GUIDE.md)

@@ -1,0 +1,37 @@
+{
+  "source_sha256": "58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97",
+  "rows": 9994,
+  "columns": 21,
+  "orders": 5009,
+  "customers": 793,
+  "loss_rows": 1871,
+  "missing_source_cells": 0,
+  "row_id_overlap": 0,
+  "order_id_overlap": 0,
+  "splits": [
+    {
+      "split": "train",
+      "rows": 4095,
+      "loss_rows": 774,
+      "orders": 2007,
+      "start": "2014-01-03",
+      "end": "2015-12-31"
+    },
+    {
+      "split": "validation",
+      "rows": 2587,
+      "loss_rows": 477,
+      "orders": 1315,
+      "start": "2016-01-02",
+      "end": "2016-12-31"
+    },
+    {
+      "split": "test",
+      "rows": 3312,
+      "loss_rows": 620,
+      "orders": 1687,
+      "start": "2017-01-01",
+      "end": "2017-12-30"
+    }
+  ]
+}

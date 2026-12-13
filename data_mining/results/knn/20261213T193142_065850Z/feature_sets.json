@@ -1,0 +1,90 @@
+{
+  "features_16": {
+    "columns": [
+      "Sales",
+      "Quantity",
+      "Discount",
+      "Category",
+      "Sub-Category",
+      "Product Name",
+      "Segment",
+      "Ship Mode",
+      "City",
+      "State",
+      "Postal Code",
+      "Region",
+      "Year",
+      "Quarter",
+      "Month",
+      "Weekday"
+    ],
+    "numeric": [
+      "Sales",
+      "Quantity",
+      "Discount",
+      "Year",
+      "Quarter",
+      "Month",
+      "Weekday"
+    ],
+    "categorical": [
+      "Category",
+      "Sub-Category",
+      "Product Name",
+      "Segment",
+      "Ship Mode",
+      "City",
+      "State",
+      "Postal Code",
+      "Region"
+    ],
+    "excluded_from_full": [],
+    "encoded_train": 2546,
+    "train_matrix": "sparse",
+    "encoded_refit": 2910
+  },
+  "features_15": {
+    "columns": [
+      "Sales",
+      "Quantity",
+      "Discount",
+      "Category",
+      "Sub-Category",
+      "Product Name",
+      "Segment",
+      "Ship Mode",
+      "City",
+      "State",
+      "Postal Code",
+      "Region",
+      "Year",
+      "Quarter",
+      "Month"
+    ],
+    "numeric": [
+      "Sales",
+      "Quantity",
+      "Discount",
+      "Year",
+      "Quarter",
+      "Month"
+    ],
+    "categorical": [
+      "Category",
+      "Sub-Category",
+      "Product Name",
+      "Segment",
+      "Ship Mode",
+      "City",
+      "State",
+      "Postal Code",
+      "Region"
+    ],
+    "excluded_from_full": [
+      "Weekday"
+    ],
+    "encoded_train": 2545,
+    "train_matrix": "sparse",
+    "encoded_refit": 2909
+  }
+}

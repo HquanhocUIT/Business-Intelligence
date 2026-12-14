@@ -1,0 +1,77 @@
+EvidenceLocator,TestID,Group,Metric,ExcelDocumentValue,PowerBIDAX,DAXAtDisplayedPrecision,Result
+Quan original Figure 17 (chart source grid),Excel2017Cells,Furniture / Central,Sales,44522.2712,44522.2712,44522.2712,PASS
+Quan original Figure 22,Excel2017Cells,Furniture / Central,Profit,-1281.2808,-1281.2808,-1281.2808,PASS
+Quan original Figure 22,Excel2017Cells,Furniture / Central,Rate,66.44,0.6644295302013423,66.44,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cells,Furniture / East,Sales,60853.861,60853.861,60853.861,PASS
+Quan original Figure 22,Excel2017Cells,Furniture / East,Profit,2180.1244,2180.1244,2180.1244,PASS
+Quan original Figure 22,Excel2017Cells,Furniture / East,Rate,28.43,0.28426395939086296,28.43,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cells,Furniture / South,Sales,38305.4255,38305.4255,38305.4255,PASS
+Quan original Figure 22,Excel2017Cells,Furniture / South,Profit,-584.396,-584.396,-584.396,PASS
+Quan original Figure 22,Excel2017Cells,Furniture / South,Rate,24.77,0.24770642201834864,24.77,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cells,Furniture / West,Sales,71705.7115,71705.7115,71705.7115,PASS
+Quan original Figure 22,Excel2017Cells,Furniture / West,Profit,2703.9437,2703.9437,2703.9437,PASS
+Quan original Figure 22,Excel2017Cells,Furniture / West,Rate,22.94,0.22943722943722944,22.94,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cat,Furniture,Sales,215387.2692,215387.2692,215387.2692,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cells,Office Supplies / Central,Sales,58770.544,58770.544,58770.544,PASS
+Quan original Figure 22,Excel2017Cells,Office Supplies / Central,Profit,85.4777,85.4777,85.4777,PASS
+Quan original Figure 22,Excel2017Cells,Office Supplies / Central,Rate,26.35,0.2634730538922156,26.35,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cells,Office Supplies / East,Sales,65090.613,65090.613,65090.613,PASS
+Quan original Figure 22,Excel2017Cells,Office Supplies / East,Profit,11749.5203,11749.5203,11749.5203,PASS
+Quan original Figure 22,Excel2017Cells,Office Supplies / East,Rate,14.13,0.1412639405204461,14.13,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cells,Office Supplies / South,Sales,39772.512,39772.512,39772.512,PASS
+Quan original Figure 22,Excel2017Cells,Office Supplies / South,Profit,5780.4151,5780.4151,5780.4151,PASS
+Quan original Figure 22,Excel2017Cells,Office Supplies / South,Rate,16.35,0.16346153846153846,16.35,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cells,Office Supplies / West,Sales,82463.506,82463.506,82463.506,PASS
+Quan original Figure 22,Excel2017Cells,Office Supplies / West,Profit,22121.2086,22121.2086,22121.2086,PASS
+Quan original Figure 22,Excel2017Cells,Office Supplies / West,Rate,5.68,0.05683563748079877,5.68,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cat,Office Supplies,Sales,246097.175,246097.175,246097.175,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cells,Technology / Central,Sales,43805.313,43805.313,43805.313,PASS
+Quan original Figure 22,Excel2017Cells,Technology / Central,Profit,8746.6473,8746.6473,8746.6473,PASS
+Quan original Figure 22,Excel2017Cells,Technology / Central,Rate,12.50,0.125,12.50,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cells,Technology / East,Sales,87138.43,87138.43,87138.43,PASS
+Quan original Figure 22,Excel2017Cells,Technology / East,Profit,19300.9167,19300.9167,19300.9167,PASS
+Quan original Figure 22,Excel2017Cells,Technology / East,Rate,24.19,0.24193548387096775,24.19,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cells,Technology / South,Sales,44827.92,44827.92,44827.92,PASS
+Quan original Figure 22,Excel2017Cells,Technology / South,Profit,3652.8888,3652.8888,3652.8888,PASS
+Quan original Figure 22,Excel2017Cells,Technology / South,Rate,12.37,0.12371134020618557,12.37,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cells,Technology / West,Sales,95959.148,95959.148,95959.148,PASS
+Quan original Figure 22,Excel2017Cells,Technology / West,Profit,18983.8038,18983.8038,18983.8038,PASS
+Quan original Figure 22,Excel2017Cells,Technology / West,Rate,7.51,0.07511737089201878,7.51,PASS
+Quan original Figure 17 (chart source grid),Excel2017Cat,Technology,Sales,271730.811,271730.811,271730.811,PASS
+Quan original Figure 17 (chart source grid),Excel2017Reg,Central,Sales,147098.1282,147098.1282,147098.1282,PASS
+Quan original Figure 22,Excel2017Reg,Central,Profit,7550.8442,7550.8442,7550.8442,PASS
+Quan original Figure 22,Excel2017Reg,Central,Rate,31.75,0.31748071979434445,31.75,PASS
+Quan original Figure 17 (chart source grid),Excel2017Reg,East,Sales,213082.904,213082.904,213082.904,PASS
+Quan original Figure 22,Excel2017Reg,East,Profit,33230.5614,33230.5614,33230.5614,PASS
+Quan original Figure 22,Excel2017Reg,East,Rate,19.22,0.19218241042345277,19.22,PASS
+Quan original Figure 17 (chart source grid),Excel2017Reg,South,Sales,122905.8575,122905.8575,122905.8575,PASS
+Quan original Figure 22,Excel2017Reg,South,Profit,8848.9079,8848.9079,8848.9079,PASS
+Quan original Figure 22,Excel2017Reg,South,Rate,17.37,0.17374517374517376,17.37,PASS
+Quan original Figure 17 (chart source grid),Excel2017Reg,West,Sales,250128.3655,250128.3655,250128.3655,PASS
+Quan original Figure 22,Excel2017Reg,West,Profit,43808.9561,43808.9561,43808.9561,PASS
+Quan original Figure 22,Excel2017Reg,West,Rate,9.68,0.09680365296803653,9.68,PASS
+Quan original Figure 17 (chart source grid),Excel2017All,,Sales,733215.2552,733215.2552,733215.2552,PASS
+Quan original Figures 18 and 19,BQ10,First Class,Orders,787,787,787,PASS
+Quan original Figures 18 and 19,BQ10,Same Day,Orders,264,264,264,PASS
+Quan original Figures 18 and 19,BQ10,Second Class,Orders,964,964,964,PASS
+Quan original Figures 18 and 19,BQ10,Standard Class,Orders,2994,2994,2994,PASS
+Quan original Figures 18 and 19,ExcelShipAll,,Orders,5009,5009,5009,PASS
+Quan original Figure 20,ExcelTimeYear,2014,Sales,484247.4981,484247.4981,484247.4981,PASS
+Quan original Figure 20,ExcelTimeYear,2014,Profit,49543.9741,49543.9741,49543.9741,PASS
+Quan original Figure 20,ExcelTimeYear,2015,Sales,470532.509,470532.509,470532.509,PASS
+Quan original Figure 20,ExcelTimeYear,2015,Profit,61618.6037,61618.6037,61618.6037,PASS
+Quan original Figure 20,ExcelTimeYear,2016,Sales,609205.598,609205.598,609205.598,PASS
+Quan original Figure 20,ExcelTimeYear,2016,Profit,81795.1743,81795.1743,81795.1743,PASS
+Quan original Figure 20,ExcelTimeYear,2017,Sales,733215.2552,733215.2552,733215.2552,PASS
+Quan original Figure 20,ExcelTimeYear,2017,Profit,93439.2696,93439.2696,93439.2696,PASS
+Quan original Figure 20,ExcelTimeQuarter,2017 / 20171,Sales,123144.8602,123144.8602,123144.8602,PASS
+Quan original Figure 20,ExcelTimeQuarter,2017 / 20171,Profit,23506.2026,23506.2026,23506.2026,PASS
+Quan original Figure 20,ExcelTimeQuarter,2017 / 20172,Sales,133764.372,133764.372,133764.372,PASS
+Quan original Figure 20,ExcelTimeQuarter,2017 / 20172,Profit,15499.2085,15499.2085,15499.2085,PASS
+Quan original Figure 20,ExcelTimeQuarter,2017 / 20173,Sales,196251.956,196251.956,196251.956,PASS
+Quan original Figure 20,ExcelTimeQuarter,2017 / 20173,Profit,26985.1325,26985.1325,26985.1325,PASS
+Quan original Figure 20,ExcelTimeQuarter,2017 / 20174,Sales,280054.067,280054.067,280054.067,PASS
+Quan original Figure 20,ExcelTimeQuarter,2017 / 20174,Profit,27448.726,27448.726,27448.726,PASS
+Quan original Figure 20,ExcelTimeAll,,Sales,2297200.86,2297200.8603,2297200.86,PASS
+Quan original Figure 20,ExcelTimeAll,,Profit,286397.0217,286397.0217,286397.0217,PASS
+"Quan original Table 3 (reported, not visible at month level)",ExcelTimeMonth,2017 / 20174 / 201711,Sales,118447.8250,118447.825,118447.8250,PASS

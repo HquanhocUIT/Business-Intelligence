@@ -154,3 +154,9 @@ Trên máy Nguyên, MCP Power BI dùng `node` để gọi `.tools/powerbi/node_m
 ## N9 Model comparison and Power BI
 
 The experiment files are in deliverables/ml_integration within the original workspace. Two RF row-level exports and the verified KNN replay feed the four-experiment Power BI import. The production Power BI paths stay under deliverables/powerbi; the pre-change PBIP/PBIX checkpoint is in .tmp/n9-prechange. The refreshed PBIP passed 880 live ML DAX checks and 1,240 existing BI checks. Check the interaction evidence, final PBIX and Git acceptance entries before delivery. [N9 reproduction and acceptance](N9_ML_INTEGRATION.md)
+
+## N10 final submission
+
+- The editable UIT report and PDF are in the local \`deliverables/report\` folder. The N9 Power BI deliverables are under \`deliverables/powerbi\`.
+- See [submission manifest and receiver instructions](N10_SUBMISSION_MANIFEST.md), [final demo and defense guide](N10_DEMO_DEFENSE_GUIDE.md) and [system acceptance](../evidence/final/N10_Final_System_Acceptance.csv).
+- The final deliverables preserve the original report and document which SSAS and Excel files the teammate still needs to supply for live reconciliation.

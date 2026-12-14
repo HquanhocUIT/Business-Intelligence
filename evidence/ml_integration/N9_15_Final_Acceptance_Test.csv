@@ -15,16 +15,16 @@ Prediction import,PASS,"Refreshed PBIP has 13248 predictions, 3312 distinct RowI
 ML DAX correctness,PASS,880/880 Python-DAX fields passed across 46 contexts on the refreshed Desktop model
 Empty denominator test in Desktop,PASS,Actual Desktop DAX returned BLANK for empty and undefined contexts
 Model switch interaction,PENDING,DAX passed for all four experiments; manual slicer clicks requested because Desktop input is unavailable
-Risk analysis page,PASS,Native PBIR page renders in Desktop after Refresh; final default capture to verify
-Comparison page,PASS,Refreshed Desktop rendered charts and both comparison tables; test table enlarged to show all four rows
-Data-bearing rendering,PENDING,Data-bearing comparison reviewed; awaiting final settled captures of both pages
+Risk analysis page,PASS,Final Bridge screenshot verified with RF 16 and all filters
+Comparison page,PASS,Final Bridge screenshot verified with all four rows in both comparison tables
+Data-bearing rendering,PASS,Desktop Bridge final screenshots of 06 and 07 inspected; no spinner tooltip or pointer obstructs data
 Existing BI regression,PASS,1240 unchanged N6/N7 comparisons via live Desktop DAX
 Existing seven page definitions,PASS,"All 7 original page definitions, 81 visuals and 7 TMDL table definitions retained semantically"
 PBIR validation,PASS,0 errors and 14 inherited warnings after fixing N9 textbox and restoring supported schema declarations
 PBIP reopen,PENDING,Saved refreshed PBIP connected and reloaded; separate open verification pending
 PBIX update and reopen,PENDING,Existing PBIX backed up and manual Desktop Save As requested
 ML evidence,PASS,Aggregate CSV and generated experiment plots
-Power BI acceptance evidence,PENDING,Live DAX and model checks recorded; settled page images and manual interaction evidence pending
+Power BI acceptance evidence,PENDING,Live DAX model checks and both default screenshots saved; manual interaction evidence pending
 Documentation,PASS,Method and Vietnamese defense guide include executed results and limitations
 Automated tests,PASS,31 unittest cases plus pip check and compileall
 Direct Excel and SSAS reconciliation,PENDING,Existing reconciliation preserved

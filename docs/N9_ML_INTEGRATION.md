@@ -68,7 +68,7 @@ Trình sinh PBIP dùng lại các visual mẫu N7. PBIP/PBIX production nằm tr
 | N9.1 Workspace và đồng bộ | PASS | Một worktree. Stash cũ đã được đối chiếu với PR #23, giữ nguyên. |
 | N9.2–N9.5 Dự đoán và so sánh | PASS | Hai export RF, replay hai pipeline KNN, 13.248 dự đoán khớp SQL và nhãn nguồn. |
 | N9.6 Model và ML DAX | PASS | Desktop nạp 13.248 dự đoán, 3.312 RowID và 4 bản ghi thí nghiệm, có hai quan hệ 1–n một chiều. [Bằng chứng cấu trúc](../evidence/ml_integration/N9_07_PowerBI_Model_Validation.json). |
-| N9.7 Hai trang và tương tác | PENDING | Hai trang đã render với dữ liệu sau Refresh. Cần xác minh ảnh bố cục cuối và thao tác trực tiếp trên các slicer. |
+| N9.7 Hai trang và tương tác | PENDING | Hai trang đã render đầy đủ dữ liệu. Ảnh bố cục cuối đã kiểm tra. Còn chờ thao tác trực tiếp trên slicer. |
 | PBIR | PASS | 0 lỗi, 14 cảnh báo sẵn có của N7. |
 | N9.8 Kiểm thử và hồi quy | PASS | 31 unit tests, pip check, compileall. 880/880 kiểm tra ML DAX và 1.240/1.240 đối chiếu N6/N7 trên model Desktop. |
 | PBIX và N9.9 Git | PENDING | Cần Save As, mở lại PBIX và xác minh đủ điều kiện merge. |
@@ -81,7 +81,7 @@ Trình sinh PBIP dùng lại các visual mẫu N7. PBIP/PBIX production nằm tr
 
 Power BI Desktop lưu lại hai file metadata mà không giữ khóa schema. Bổ sung lại URI Microsoft tương ứng cho shortcut PBIP version 1.0 và definition.pbir version 4.0, giữ nguyên tham chiếu artifact và semantic model. Bỏ tiêu đề trùng trong năm slicer mới để tránh cắt dòng, cập nhật vùng bảng test để hiển thị đủ bốn thí nghiệm, và giữ Outcome chỉ lọc bảng chi tiết của trang rủi ro. Cảnh báo 15 ban đầu gồm một textbox trang N9 thấp hơn mức tối thiểu. Tăng chiều cao textbox đã loại cảnh báo này.
 
-14 cảnh báo còn lại được phân loại như sau. Mười hai cảnh báo chiều cao dropdown là ba slicer trên mỗi trang Trends, Product, Geography và Discount. Các định nghĩa N7 được giữ, ảnh render bàn giao trước N9 cho thấy các combobox hiển thị. Hai cảnh báo schema là endpoint report 3.4.0 và visualContainer 2.15.0 trả HTTP 404 khi kiểm tra trực tiếp. Validator tiếp tục kiểm tra cấu trúc còn lại và Desktop vẫn mở report. Kiểm tra trước/sau xác nhận không đổi nội dung của 7 định nghĩa trang cũ, 81 visual và 7 bảng kho. [Microsoft Learn PBIP](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview) · [Microsoft Learn definition.pbir](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-report)
+14 cảnh báo còn lại được phân loại như sau. Mười hai cảnh báo chiều cao dropdown là ba slicer trên mỗi trang Trends, Product, Geography và Discount. Các định nghĩa N7 được giữ, ảnh render bàn giao trước N9 cho thấy các combobox hiển thị. Hai cảnh báo schema là endpoint report 3.4.0 và visualContainer 2.15.0 trả HTTP 404 khi kiểm tra trực tiếp. Validator tiếp tục kiểm tra cấu trúc còn lại và Desktop vẫn mở report. Kiểm tra trước/sau xác nhận không đổi nội dung của 7 định nghĩa trang cũ, 81 visual và 7 bảng kho. Xem [biên bản 15 cảnh báo](../evidence/ml_integration/N9_16_PBIR_Warning_Review.csv). [Microsoft Learn PBIP](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview) · [Microsoft Learn definition.pbir](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-report)
 
 ### Ngữ cảnh chụp ảnh
 
@@ -93,3 +93,5 @@ Power BI Desktop lưu lại hai file metadata mà không giữ khóa schema. B�
 | 06 Risk Analysis | KNN 15, mọi nhóm | 3.312 dòng, 620 dòng lỗ, 488 gắn cờ, 456 phát hiện, 164 bỏ sót | N9_12_Model_Switch_Validation.png |
 
 Ảnh đã kiểm tra đọc được lưu trong evidence/ml_integration/. Các ảnh tương tác thiếu giữ trạng thái PENDING trong CSV nghiệm thu. Khôi phục RF 16, các bộ lọc kho về All và Executive Overview làm trang mở đầu trước khi lưu PBIX.
+
+[Trang rủi ro](../evidence/ml_integration/N9_09_Loss_Prediction_Risk_Analysis.png) · [Trang so sánh](../evidence/ml_integration/N9_10_Machine_Learning_Comparison.png)

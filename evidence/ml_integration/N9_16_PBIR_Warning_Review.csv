@@ -1,0 +1,16 @@
+Diagnostic,File,Status,Disposition
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7020000000000000002/visuals/b7020000000000000009/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7020000000000000002/visuals/b7020000000000000010/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7020000000000000002/visuals/b7020000000000000011/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7030000000000000003/visuals/b7030000000000000014/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7030000000000000003/visuals/b7030000000000000015/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7030000000000000003/visuals/b7030000000000000016/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7040000000000000004/visuals/b7040000000000000014/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7040000000000000004/visuals/b7040000000000000015/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7040000000000000004/visuals/b7040000000000000016/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7050000000000000005/visuals/b7050000000000000014/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7050000000000000005/visuals/b7050000000000000015/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_SLICER_HEADER_MAY_CLIP,pages/a7050000000000000005/visuals/b7050000000000000016/visual.json,RETAINED,Inherited N7 dropdown geometry; existing page defines and renders the control
+PBIR_TEXTBOX_HEIGHT_BELOW_FLOOR,pages/a7090000000000000001/visuals/b7090000000000000002/visual.json,FIXED,N9 subtitle increased from 40 to 43 px; warning absent from final validation
+PBIR_SCHEMA_UNREACHABLE,report.json,COMPATIBILITY,https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json returned HTTP 404; Desktop renders PBIR
+PBIR_SCHEMA_UNREACHABLE,pages/df31ed4b094d750b8c59/visuals/08a405b4f138d9e143f2/visual.json,COMPATIBILITY,https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json returned HTTP 404; Desktop renders PBIR

@@ -21,11 +21,11 @@ Data-bearing rendering,PASS,Desktop Bridge final screenshots of 06 and 07 inspec
 Existing BI regression,PASS,1240 unchanged N6/N7 comparisons via live Desktop DAX
 Existing seven page definitions,PASS,"All 7 original page definitions, 81 visuals and 7 TMDL table definitions retained semantically"
 PBIR validation,PASS,0 errors and 14 inherited warnings after fixing N9 textbox and restoring supported schema declarations
-PBIP reopen,PENDING,Saved refreshed PBIP connected and reloaded; separate open verification pending
-PBIX update and reopen,PENDING,Existing PBIX backed up and manual Desktop Save As requested
+PBIP reopen,PASS,N10 reopened the editable nine-page project at Executive Overview after restoring the supported PBIR schema URI.
+PBIX update and reopen,PASS,"N10 exported via Desktop Save As and reopened the nine-page production PBIX; live DAX confirmed 13248 predictions, 3312 lines, four experiments, and unchanged BI totals."
 ML evidence,PASS,Aggregate CSV and generated experiment plots
-Power BI acceptance evidence,PENDING,Live DAX model checks and both default screenshots saved; manual interaction evidence pending
+Power BI acceptance evidence,PASS,"Both data-bearing pages rendered. Nguyen's two inspected screenshots show KNN 15 switching and Furniture, West, 0% filters."
 Documentation,PASS,Method and Vietnamese defense guide include executed results and limitations
 Automated tests,PASS,31 unittest cases plus pip check and compileall
 Direct Excel and SSAS reconciliation,PENDING,Existing reconciliation preserved
-Git integration,PENDING,Branch draft permitted; final merge waits for PBIX and interaction acceptance
+Git integration,PENDING,PR #24 targets dev; final status is authoritative in GitHub.

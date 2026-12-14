@@ -68,10 +68,10 @@ Trình sinh PBIP dùng lại các visual mẫu N7. PBIP/PBIX production nằm tr
 | N9.1 Workspace và đồng bộ | PASS | Một worktree. Stash cũ đã được đối chiếu với PR #23, giữ nguyên. |
 | N9.2–N9.5 Dự đoán và so sánh | PASS | Hai export RF, replay hai pipeline KNN, 13.248 dự đoán khớp SQL và nhãn nguồn. |
 | N9.6 Model và ML DAX | PASS | Desktop nạp 13.248 dự đoán, 3.312 RowID và 4 bản ghi thí nghiệm, có hai quan hệ 1–n một chiều. [Bằng chứng cấu trúc](../evidence/ml_integration/N9_07_PowerBI_Model_Validation.json). |
-| N9.7 Hai trang và tương tác | PENDING | Hai trang đã render đầy đủ dữ liệu. Ảnh bố cục cuối đã kiểm tra. Còn chờ thao tác trực tiếp trên slicer. |
+| N9.7 Hai trang và tương tác | PASS | Hai trang đã render. Hai ảnh do Nguyên chụp xác nhận đổi thí nghiệm KNN 15 và lọc Furniture, West, 0%. |
 | PBIR | PASS | 0 lỗi, 14 cảnh báo sẵn có của N7. |
 | N9.8 Kiểm thử và hồi quy | PASS | 31 unit tests, pip check, compileall. 880/880 kiểm tra ML DAX và 1.240/1.240 đối chiếu N6/N7 trên model Desktop. |
-| PBIX và N9.9 Git | PENDING | Cần Save As, mở lại PBIX và xác minh đủ điều kiện merge. |
+| PBIX | PASS | N10 đã tạo bằng Desktop Save As, mở lại tệp bàn giao chín trang, kiểm tra DAX live và trang mở đầu. |
 
 ### Model và DAX
 
@@ -92,6 +92,6 @@ Power BI Desktop lưu lại hai file metadata mà không giữ khóa schema. B�
 | 06 Risk Analysis | KNN 15, Furniture, West, 0% | 107 dòng, không có dòng lỗ hoặc dự đoán lỗ, F1 trống | N9_11_Risk_Analysis_Filtered.png |
 | 06 Risk Analysis | KNN 15, mọi nhóm | 3.312 dòng, 620 dòng lỗ, 488 gắn cờ, 456 phát hiện, 164 bỏ sót | N9_12_Model_Switch_Validation.png |
 
-Ảnh đã kiểm tra đọc được lưu trong evidence/ml_integration/. Các ảnh tương tác thiếu giữ trạng thái PENDING trong CSV nghiệm thu. Khôi phục RF 16, các bộ lọc kho về All và Executive Overview làm trang mở đầu trước khi lưu PBIX.
+Ảnh mặc định và hai ảnh tương tác do Nguyên chụp đã được kiểm tra. Bản PBIX mở ở Executive Overview với ngữ cảnh toàn bộ. Trang rủi ro mặc định dùng RF 16.
 
 [Trang rủi ro](../evidence/ml_integration/N9_09_Loss_Prediction_Risk_Analysis.png) · [Trang so sánh](../evidence/ml_integration/N9_10_Machine_Learning_Comparison.png)

@@ -10,22 +10,22 @@ Feature-set analysis,PASS,Original feature definitions and 15-versus-16 comparis
 Paired errors,PASS,Joined one-to-one on RowID and ActualIsLoss
 SQL alignment,PASS,13248 predictions match FactSales RowID and IsLoss in 2017
 Confusion flags,PASS,Exactly one outcome per experiment and row
-Power BI model definition,PASS,Desktop model loaded both new table definitions and 8 total relationships
-Prediction import,PENDING,Desktop explicitly prompts for Refresh; new table row counts are blank
-ML DAX correctness,PENDING,Run Python-DAX acceptance after Refresh
-Empty denominator test in Desktop,PENDING,Run after Refresh
-Model switch interaction,PENDING,Requires live refreshed data and GUI access
-Risk analysis page,PASS,Native PBIR page opens and renders its layout; data acceptance remains pending
-Comparison page,PASS,Native PBIR page registered in live 9-page Desktop report; data acceptance remains pending
-Data-bearing rendering,PENDING,Requires Refresh before final screenshots
+Power BI model definition,PASS,Desktop model has 8 active relationships and the expected two single-direction 1:M ML joins
+Prediction import,PASS,"Refreshed PBIP has 13248 predictions, 3312 distinct RowIDs and 4 experiment records"
+ML DAX correctness,PASS,880/880 Python-DAX fields passed across 46 contexts on the refreshed Desktop model
+Empty denominator test in Desktop,PASS,Actual Desktop DAX returned BLANK for empty and undefined contexts
+Model switch interaction,PENDING,DAX passed for all four experiments; manual slicer clicks requested because Desktop input is unavailable
+Risk analysis page,PASS,Native PBIR page renders in Desktop after Refresh; final default capture to verify
+Comparison page,PASS,Refreshed Desktop rendered charts and both comparison tables; test table enlarged to show all four rows
+Data-bearing rendering,PENDING,Data-bearing comparison reviewed; awaiting final settled captures of both pages
 Existing BI regression,PASS,1240 unchanged N6/N7 comparisons via live Desktop DAX
-Existing seven page definitions,PASS,Original pages and visual definitions matched pre-change bytes
-PBIR validation,PASS,Zero errors after adding Microsoft schema declarations
-PBIP reopen,PASS,Desktop Bridge connected to production PBIP with 9 pages
-PBIX update and reopen,PENDING,Original PBIX retained until N9 Refresh and Save As
+Existing seven page definitions,PASS,"All 7 original page definitions, 81 visuals and 7 TMDL table definitions retained semantically"
+PBIR validation,PASS,0 errors and 14 inherited warnings after fixing N9 textbox and restoring supported schema declarations
+PBIP reopen,PENDING,Saved refreshed PBIP connected and reloaded; separate open verification pending
+PBIX update and reopen,PENDING,Existing PBIX backed up and manual Desktop Save As requested
 ML evidence,PASS,Aggregate CSV and generated experiment plots
-Power BI acceptance evidence,PENDING,Live refreshed pages and interaction screenshots still required
+Power BI acceptance evidence,PENDING,Live DAX and model checks recorded; settled page images and manual interaction evidence pending
 Documentation,PASS,Method and Vietnamese defense guide include executed results and limitations
 Automated tests,PASS,31 unittest cases plus pip check and compileall
 Direct Excel and SSAS reconciliation,PENDING,Existing reconciliation preserved
-Git integration,PENDING,Required Desktop and PBIX acceptance gates remain open
+Git integration,PENDING,Branch draft permitted; final merge waits for PBIX and interaction acceptance

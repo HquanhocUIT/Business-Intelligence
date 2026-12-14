@@ -195,13 +195,13 @@ def comparison_page(initial):
     experiment = field("DimMLExperiment", "Experiment")
     names = ("Accuracy", "Precision", "Recall", "F1", "ROC AUC", "Average Precision", "FN", "FP")
     page.table([experiment] + [static("Test " + prop, prop) for prop in names],
-               "Test 2017 | full-test metrics by experiment", (28, 114, 1864, 235))
+               "Test 2017 | full-test metrics by experiment", (28, 114, 1864, 282), size="14D")
     page.chart(experiment, [static("Validation F1", "Validation 2016"), static("Test F1", "Test 2017")],
-               "F1 by algorithm and feature set", (28, 363, 610, 352), (BLUE, GREEN))
+               "F1 by algorithm and feature set", (28, 408, 610, 307), (BLUE, GREEN))
     page.chart(experiment, [static("Test Precision", "Precision"), static("Test Recall", "Recall")],
-               "Test 2017 | Precision and recall", (650, 363, 610, 352), (BLUE, GREEN))
+               "Test 2017 | Precision and recall", (650, 408, 610, 307), (BLUE, GREEN))
     page.chart(experiment, [static("Test FN", "Missed losses"), static("Test FP", "False alerts")],
-               "Test 2017 | Classification errors", (1272, 363, 620, 352), (RED, BLUE))
+               "Test 2017 | Classification errors", (1272, 408, 620, 307), (RED, BLUE))
     page.table([experiment] + [static("Validation " + prop, prop) for prop in names[:6]],
                "Validation 2016 | selection metrics", (28, 731, 1210, 253), size="13D")
     page.text(f"Validation choice: {initial}. Selection uses loss-class F1. "

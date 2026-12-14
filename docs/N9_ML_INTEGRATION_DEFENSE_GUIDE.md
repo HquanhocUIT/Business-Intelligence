@@ -24,9 +24,9 @@
 22. **Vì sao RowID?** Đây là khóa duy nhất của dòng bán hàng. Một OrderID có thể chứa nhiều dòng.
 23. **Vì sao RowID lặp?** Một dòng có một dự đoán cho mỗi trong bốn thí nghiệm.
 24. **Tránh trùng đếm thế nào?** Đếm distinct RowID cho dòng bán, dùng ExperimentID khi tính metrics mô hình và giữ doanh thu trong FactSales.
-25. **DAX hoạt động thế nào?** DAX cộng bốn cờ lỗi theo bộ lọc, tính tỷ lệ bằng DIVIDE và trả BLANK khi mẫu số bằng 0.
+25. **DAX hoạt động thế nào?** DAX cộng bốn cờ lỗi theo bộ lọc, tính tỷ lệ bằng DIVIDE và trả BLANK khi mẫu số bằng 0. Toàn model có 13.248 dự đoán nhưng chỉ 3.312 dòng bán distinct.
 26. **Cách chọn model?** Slicer dùng DimMLExperiment và yêu cầu một cấu hình khi xem confusion matrix.
-27. **Category, Region hoặc Discount thay đổi gì?** Các chiều lọc FactSales rồi truyền đến dòng dự đoán.
+27. **Category, Region hoặc Discount thay đổi gì?** Các chiều lọc FactSales rồi truyền đến dòng dự đoán. Kiểm thử DAX đã so các giá trị này với Python.
 28. **Vì sao AUC toàn tập cố định?** Đó là số được tính trước từ score của toàn bộ tập test hoặc validation. Nhãn phạm vi hiển thị trên trang so sánh.
 29. **Trang rủi ro giúp gì?** Xem nhóm có nhiều cảnh báo hoặc bỏ sót, rồi rà từng dòng đã gắn cờ.
 30. **Trang so sánh giúp gì?** Đặt F1, Precision, Recall, ROC-AUC, AP và số lỗi của cả bốn cấu hình cạnh nhau.

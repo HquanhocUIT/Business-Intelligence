@@ -153,4 +153,4 @@ Trên máy Nguyên, MCP Power BI dùng `node` để gọi `.tools/powerbi/node_m
 
 ## N9 Model comparison and Power BI
 
-The experiment files are in deliverables/ml_integration within the original workspace. Two RF row-level exports and the verified KNN replay feed the four-experiment Power BI import. The production Power BI paths stay under deliverables/powerbi; the pre-change PBIP/PBIX checkpoint is in .tmp/n9-prechange. Check the live Desktop, PBIX and Git acceptance status before handing over the final N9 report. [N9 reproduction and acceptance](N9_ML_INTEGRATION.md)
+The experiment files are in deliverables/ml_integration within the original workspace. Two RF row-level exports and the verified KNN replay feed the four-experiment Power BI import. The production Power BI paths stay under deliverables/powerbi; the pre-change PBIP/PBIX checkpoint is in .tmp/n9-prechange. The refreshed PBIP passed 880 live ML DAX checks and 1,240 existing BI checks. Check the interaction evidence, final PBIX and Git acceptance entries before delivery. [N9 reproduction and acceptance](N9_ML_INTEGRATION.md)

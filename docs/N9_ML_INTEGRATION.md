@@ -65,23 +65,31 @@ Trình sinh PBIP dùng lại các visual mẫu N7. PBIP/PBIX production nằm tr
 
 | Phạm vi | Trạng thái | Bằng chứng |
 | --- | --- | --- |
-| N9.1 Workspace và đồng bộ | PASS | Một worktree, feature/ml-integration từ origin/dev, stash cũ đã đối chiếu PR #23. |
-| N9.2 RF và replay KNN | PASS | Hai RF export, metadata chuẩn và đối soát hai model N8. |
-| N9.3–N9.5 So sánh, biến và xuất dữ liệu | PASS | Bốn cấu hình, 13.248 dòng hợp lệ, kết quả ghép cặp. |
-| N9.6–N9.7 Model và trang | PENDING | TMDL, quan hệ và 9 trang mở trong Desktop. Cần nghiệm thu sau Refresh và xác nhận tương tác thật. |
-| PBIR | PASS | Bổ sung khai báo schema Microsoft cho shortcut PBIP version 1.0 và definition.pbir version 4.0. Validator có 0 lỗi. |
-| N9.8 Automated tests và BI | PASS | 31 unit tests, pip check và compileall. DAX hồi quy N6/N7 khớp 1.239 trường đã lưu trên model Desktop mở N9. |
-| DAX ML, PBIX và Git | PENDING | Hai bảng mới chờ Refresh, xác minh, Save As và reopen trước khi đủ điều kiện merge. |
+| N9.1 Workspace và đồng bộ | PASS | Một worktree. Stash cũ đã được đối chiếu với PR #23, giữ nguyên. |
+| N9.2–N9.5 Dự đoán và so sánh | PASS | Hai export RF, replay hai pipeline KNN, 13.248 dự đoán khớp SQL và nhãn nguồn. |
+| N9.6 Model và ML DAX | PASS | Desktop nạp 13.248 dự đoán, 3.312 RowID và 4 bản ghi thí nghiệm, có hai quan hệ 1–n một chiều. [Bằng chứng cấu trúc](../evidence/ml_integration/N9_07_PowerBI_Model_Validation.json). |
+| N9.7 Hai trang và tương tác | PENDING | Hai trang đã render với dữ liệu sau Refresh. Cần xác minh ảnh bố cục cuối và thao tác trực tiếp trên các slicer. |
+| PBIR | PASS | 0 lỗi, 14 cảnh báo sẵn có của N7. |
+| N9.8 Kiểm thử và hồi quy | PASS | 31 unit tests, pip check, compileall. 880/880 kiểm tra ML DAX và 1.240/1.240 đối chiếu N6/N7 trên model Desktop. |
+| PBIX và N9.9 Git | PENDING | Cần Save As, mở lại PBIX và xác minh đủ điều kiện merge. |
 
-Hai file metadata thiếu schema là Superstore_BI.pbip và Superstore_BI.Report/definition.pbir. Bổ sung URI đúng loại mà giữ nguyên artifact/path và phiên bản. Các cảnh báo cũ gồm 12 slicer dropdown N7 nhỏ hơn mức heuristic và 2 nhóm schema do Desktop phát sinh chưa tải được. Minh chứng migration đã thấy slicer N7 hiển thị. Các định nghĩa Executive Overview và visual N7 được giữ. [Microsoft Learn PBIP](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview) · [Microsoft Learn definition.pbir](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-report)
+### Model và DAX
 
-### ?nh ki?m tra c?n ch? Refresh
+Đối chiếu [880 trường Python–DAX](../evidence/ml_integration/N9_13_ML_DAX_Acceptance_Test.csv) ở 46 ngữ cảnh. Có toàn tập từng thí nghiệm, Furniture, Technology, West, 0% discount, SubCategory, State, Segment, năm không có dự đoán, nhóm không có dòng lỗ, nhóm không có dự đoán lỗ và nhiều thí nghiệm. Tổng trên mọi thí nghiệm là 3.312 dòng bán distinct và 13.248 bản dự đoán. Measure confusion và tỷ lệ của một thí nghiệm trả BLANK khi chọn nhiều thí nghiệm. Các kiểm tra này dùng DAX thực trên model đã Refresh. Thao tác bằng chuột được theo dõi riêng.
 
-| ?ng d?ng v? trang | B? l?c | Gi? tr? ki?m tra | T?p minh ch?ng |
+### PBIR và bố cục
+
+Power BI Desktop lưu lại hai file metadata mà không giữ khóa schema. Bổ sung lại URI Microsoft tương ứng cho shortcut PBIP version 1.0 và definition.pbir version 4.0, giữ nguyên tham chiếu artifact và semantic model. Bỏ tiêu đề trùng trong năm slicer mới để tránh cắt dòng, cập nhật vùng bảng test để hiển thị đủ bốn thí nghiệm, và giữ Outcome chỉ lọc bảng chi tiết của trang rủi ro. Cảnh báo 15 ban đầu gồm một textbox trang N9 thấp hơn mức tối thiểu. Tăng chiều cao textbox đã loại cảnh báo này.
+
+14 cảnh báo còn lại được phân loại như sau. Mười hai cảnh báo chiều cao dropdown là ba slicer trên mỗi trang Trends, Product, Geography và Discount. Các định nghĩa N7 được giữ, ảnh render bàn giao trước N9 cho thấy các combobox hiển thị. Hai cảnh báo schema là endpoint report 3.4.0 và visualContainer 2.15.0 trả HTTP 404 khi kiểm tra trực tiếp. Validator tiếp tục kiểm tra cấu trúc còn lại và Desktop vẫn mở report. Kiểm tra trước/sau xác nhận không đổi nội dung của 7 định nghĩa trang cũ, 81 visual và 7 bảng kho. [Microsoft Learn PBIP](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview) · [Microsoft Learn definition.pbir](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-report)
+
+### Ngữ cảnh chụp ảnh
+
+| Trang | Bộ lọc | Chỉ số kiểm tra | Tệp minh chứng |
 | --- | --- | --- | --- |
-| Desktop Bridge, 06 Loss Prediction & Risk Analysis | Random Forest 16, m?i nh?m | 3.312 d?ng, 620 l?, 465 g?n c?, 453 ph?t hi?n, 167 b? s?t | N9_09_Loss_Prediction_Risk_Analysis.png |
-| Desktop Bridge, 07 Machine Learning Comparison | To?n t?p, kh?ng l?c | B?n c?u h?nh; RF 16 c? F1 validation 84,30% v? test 83,50% | N9_10_Machine_Learning_Comparison.png |
-| Power BI Desktop, 06 | RF 16, Category Furniture | KPI v? ma tr?n kh?p ng? c?nh Furniture trong bi?n b?n Python?DAX | N9_11_Risk_Analysis_Filtered.png |
-| Power BI Desktop, 06 | KNN 15, m?i nh?m | 3.312 d?ng, 620 l?, 488 g?n c?, 456 ph?t hi?n, 164 b? s?t | N9_12_Model_Switch_Validation.png |
+| 06 Loss Prediction & Risk Analysis | RF 16, mọi nhóm | 3.312 dòng, 620 dòng lỗ, 465 gắn cờ, 453 phát hiện, 167 bỏ sót | N9_09_Loss_Prediction_Risk_Analysis.png |
+| 07 Machine Learning Comparison | Toàn tập | Bốn thí nghiệm, RF 16 F1 validation 84,30% và test 83,50% | N9_10_Machine_Learning_Comparison.png |
+| 06 Risk Analysis | KNN 15, Furniture, West, 0% | 107 dòng, không có dòng lỗ hoặc dự đoán lỗ, F1 trống | N9_11_Risk_Analysis_Filtered.png |
+| 06 Risk Analysis | KNN 15, mọi nhóm | 3.312 dòng, 620 dòng lỗ, 488 gắn cờ, 456 phát hiện, 164 bỏ sót | N9_12_Model_Switch_Validation.png |
 
-L?u ?nh ?? ki?m tra v?o evidence/ml_integration/. Gi? con tr? ngo?i v?ng ?nh. Kh?i ph?c RF 16 v? c?c b? l?c warehouse v? All, r?i v? Executive Overview tr??c khi l?u b?n n?p.
+Ảnh đã kiểm tra đọc được lưu trong evidence/ml_integration/. Các ảnh tương tác thiếu giữ trạng thái PENDING trong CSV nghiệm thu. Khôi phục RF 16, các bộ lọc kho về All và Executive Overview làm trang mở đầu trước khi lưu PBIX.

@@ -1,0 +1,50 @@
+{
+  "cardinality": {
+    "[Predictions]": 13248,
+    "[Experiments in predictions]": 4,
+    "[Experiment dimension]": 4,
+    "[RowIDs]": 3312
+  },
+  "experiment_dimension": [
+    {
+      "[ID]": "knn_15",
+      "[Experiment]": "KNN | 15 features",
+      "[Selection]": "Compared"
+    },
+    {
+      "[ID]": "knn_16",
+      "[Experiment]": "KNN | 16 features",
+      "[Selection]": "Compared"
+    },
+    {
+      "[ID]": "rf_15",
+      "[Experiment]": "Random Forest | 15 features",
+      "[Selection]": "Compared"
+    },
+    {
+      "[ID]": "rf_16",
+      "[Experiment]": "Random Forest | 16 features",
+      "[Selection]": "Validation selected"
+    }
+  ],
+  "relationships": [
+    {
+      "[From]": "RowID",
+      "[To table]": "FactSales",
+      "[To]": "RowID",
+      "[From cardinality]": "Many",
+      "[To cardinality]": "One",
+      "[Directional]": "OneDirection",
+      "[Active]": true
+    },
+    {
+      "[From]": "ExperimentID",
+      "[To table]": "DimMLExperiment",
+      "[To]": "ExperimentID",
+      "[From cardinality]": "Many",
+      "[To cardinality]": "One",
+      "[Directional]": "OneDirection",
+      "[Active]": true
+    }
+  ]
+}

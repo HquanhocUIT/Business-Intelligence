@@ -1,0 +1,5 @@
+ExperimentID,Rows,Unique_RowIDs,Losses,FactSales IsLoss Match,Test 2017 Match
+knn_15,3312,3312,620,True,True
+knn_16,3312,3312,620,True,True
+rf_15,3312,3312,620,True,True
+rf_16,3312,3312,620,True,True

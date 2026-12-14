@@ -1,0 +1,881 @@
+Context,Experiments,Warehouse Filters,Metric,Expected,DAX,Status
+All,knn_15,{},Test Sales Lines,3312.0,3312.0,PASS
+All,knn_15,{},Prediction Count,3312.0,3312.0,PASS
+All,knn_15,{},Actual Loss Lines,620.0,620.0,PASS
+All,knn_15,{},Predicted Loss Lines,488.0,488.0,PASS
+All,knn_15,{},True Positives,456.0,456.0,PASS
+All,knn_15,{},True Negatives,2660.0,2660.0,PASS
+All,knn_15,{},False Positives,32.0,32.0,PASS
+All,knn_15,{},False Negatives,164.0,164.0,PASS
+All,knn_15,{},Accuracy,0.9408212560386473,0.9408212560386473,PASS
+All,knn_15,{},Precision,0.9344262295081968,0.9344262295081968,PASS
+All,knn_15,{},Recall,0.7354838709677419,0.7354838709677419,PASS
+All,knn_15,{},F1 Score,0.8231046931407943,0.8231046931407943,PASS
+All,knn_15,{},Specificity,0.9881129271916791,0.9881129271916791,PASS
+All,knn_15,{},False Negative Rate,0.2645161290322581,0.2645161290322581,PASS
+All,knn_15,{},False Positive Rate,0.01188707280832095,0.01188707280832095,PASS
+All,knn_15,{},Actual Loss Rate,0.18719806763285024,0.18719806763285024,PASS
+All,knn_15,{},Predicted Loss Rate,0.1473429951690821,0.1473429951690821,PASS
+All,knn_15,{},Test ROC AUC,0.961877486459282,0.961877486459282,PASS
+All,knn_15,{},Test Average Precision,0.9021634252698164,0.9021634252698163,PASS
+All,knn_15,{},Warehouse Total Sales,2297200.8603,2297200.8603,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Test Sales Lines,686.0,686.0,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Prediction Count,686.0,686.0,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Actual Loss Lines,235.0,235.0,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Predicted Loss Lines,174.0,174.0,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",True Positives,166.0,166.0,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",True Negatives,443.0,443.0,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",False Positives,8.0,8.0,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",False Negatives,69.0,69.0,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Accuracy,0.8877551020408163,0.8877551020408163,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Precision,0.9540229885057471,0.9540229885057471,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Recall,0.7063829787234043,0.7063829787234043,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",F1 Score,0.8117359413202934,0.8117359413202934,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Specificity,0.9822616407982262,0.9822616407982262,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",False Negative Rate,0.2936170212765957,0.2936170212765957,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",False Positive Rate,0.017738359201773836,0.017738359201773836,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Actual Loss Rate,0.3425655976676385,0.3425655976676385,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Predicted Loss Rate,0.2536443148688047,0.2536443148688047,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Test ROC AUC,0.961877486459282,0.961877486459282,PASS
+Furniture,knn_15,"{""Category"": ""Furniture""}",Test Average Precision,0.9021634252698164,0.9021634252698163,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Test Sales Lines,624.0,624.0,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Prediction Count,624.0,624.0,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Actual Loss Lines,89.0,89.0,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Predicted Loss Lines,60.0,60.0,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",True Positives,45.0,45.0,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",True Negatives,520.0,520.0,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",False Positives,15.0,15.0,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",False Negatives,44.0,44.0,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Accuracy,0.905448717948718,0.905448717948718,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Precision,0.75,0.75,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Recall,0.5056179775280899,0.5056179775280899,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",F1 Score,0.6040268456375839,0.6040268456375839,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Specificity,0.9719626168224299,0.9719626168224299,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",False Negative Rate,0.4943820224719101,0.4943820224719101,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",False Positive Rate,0.028037383177570093,0.028037383177570093,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Actual Loss Rate,0.14262820512820512,0.14262820512820512,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Predicted Loss Rate,0.09615384615384616,0.09615384615384616,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Test ROC AUC,0.961877486459282,0.961877486459282,PASS
+Technology,knn_15,"{""Category"": ""Technology""}",Test Average Precision,0.9021634252698164,0.9021634252698163,PASS
+West,knn_15,"{""Region"": ""West""}",Test Sales Lines,1095.0,1095.0,PASS
+West,knn_15,"{""Region"": ""West""}",Prediction Count,1095.0,1095.0,PASS
+West,knn_15,"{""Region"": ""West""}",Actual Loss Lines,106.0,106.0,PASS
+West,knn_15,"{""Region"": ""West""}",Predicted Loss Lines,50.0,50.0,PASS
+West,knn_15,"{""Region"": ""West""}",True Positives,45.0,45.0,PASS
+West,knn_15,"{""Region"": ""West""}",True Negatives,984.0,984.0,PASS
+West,knn_15,"{""Region"": ""West""}",False Positives,5.0,5.0,PASS
+West,knn_15,"{""Region"": ""West""}",False Negatives,61.0,61.0,PASS
+West,knn_15,"{""Region"": ""West""}",Accuracy,0.9397260273972603,0.9397260273972603,PASS
+West,knn_15,"{""Region"": ""West""}",Precision,0.9,0.9,PASS
+West,knn_15,"{""Region"": ""West""}",Recall,0.42452830188679247,0.42452830188679247,PASS
+West,knn_15,"{""Region"": ""West""}",F1 Score,0.5769230769230769,0.5769230769230769,PASS
+West,knn_15,"{""Region"": ""West""}",Specificity,0.9949443882709808,0.9949443882709808,PASS
+West,knn_15,"{""Region"": ""West""}",False Negative Rate,0.5754716981132075,0.5754716981132075,PASS
+West,knn_15,"{""Region"": ""West""}",False Positive Rate,0.005055611729019211,0.005055611729019211,PASS
+West,knn_15,"{""Region"": ""West""}",Actual Loss Rate,0.09680365296803653,0.09680365296803653,PASS
+West,knn_15,"{""Region"": ""West""}",Predicted Loss Rate,0.045662100456621,0.045662100456621,PASS
+West,knn_15,"{""Region"": ""West""}",Test ROC AUC,0.961877486459282,0.961877486459282,PASS
+West,knn_15,"{""Region"": ""West""}",Test Average Precision,0.9021634252698164,0.9021634252698163,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Test Sales Lines,1590.0,1590.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Prediction Count,1590.0,1590.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",True Negatives,1590.0,1590.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Precision,,,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Recall,,,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Test ROC AUC,0.961877486459282,0.961877486459282,PASS
+Discount0,knn_15,"{""DiscountGroup"": ""0%""}",Test Average Precision,0.9021634252698164,0.9021634252698163,PASS
+No rows,knn_15,"{""Year"": 2015}",Test Sales Lines,,,PASS
+No rows,knn_15,"{""Year"": 2015}",Prediction Count,,,PASS
+No rows,knn_15,"{""Year"": 2015}",Actual Loss Lines,,,PASS
+No rows,knn_15,"{""Year"": 2015}",Predicted Loss Lines,,,PASS
+No rows,knn_15,"{""Year"": 2015}",True Positives,,,PASS
+No rows,knn_15,"{""Year"": 2015}",True Negatives,,,PASS
+No rows,knn_15,"{""Year"": 2015}",False Positives,,,PASS
+No rows,knn_15,"{""Year"": 2015}",False Negatives,,,PASS
+No rows,knn_15,"{""Year"": 2015}",Accuracy,,,PASS
+No rows,knn_15,"{""Year"": 2015}",Precision,,,PASS
+No rows,knn_15,"{""Year"": 2015}",Recall,,,PASS
+No rows,knn_15,"{""Year"": 2015}",F1 Score,,,PASS
+No rows,knn_15,"{""Year"": 2015}",Specificity,,,PASS
+No rows,knn_15,"{""Year"": 2015}",False Negative Rate,,,PASS
+No rows,knn_15,"{""Year"": 2015}",False Positive Rate,,,PASS
+No rows,knn_15,"{""Year"": 2015}",Actual Loss Rate,,,PASS
+No rows,knn_15,"{""Year"": 2015}",Predicted Loss Rate,,,PASS
+No rows,knn_15,"{""Year"": 2015}",Test ROC AUC,0.961877486459282,0.961877486459282,PASS
+No rows,knn_15,"{""Year"": 2015}",Test Average Precision,0.9021634252698164,0.9021634252698163,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Test Sales Lines,104.0,104.0,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Prediction Count,104.0,104.0,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Actual Loss Lines,68.0,68.0,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Predicted Loss Lines,55.0,55.0,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",True Positives,54.0,54.0,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",True Negatives,35.0,35.0,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",False Positives,1.0,1.0,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",False Negatives,14.0,14.0,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Accuracy,0.8557692307692307,0.8557692307692307,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Precision,0.9818181818181818,0.9818181818181818,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Recall,0.7941176470588235,0.7941176470588235,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",F1 Score,0.8780487804878049,0.8780487804878049,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Specificity,0.9722222222222222,0.9722222222222222,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",False Negative Rate,0.20588235294117646,0.20588235294117646,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",False Positive Rate,0.027777777777777776,0.027777777777777776,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Actual Loss Rate,0.6538461538461539,0.6538461538461539,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Predicted Loss Rate,0.5288461538461539,0.5288461538461539,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Test ROC AUC,0.961877486459282,0.961877486459282,PASS
+Subcategory,knn_15,"{""SubCategory"": ""Tables""}",Test Average Precision,0.9021634252698164,0.9021634252698163,PASS
+State,knn_15,"{""State"": ""Texas""}",Test Sales Lines,317.0,317.0,PASS
+State,knn_15,"{""State"": ""Texas""}",Prediction Count,317.0,317.0,PASS
+State,knn_15,"{""State"": ""Texas""}",Actual Loss Lines,162.0,162.0,PASS
+State,knn_15,"{""State"": ""Texas""}",Predicted Loss Lines,138.0,138.0,PASS
+State,knn_15,"{""State"": ""Texas""}",True Positives,136.0,136.0,PASS
+State,knn_15,"{""State"": ""Texas""}",True Negatives,153.0,153.0,PASS
+State,knn_15,"{""State"": ""Texas""}",False Positives,2.0,2.0,PASS
+State,knn_15,"{""State"": ""Texas""}",False Negatives,26.0,26.0,PASS
+State,knn_15,"{""State"": ""Texas""}",Accuracy,0.9116719242902208,0.9116719242902208,PASS
+State,knn_15,"{""State"": ""Texas""}",Precision,0.9855072463768116,0.9855072463768116,PASS
+State,knn_15,"{""State"": ""Texas""}",Recall,0.8395061728395061,0.8395061728395061,PASS
+State,knn_15,"{""State"": ""Texas""}",F1 Score,0.9066666666666666,0.9066666666666666,PASS
+State,knn_15,"{""State"": ""Texas""}",Specificity,0.9870967741935484,0.9870967741935484,PASS
+State,knn_15,"{""State"": ""Texas""}",False Negative Rate,0.16049382716049382,0.16049382716049382,PASS
+State,knn_15,"{""State"": ""Texas""}",False Positive Rate,0.012903225806451613,0.012903225806451613,PASS
+State,knn_15,"{""State"": ""Texas""}",Actual Loss Rate,0.5110410094637224,0.5110410094637224,PASS
+State,knn_15,"{""State"": ""Texas""}",Predicted Loss Rate,0.4353312302839117,0.4353312302839117,PASS
+State,knn_15,"{""State"": ""Texas""}",Test ROC AUC,0.961877486459282,0.961877486459282,PASS
+State,knn_15,"{""State"": ""Texas""}",Test Average Precision,0.9021634252698164,0.9021634252698163,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Test Sales Lines,1668.0,1668.0,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Prediction Count,1668.0,1668.0,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Actual Loss Lines,320.0,320.0,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Predicted Loss Lines,246.0,246.0,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",True Positives,233.0,233.0,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",True Negatives,1335.0,1335.0,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",False Positives,13.0,13.0,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",False Negatives,87.0,87.0,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Accuracy,0.9400479616306955,0.9400479616306955,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Precision,0.9471544715447154,0.9471544715447154,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Recall,0.728125,0.728125,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",F1 Score,0.823321554770318,0.823321554770318,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Specificity,0.9903560830860534,0.9903560830860534,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",False Negative Rate,0.271875,0.271875,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",False Positive Rate,0.009643916913946587,0.009643916913946587,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Actual Loss Rate,0.19184652278177458,0.19184652278177458,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Predicted Loss Rate,0.1474820143884892,0.1474820143884892,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Test ROC AUC,0.961877486459282,0.961877486459282,PASS
+Segment,knn_15,"{""Segment"": ""Consumer""}",Test Average Precision,0.9021634252698164,0.9021634252698163,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Sales Lines,2.0,2.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Prediction Count,2.0,2.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Negatives,2.0,2.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Precision,,,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Recall,,,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test ROC AUC,0.961877486459282,0.961877486459282,PASS
+No actual positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Average Precision,0.9021634252698164,0.9021634252698163,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Sales Lines,2.0,2.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Prediction Count,2.0,2.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Negatives,2.0,2.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Precision,,,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Recall,,,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test ROC AUC,0.961877486459282,0.961877486459282,PASS
+No predicted positives,knn_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Average Precision,0.9021634252698164,0.9021634252698163,PASS
+All,knn_16,{},Test Sales Lines,3312.0,3312.0,PASS
+All,knn_16,{},Prediction Count,3312.0,3312.0,PASS
+All,knn_16,{},Actual Loss Lines,620.0,620.0,PASS
+All,knn_16,{},Predicted Loss Lines,493.0,493.0,PASS
+All,knn_16,{},True Positives,454.0,454.0,PASS
+All,knn_16,{},True Negatives,2653.0,2653.0,PASS
+All,knn_16,{},False Positives,39.0,39.0,PASS
+All,knn_16,{},False Negatives,166.0,166.0,PASS
+All,knn_16,{},Accuracy,0.9381038647342995,0.9381038647342995,PASS
+All,knn_16,{},Precision,0.920892494929006,0.920892494929006,PASS
+All,knn_16,{},Recall,0.7322580645161291,0.7322580645161291,PASS
+All,knn_16,{},F1 Score,0.8158131176999102,0.8158131176999102,PASS
+All,knn_16,{},Specificity,0.9855126300148589,0.9855126300148589,PASS
+All,knn_16,{},False Negative Rate,0.267741935483871,0.267741935483871,PASS
+All,knn_16,{},False Positive Rate,0.01448736998514116,0.01448736998514116,PASS
+All,knn_16,{},Actual Loss Rate,0.18719806763285024,0.18719806763285024,PASS
+All,knn_16,{},Predicted Loss Rate,0.1488526570048309,0.1488526570048309,PASS
+All,knn_16,{},Test ROC AUC,0.9436235800220484,0.9436235800220485,PASS
+All,knn_16,{},Test Average Precision,0.8778384762862276,0.8778384762862276,PASS
+All,knn_16,{},Warehouse Total Sales,2297200.8603,2297200.8603,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Test Sales Lines,686.0,686.0,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Prediction Count,686.0,686.0,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Actual Loss Lines,235.0,235.0,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Predicted Loss Lines,177.0,177.0,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",True Positives,171.0,171.0,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",True Negatives,445.0,445.0,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",False Positives,6.0,6.0,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",False Negatives,64.0,64.0,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Accuracy,0.8979591836734694,0.8979591836734694,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Precision,0.9661016949152542,0.9661016949152542,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Recall,0.7276595744680852,0.7276595744680852,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",F1 Score,0.8300970873786407,0.8300970873786407,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Specificity,0.9866962305986696,0.9866962305986696,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",False Negative Rate,0.2723404255319149,0.2723404255319149,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",False Positive Rate,0.013303769401330377,0.013303769401330377,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Actual Loss Rate,0.3425655976676385,0.3425655976676385,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Predicted Loss Rate,0.25801749271137026,0.25801749271137026,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Test ROC AUC,0.9436235800220484,0.9436235800220485,PASS
+Furniture,knn_16,"{""Category"": ""Furniture""}",Test Average Precision,0.8778384762862276,0.8778384762862276,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Test Sales Lines,624.0,624.0,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Prediction Count,624.0,624.0,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Actual Loss Lines,89.0,89.0,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Predicted Loss Lines,61.0,61.0,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",True Positives,42.0,42.0,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",True Negatives,516.0,516.0,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",False Positives,19.0,19.0,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",False Negatives,47.0,47.0,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Accuracy,0.8942307692307693,0.8942307692307693,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Precision,0.6885245901639344,0.6885245901639344,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Recall,0.47191011235955055,0.47191011235955055,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",F1 Score,0.56,0.56,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Specificity,0.9644859813084112,0.9644859813084112,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",False Negative Rate,0.5280898876404494,0.5280898876404494,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",False Positive Rate,0.03551401869158879,0.03551401869158879,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Actual Loss Rate,0.14262820512820512,0.14262820512820512,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Predicted Loss Rate,0.09775641025641026,0.09775641025641026,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Test ROC AUC,0.9436235800220484,0.9436235800220485,PASS
+Technology,knn_16,"{""Category"": ""Technology""}",Test Average Precision,0.8778384762862276,0.8778384762862276,PASS
+West,knn_16,"{""Region"": ""West""}",Test Sales Lines,1095.0,1095.0,PASS
+West,knn_16,"{""Region"": ""West""}",Prediction Count,1095.0,1095.0,PASS
+West,knn_16,"{""Region"": ""West""}",Actual Loss Lines,106.0,106.0,PASS
+West,knn_16,"{""Region"": ""West""}",Predicted Loss Lines,56.0,56.0,PASS
+West,knn_16,"{""Region"": ""West""}",True Positives,50.0,50.0,PASS
+West,knn_16,"{""Region"": ""West""}",True Negatives,983.0,983.0,PASS
+West,knn_16,"{""Region"": ""West""}",False Positives,6.0,6.0,PASS
+West,knn_16,"{""Region"": ""West""}",False Negatives,56.0,56.0,PASS
+West,knn_16,"{""Region"": ""West""}",Accuracy,0.94337899543379,0.94337899543379,PASS
+West,knn_16,"{""Region"": ""West""}",Precision,0.8928571428571429,0.8928571428571429,PASS
+West,knn_16,"{""Region"": ""West""}",Recall,0.4716981132075472,0.4716981132075472,PASS
+West,knn_16,"{""Region"": ""West""}",F1 Score,0.6172839506172839,0.6172839506172839,PASS
+West,knn_16,"{""Region"": ""West""}",Specificity,0.993933265925177,0.993933265925177,PASS
+West,knn_16,"{""Region"": ""West""}",False Negative Rate,0.5283018867924528,0.5283018867924528,PASS
+West,knn_16,"{""Region"": ""West""}",False Positive Rate,0.006066734074823054,0.006066734074823054,PASS
+West,knn_16,"{""Region"": ""West""}",Actual Loss Rate,0.09680365296803653,0.09680365296803653,PASS
+West,knn_16,"{""Region"": ""West""}",Predicted Loss Rate,0.05114155251141553,0.05114155251141553,PASS
+West,knn_16,"{""Region"": ""West""}",Test ROC AUC,0.9436235800220484,0.9436235800220485,PASS
+West,knn_16,"{""Region"": ""West""}",Test Average Precision,0.8778384762862276,0.8778384762862276,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Test Sales Lines,1590.0,1590.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Prediction Count,1590.0,1590.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",True Negatives,1590.0,1590.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Precision,,,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Recall,,,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Test ROC AUC,0.9436235800220484,0.9436235800220485,PASS
+Discount0,knn_16,"{""DiscountGroup"": ""0%""}",Test Average Precision,0.8778384762862276,0.8778384762862276,PASS
+No rows,knn_16,"{""Year"": 2015}",Test Sales Lines,,,PASS
+No rows,knn_16,"{""Year"": 2015}",Prediction Count,,,PASS
+No rows,knn_16,"{""Year"": 2015}",Actual Loss Lines,,,PASS
+No rows,knn_16,"{""Year"": 2015}",Predicted Loss Lines,,,PASS
+No rows,knn_16,"{""Year"": 2015}",True Positives,,,PASS
+No rows,knn_16,"{""Year"": 2015}",True Negatives,,,PASS
+No rows,knn_16,"{""Year"": 2015}",False Positives,,,PASS
+No rows,knn_16,"{""Year"": 2015}",False Negatives,,,PASS
+No rows,knn_16,"{""Year"": 2015}",Accuracy,,,PASS
+No rows,knn_16,"{""Year"": 2015}",Precision,,,PASS
+No rows,knn_16,"{""Year"": 2015}",Recall,,,PASS
+No rows,knn_16,"{""Year"": 2015}",F1 Score,,,PASS
+No rows,knn_16,"{""Year"": 2015}",Specificity,,,PASS
+No rows,knn_16,"{""Year"": 2015}",False Negative Rate,,,PASS
+No rows,knn_16,"{""Year"": 2015}",False Positive Rate,,,PASS
+No rows,knn_16,"{""Year"": 2015}",Actual Loss Rate,,,PASS
+No rows,knn_16,"{""Year"": 2015}",Predicted Loss Rate,,,PASS
+No rows,knn_16,"{""Year"": 2015}",Test ROC AUC,0.9436235800220484,0.9436235800220485,PASS
+No rows,knn_16,"{""Year"": 2015}",Test Average Precision,0.8778384762862276,0.8778384762862276,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Test Sales Lines,104.0,104.0,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Prediction Count,104.0,104.0,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Actual Loss Lines,68.0,68.0,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Predicted Loss Lines,54.0,54.0,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",True Positives,54.0,54.0,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",True Negatives,36.0,36.0,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",False Positives,0.0,0.0,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",False Negatives,14.0,14.0,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Accuracy,0.8653846153846154,0.8653846153846154,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Precision,1.0,1.0,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Recall,0.7941176470588235,0.7941176470588235,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",F1 Score,0.8852459016393442,0.8852459016393442,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Specificity,1.0,1.0,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",False Negative Rate,0.20588235294117646,0.20588235294117646,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",False Positive Rate,0.0,0.0,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Actual Loss Rate,0.6538461538461539,0.6538461538461539,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Predicted Loss Rate,0.5192307692307693,0.5192307692307693,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Test ROC AUC,0.9436235800220484,0.9436235800220485,PASS
+Subcategory,knn_16,"{""SubCategory"": ""Tables""}",Test Average Precision,0.8778384762862276,0.8778384762862276,PASS
+State,knn_16,"{""State"": ""Texas""}",Test Sales Lines,317.0,317.0,PASS
+State,knn_16,"{""State"": ""Texas""}",Prediction Count,317.0,317.0,PASS
+State,knn_16,"{""State"": ""Texas""}",Actual Loss Lines,162.0,162.0,PASS
+State,knn_16,"{""State"": ""Texas""}",Predicted Loss Lines,141.0,141.0,PASS
+State,knn_16,"{""State"": ""Texas""}",True Positives,137.0,137.0,PASS
+State,knn_16,"{""State"": ""Texas""}",True Negatives,151.0,151.0,PASS
+State,knn_16,"{""State"": ""Texas""}",False Positives,4.0,4.0,PASS
+State,knn_16,"{""State"": ""Texas""}",False Negatives,25.0,25.0,PASS
+State,knn_16,"{""State"": ""Texas""}",Accuracy,0.9085173501577287,0.9085173501577287,PASS
+State,knn_16,"{""State"": ""Texas""}",Precision,0.9716312056737588,0.9716312056737588,PASS
+State,knn_16,"{""State"": ""Texas""}",Recall,0.845679012345679,0.845679012345679,PASS
+State,knn_16,"{""State"": ""Texas""}",F1 Score,0.9042904290429042,0.9042904290429042,PASS
+State,knn_16,"{""State"": ""Texas""}",Specificity,0.9741935483870968,0.9741935483870968,PASS
+State,knn_16,"{""State"": ""Texas""}",False Negative Rate,0.15432098765432098,0.15432098765432098,PASS
+State,knn_16,"{""State"": ""Texas""}",False Positive Rate,0.025806451612903226,0.025806451612903226,PASS
+State,knn_16,"{""State"": ""Texas""}",Actual Loss Rate,0.5110410094637224,0.5110410094637224,PASS
+State,knn_16,"{""State"": ""Texas""}",Predicted Loss Rate,0.444794952681388,0.444794952681388,PASS
+State,knn_16,"{""State"": ""Texas""}",Test ROC AUC,0.9436235800220484,0.9436235800220485,PASS
+State,knn_16,"{""State"": ""Texas""}",Test Average Precision,0.8778384762862276,0.8778384762862276,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Test Sales Lines,1668.0,1668.0,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Prediction Count,1668.0,1668.0,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Actual Loss Lines,320.0,320.0,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Predicted Loss Lines,257.0,257.0,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",True Positives,235.0,235.0,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",True Negatives,1326.0,1326.0,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",False Positives,22.0,22.0,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",False Negatives,85.0,85.0,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Accuracy,0.9358513189448441,0.9358513189448441,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Precision,0.914396887159533,0.914396887159533,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Recall,0.734375,0.734375,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",F1 Score,0.8145580589254766,0.8145580589254766,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Specificity,0.983679525222552,0.983679525222552,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",False Negative Rate,0.265625,0.265625,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",False Positive Rate,0.016320474777448073,0.016320474777448073,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Actual Loss Rate,0.19184652278177458,0.19184652278177458,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Predicted Loss Rate,0.15407673860911272,0.15407673860911272,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Test ROC AUC,0.9436235800220484,0.9436235800220485,PASS
+Segment,knn_16,"{""Segment"": ""Consumer""}",Test Average Precision,0.8778384762862276,0.8778384762862276,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Sales Lines,2.0,2.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Prediction Count,2.0,2.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Negatives,2.0,2.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Precision,,,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Recall,,,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test ROC AUC,0.9436235800220484,0.9436235800220485,PASS
+No actual positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Average Precision,0.8778384762862276,0.8778384762862276,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Sales Lines,2.0,2.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Prediction Count,2.0,2.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Negatives,2.0,2.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Precision,,,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Recall,,,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test ROC AUC,0.9436235800220484,0.9436235800220485,PASS
+No predicted positives,knn_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Average Precision,0.8778384762862276,0.8778384762862276,PASS
+All,rf_15,{},Test Sales Lines,3312.0,3312.0,PASS
+All,rf_15,{},Prediction Count,3312.0,3312.0,PASS
+All,rf_15,{},Actual Loss Lines,620.0,620.0,PASS
+All,rf_15,{},Predicted Loss Lines,461.0,461.0,PASS
+All,rf_15,{},True Positives,450.0,450.0,PASS
+All,rf_15,{},True Negatives,2681.0,2681.0,PASS
+All,rf_15,{},False Positives,11.0,11.0,PASS
+All,rf_15,{},False Negatives,170.0,170.0,PASS
+All,rf_15,{},Accuracy,0.9453502415458938,0.9453502415458938,PASS
+All,rf_15,{},Precision,0.9761388286334056,0.9761388286334056,PASS
+All,rf_15,{},Recall,0.7258064516129032,0.7258064516129032,PASS
+All,rf_15,{},F1 Score,0.8325624421831638,0.8325624421831638,PASS
+All,rf_15,{},Specificity,0.9959138187221397,0.9959138187221397,PASS
+All,rf_15,{},False Negative Rate,0.27419354838709675,0.27419354838709675,PASS
+All,rf_15,{},False Positive Rate,0.004086181277860327,0.004086181277860327,PASS
+All,rf_15,{},Actual Loss Rate,0.18719806763285024,0.18719806763285024,PASS
+All,rf_15,{},Predicted Loss Rate,0.13919082125603865,0.13919082125603865,PASS
+All,rf_15,{},Test ROC AUC,0.9859751713559892,0.9859751713559891,PASS
+All,rf_15,{},Test Average Precision,0.9479269612357536,0.9479269612357537,PASS
+All,rf_15,{},Warehouse Total Sales,2297200.8603,2297200.8603,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Test Sales Lines,686.0,686.0,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Prediction Count,686.0,686.0,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Actual Loss Lines,235.0,235.0,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Predicted Loss Lines,168.0,168.0,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",True Positives,168.0,168.0,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",True Negatives,451.0,451.0,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",False Positives,0.0,0.0,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",False Negatives,67.0,67.0,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Accuracy,0.902332361516035,0.902332361516035,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Precision,1.0,1.0,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Recall,0.7148936170212766,0.7148936170212766,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",F1 Score,0.8337468982630273,0.8337468982630273,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Specificity,1.0,1.0,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",False Negative Rate,0.2851063829787234,0.2851063829787234,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",False Positive Rate,0.0,0.0,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Actual Loss Rate,0.3425655976676385,0.3425655976676385,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Predicted Loss Rate,0.24489795918367346,0.24489795918367346,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Test ROC AUC,0.9859751713559892,0.9859751713559891,PASS
+Furniture,rf_15,"{""Category"": ""Furniture""}",Test Average Precision,0.9479269612357536,0.9479269612357537,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Test Sales Lines,624.0,624.0,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Prediction Count,624.0,624.0,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Actual Loss Lines,89.0,89.0,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Predicted Loss Lines,53.0,53.0,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",True Positives,45.0,45.0,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",True Negatives,527.0,527.0,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",False Positives,8.0,8.0,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",False Negatives,44.0,44.0,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Accuracy,0.9166666666666666,0.9166666666666666,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Precision,0.8490566037735849,0.8490566037735849,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Recall,0.5056179775280899,0.5056179775280899,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",F1 Score,0.6338028169014085,0.6338028169014085,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Specificity,0.9850467289719627,0.9850467289719627,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",False Negative Rate,0.4943820224719101,0.4943820224719101,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",False Positive Rate,0.014953271028037384,0.014953271028037384,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Actual Loss Rate,0.14262820512820512,0.14262820512820512,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Predicted Loss Rate,0.08493589743589744,0.08493589743589744,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Test ROC AUC,0.9859751713559892,0.9859751713559891,PASS
+Technology,rf_15,"{""Category"": ""Technology""}",Test Average Precision,0.9479269612357536,0.9479269612357537,PASS
+West,rf_15,"{""Region"": ""West""}",Test Sales Lines,1095.0,1095.0,PASS
+West,rf_15,"{""Region"": ""West""}",Prediction Count,1095.0,1095.0,PASS
+West,rf_15,"{""Region"": ""West""}",Actual Loss Lines,106.0,106.0,PASS
+West,rf_15,"{""Region"": ""West""}",Predicted Loss Lines,41.0,41.0,PASS
+West,rf_15,"{""Region"": ""West""}",True Positives,41.0,41.0,PASS
+West,rf_15,"{""Region"": ""West""}",True Negatives,989.0,989.0,PASS
+West,rf_15,"{""Region"": ""West""}",False Positives,0.0,0.0,PASS
+West,rf_15,"{""Region"": ""West""}",False Negatives,65.0,65.0,PASS
+West,rf_15,"{""Region"": ""West""}",Accuracy,0.9406392694063926,0.9406392694063926,PASS
+West,rf_15,"{""Region"": ""West""}",Precision,1.0,1.0,PASS
+West,rf_15,"{""Region"": ""West""}",Recall,0.3867924528301887,0.3867924528301887,PASS
+West,rf_15,"{""Region"": ""West""}",F1 Score,0.5578231292517006,0.5578231292517006,PASS
+West,rf_15,"{""Region"": ""West""}",Specificity,1.0,1.0,PASS
+West,rf_15,"{""Region"": ""West""}",False Negative Rate,0.6132075471698113,0.6132075471698113,PASS
+West,rf_15,"{""Region"": ""West""}",False Positive Rate,0.0,0.0,PASS
+West,rf_15,"{""Region"": ""West""}",Actual Loss Rate,0.09680365296803653,0.09680365296803653,PASS
+West,rf_15,"{""Region"": ""West""}",Predicted Loss Rate,0.03744292237442922,0.03744292237442922,PASS
+West,rf_15,"{""Region"": ""West""}",Test ROC AUC,0.9859751713559892,0.9859751713559891,PASS
+West,rf_15,"{""Region"": ""West""}",Test Average Precision,0.9479269612357536,0.9479269612357537,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Test Sales Lines,1590.0,1590.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Prediction Count,1590.0,1590.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",True Negatives,1590.0,1590.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Precision,,,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Recall,,,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Test ROC AUC,0.9859751713559892,0.9859751713559891,PASS
+Discount0,rf_15,"{""DiscountGroup"": ""0%""}",Test Average Precision,0.9479269612357536,0.9479269612357537,PASS
+No rows,rf_15,"{""Year"": 2015}",Test Sales Lines,,,PASS
+No rows,rf_15,"{""Year"": 2015}",Prediction Count,,,PASS
+No rows,rf_15,"{""Year"": 2015}",Actual Loss Lines,,,PASS
+No rows,rf_15,"{""Year"": 2015}",Predicted Loss Lines,,,PASS
+No rows,rf_15,"{""Year"": 2015}",True Positives,,,PASS
+No rows,rf_15,"{""Year"": 2015}",True Negatives,,,PASS
+No rows,rf_15,"{""Year"": 2015}",False Positives,,,PASS
+No rows,rf_15,"{""Year"": 2015}",False Negatives,,,PASS
+No rows,rf_15,"{""Year"": 2015}",Accuracy,,,PASS
+No rows,rf_15,"{""Year"": 2015}",Precision,,,PASS
+No rows,rf_15,"{""Year"": 2015}",Recall,,,PASS
+No rows,rf_15,"{""Year"": 2015}",F1 Score,,,PASS
+No rows,rf_15,"{""Year"": 2015}",Specificity,,,PASS
+No rows,rf_15,"{""Year"": 2015}",False Negative Rate,,,PASS
+No rows,rf_15,"{""Year"": 2015}",False Positive Rate,,,PASS
+No rows,rf_15,"{""Year"": 2015}",Actual Loss Rate,,,PASS
+No rows,rf_15,"{""Year"": 2015}",Predicted Loss Rate,,,PASS
+No rows,rf_15,"{""Year"": 2015}",Test ROC AUC,0.9859751713559892,0.9859751713559891,PASS
+No rows,rf_15,"{""Year"": 2015}",Test Average Precision,0.9479269612357536,0.9479269612357537,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Test Sales Lines,104.0,104.0,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Prediction Count,104.0,104.0,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Actual Loss Lines,68.0,68.0,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Predicted Loss Lines,59.0,59.0,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",True Positives,59.0,59.0,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",True Negatives,36.0,36.0,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",False Positives,0.0,0.0,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",False Negatives,9.0,9.0,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Accuracy,0.9134615384615384,0.9134615384615384,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Precision,1.0,1.0,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Recall,0.8676470588235294,0.8676470588235294,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",F1 Score,0.9291338582677166,0.9291338582677166,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Specificity,1.0,1.0,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",False Negative Rate,0.1323529411764706,0.1323529411764706,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",False Positive Rate,0.0,0.0,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Actual Loss Rate,0.6538461538461539,0.6538461538461539,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Predicted Loss Rate,0.5673076923076923,0.5673076923076923,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Test ROC AUC,0.9859751713559892,0.9859751713559891,PASS
+Subcategory,rf_15,"{""SubCategory"": ""Tables""}",Test Average Precision,0.9479269612357536,0.9479269612357537,PASS
+State,rf_15,"{""State"": ""Texas""}",Test Sales Lines,317.0,317.0,PASS
+State,rf_15,"{""State"": ""Texas""}",Prediction Count,317.0,317.0,PASS
+State,rf_15,"{""State"": ""Texas""}",Actual Loss Lines,162.0,162.0,PASS
+State,rf_15,"{""State"": ""Texas""}",Predicted Loss Lines,139.0,139.0,PASS
+State,rf_15,"{""State"": ""Texas""}",True Positives,136.0,136.0,PASS
+State,rf_15,"{""State"": ""Texas""}",True Negatives,152.0,152.0,PASS
+State,rf_15,"{""State"": ""Texas""}",False Positives,3.0,3.0,PASS
+State,rf_15,"{""State"": ""Texas""}",False Negatives,26.0,26.0,PASS
+State,rf_15,"{""State"": ""Texas""}",Accuracy,0.9085173501577287,0.9085173501577287,PASS
+State,rf_15,"{""State"": ""Texas""}",Precision,0.9784172661870504,0.9784172661870504,PASS
+State,rf_15,"{""State"": ""Texas""}",Recall,0.8395061728395061,0.8395061728395061,PASS
+State,rf_15,"{""State"": ""Texas""}",F1 Score,0.9036544850498339,0.9036544850498339,PASS
+State,rf_15,"{""State"": ""Texas""}",Specificity,0.9806451612903225,0.9806451612903225,PASS
+State,rf_15,"{""State"": ""Texas""}",False Negative Rate,0.16049382716049382,0.16049382716049382,PASS
+State,rf_15,"{""State"": ""Texas""}",False Positive Rate,0.01935483870967742,0.01935483870967742,PASS
+State,rf_15,"{""State"": ""Texas""}",Actual Loss Rate,0.5110410094637224,0.5110410094637224,PASS
+State,rf_15,"{""State"": ""Texas""}",Predicted Loss Rate,0.4384858044164038,0.4384858044164038,PASS
+State,rf_15,"{""State"": ""Texas""}",Test ROC AUC,0.9859751713559892,0.9859751713559891,PASS
+State,rf_15,"{""State"": ""Texas""}",Test Average Precision,0.9479269612357536,0.9479269612357537,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Test Sales Lines,1668.0,1668.0,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Prediction Count,1668.0,1668.0,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Actual Loss Lines,320.0,320.0,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Predicted Loss Lines,235.0,235.0,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",True Positives,229.0,229.0,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",True Negatives,1342.0,1342.0,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",False Positives,6.0,6.0,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",False Negatives,91.0,91.0,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Accuracy,0.9418465227817746,0.9418465227817746,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Precision,0.9744680851063829,0.9744680851063829,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Recall,0.715625,0.715625,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",F1 Score,0.8252252252252252,0.8252252252252252,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Specificity,0.9955489614243324,0.9955489614243324,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",False Negative Rate,0.284375,0.284375,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",False Positive Rate,0.004451038575667656,0.004451038575667656,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Actual Loss Rate,0.19184652278177458,0.19184652278177458,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Predicted Loss Rate,0.14088729016786572,0.14088729016786572,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Test ROC AUC,0.9859751713559892,0.9859751713559891,PASS
+Segment,rf_15,"{""Segment"": ""Consumer""}",Test Average Precision,0.9479269612357536,0.9479269612357537,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Sales Lines,2.0,2.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Prediction Count,2.0,2.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Negatives,2.0,2.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Precision,,,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Recall,,,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test ROC AUC,0.9859751713559892,0.9859751713559891,PASS
+No actual positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Average Precision,0.9479269612357536,0.9479269612357537,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Sales Lines,2.0,2.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Prediction Count,2.0,2.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Negatives,2.0,2.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Precision,,,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Recall,,,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test ROC AUC,0.9859751713559892,0.9859751713559891,PASS
+No predicted positives,rf_15,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Average Precision,0.9479269612357536,0.9479269612357537,PASS
+All,rf_16,{},Test Sales Lines,3312.0,3312.0,PASS
+All,rf_16,{},Prediction Count,3312.0,3312.0,PASS
+All,rf_16,{},Actual Loss Lines,620.0,620.0,PASS
+All,rf_16,{},Predicted Loss Lines,465.0,465.0,PASS
+All,rf_16,{},True Positives,453.0,453.0,PASS
+All,rf_16,{},True Negatives,2680.0,2680.0,PASS
+All,rf_16,{},False Positives,12.0,12.0,PASS
+All,rf_16,{},False Negatives,167.0,167.0,PASS
+All,rf_16,{},Accuracy,0.9459541062801933,0.9459541062801933,PASS
+All,rf_16,{},Precision,0.9741935483870968,0.9741935483870968,PASS
+All,rf_16,{},Recall,0.7306451612903225,0.7306451612903225,PASS
+All,rf_16,{},F1 Score,0.8350230414746543,0.8350230414746543,PASS
+All,rf_16,{},Specificity,0.9955423476968797,0.9955423476968797,PASS
+All,rf_16,{},False Negative Rate,0.2693548387096774,0.2693548387096774,PASS
+All,rf_16,{},False Positive Rate,0.004457652303120356,0.004457652303120356,PASS
+All,rf_16,{},Actual Loss Rate,0.18719806763285024,0.18719806763285024,PASS
+All,rf_16,{},Predicted Loss Rate,0.1403985507246377,0.1403985507246377,PASS
+All,rf_16,{},Test ROC AUC,0.9842780880026842,0.9842780880026842,PASS
+All,rf_16,{},Test Average Precision,0.943846202887999,0.943846202887999,PASS
+All,rf_16,{},Warehouse Total Sales,2297200.8603,2297200.8603,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Test Sales Lines,686.0,686.0,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Prediction Count,686.0,686.0,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Actual Loss Lines,235.0,235.0,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Predicted Loss Lines,171.0,171.0,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",True Positives,171.0,171.0,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",True Negatives,451.0,451.0,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",False Positives,0.0,0.0,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",False Negatives,64.0,64.0,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Accuracy,0.9067055393586005,0.9067055393586005,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Precision,1.0,1.0,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Recall,0.7276595744680852,0.7276595744680852,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",F1 Score,0.8423645320197044,0.8423645320197044,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Specificity,1.0,1.0,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",False Negative Rate,0.2723404255319149,0.2723404255319149,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",False Positive Rate,0.0,0.0,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Actual Loss Rate,0.3425655976676385,0.3425655976676385,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Predicted Loss Rate,0.24927113702623907,0.24927113702623907,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Test ROC AUC,0.9842780880026842,0.9842780880026842,PASS
+Furniture,rf_16,"{""Category"": ""Furniture""}",Test Average Precision,0.943846202887999,0.943846202887999,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Test Sales Lines,624.0,624.0,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Prediction Count,624.0,624.0,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Actual Loss Lines,89.0,89.0,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Predicted Loss Lines,55.0,55.0,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",True Positives,46.0,46.0,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",True Negatives,526.0,526.0,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",False Positives,9.0,9.0,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",False Negatives,43.0,43.0,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Accuracy,0.9166666666666666,0.9166666666666666,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Precision,0.8363636363636363,0.8363636363636363,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Recall,0.5168539325842697,0.5168539325842697,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",F1 Score,0.6388888888888888,0.6388888888888888,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Specificity,0.983177570093458,0.983177570093458,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",False Negative Rate,0.48314606741573035,0.48314606741573035,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",False Positive Rate,0.016822429906542057,0.016822429906542057,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Actual Loss Rate,0.14262820512820512,0.14262820512820512,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Predicted Loss Rate,0.08814102564102565,0.08814102564102565,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Test ROC AUC,0.9842780880026842,0.9842780880026842,PASS
+Technology,rf_16,"{""Category"": ""Technology""}",Test Average Precision,0.943846202887999,0.943846202887999,PASS
+West,rf_16,"{""Region"": ""West""}",Test Sales Lines,1095.0,1095.0,PASS
+West,rf_16,"{""Region"": ""West""}",Prediction Count,1095.0,1095.0,PASS
+West,rf_16,"{""Region"": ""West""}",Actual Loss Lines,106.0,106.0,PASS
+West,rf_16,"{""Region"": ""West""}",Predicted Loss Lines,44.0,44.0,PASS
+West,rf_16,"{""Region"": ""West""}",True Positives,44.0,44.0,PASS
+West,rf_16,"{""Region"": ""West""}",True Negatives,989.0,989.0,PASS
+West,rf_16,"{""Region"": ""West""}",False Positives,0.0,0.0,PASS
+West,rf_16,"{""Region"": ""West""}",False Negatives,62.0,62.0,PASS
+West,rf_16,"{""Region"": ""West""}",Accuracy,0.94337899543379,0.94337899543379,PASS
+West,rf_16,"{""Region"": ""West""}",Precision,1.0,1.0,PASS
+West,rf_16,"{""Region"": ""West""}",Recall,0.41509433962264153,0.41509433962264153,PASS
+West,rf_16,"{""Region"": ""West""}",F1 Score,0.5866666666666667,0.5866666666666667,PASS
+West,rf_16,"{""Region"": ""West""}",Specificity,1.0,1.0,PASS
+West,rf_16,"{""Region"": ""West""}",False Negative Rate,0.5849056603773585,0.5849056603773585,PASS
+West,rf_16,"{""Region"": ""West""}",False Positive Rate,0.0,0.0,PASS
+West,rf_16,"{""Region"": ""West""}",Actual Loss Rate,0.09680365296803653,0.09680365296803653,PASS
+West,rf_16,"{""Region"": ""West""}",Predicted Loss Rate,0.04018264840182648,0.04018264840182648,PASS
+West,rf_16,"{""Region"": ""West""}",Test ROC AUC,0.9842780880026842,0.9842780880026842,PASS
+West,rf_16,"{""Region"": ""West""}",Test Average Precision,0.943846202887999,0.943846202887999,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Test Sales Lines,1590.0,1590.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Prediction Count,1590.0,1590.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",True Negatives,1590.0,1590.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Precision,,,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Recall,,,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Test ROC AUC,0.9842780880026842,0.9842780880026842,PASS
+Discount0,rf_16,"{""DiscountGroup"": ""0%""}",Test Average Precision,0.943846202887999,0.943846202887999,PASS
+No rows,rf_16,"{""Year"": 2015}",Test Sales Lines,,,PASS
+No rows,rf_16,"{""Year"": 2015}",Prediction Count,,,PASS
+No rows,rf_16,"{""Year"": 2015}",Actual Loss Lines,,,PASS
+No rows,rf_16,"{""Year"": 2015}",Predicted Loss Lines,,,PASS
+No rows,rf_16,"{""Year"": 2015}",True Positives,,,PASS
+No rows,rf_16,"{""Year"": 2015}",True Negatives,,,PASS
+No rows,rf_16,"{""Year"": 2015}",False Positives,,,PASS
+No rows,rf_16,"{""Year"": 2015}",False Negatives,,,PASS
+No rows,rf_16,"{""Year"": 2015}",Accuracy,,,PASS
+No rows,rf_16,"{""Year"": 2015}",Precision,,,PASS
+No rows,rf_16,"{""Year"": 2015}",Recall,,,PASS
+No rows,rf_16,"{""Year"": 2015}",F1 Score,,,PASS
+No rows,rf_16,"{""Year"": 2015}",Specificity,,,PASS
+No rows,rf_16,"{""Year"": 2015}",False Negative Rate,,,PASS
+No rows,rf_16,"{""Year"": 2015}",False Positive Rate,,,PASS
+No rows,rf_16,"{""Year"": 2015}",Actual Loss Rate,,,PASS
+No rows,rf_16,"{""Year"": 2015}",Predicted Loss Rate,,,PASS
+No rows,rf_16,"{""Year"": 2015}",Test ROC AUC,0.9842780880026842,0.9842780880026842,PASS
+No rows,rf_16,"{""Year"": 2015}",Test Average Precision,0.943846202887999,0.943846202887999,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Test Sales Lines,104.0,104.0,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Prediction Count,104.0,104.0,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Actual Loss Lines,68.0,68.0,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Predicted Loss Lines,60.0,60.0,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",True Positives,60.0,60.0,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",True Negatives,36.0,36.0,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",False Positives,0.0,0.0,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",False Negatives,8.0,8.0,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Accuracy,0.9230769230769231,0.9230769230769231,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Precision,1.0,1.0,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Recall,0.8823529411764706,0.8823529411764706,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",F1 Score,0.9375,0.9375,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Specificity,1.0,1.0,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",False Negative Rate,0.11764705882352941,0.11764705882352941,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",False Positive Rate,0.0,0.0,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Actual Loss Rate,0.6538461538461539,0.6538461538461539,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Predicted Loss Rate,0.5769230769230769,0.5769230769230769,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Test ROC AUC,0.9842780880026842,0.9842780880026842,PASS
+Subcategory,rf_16,"{""SubCategory"": ""Tables""}",Test Average Precision,0.943846202887999,0.943846202887999,PASS
+State,rf_16,"{""State"": ""Texas""}",Test Sales Lines,317.0,317.0,PASS
+State,rf_16,"{""State"": ""Texas""}",Prediction Count,317.0,317.0,PASS
+State,rf_16,"{""State"": ""Texas""}",Actual Loss Lines,162.0,162.0,PASS
+State,rf_16,"{""State"": ""Texas""}",Predicted Loss Lines,136.0,136.0,PASS
+State,rf_16,"{""State"": ""Texas""}",True Positives,134.0,134.0,PASS
+State,rf_16,"{""State"": ""Texas""}",True Negatives,153.0,153.0,PASS
+State,rf_16,"{""State"": ""Texas""}",False Positives,2.0,2.0,PASS
+State,rf_16,"{""State"": ""Texas""}",False Negatives,28.0,28.0,PASS
+State,rf_16,"{""State"": ""Texas""}",Accuracy,0.9053627760252366,0.9053627760252366,PASS
+State,rf_16,"{""State"": ""Texas""}",Precision,0.9852941176470589,0.9852941176470589,PASS
+State,rf_16,"{""State"": ""Texas""}",Recall,0.8271604938271605,0.8271604938271605,PASS
+State,rf_16,"{""State"": ""Texas""}",F1 Score,0.8993288590604027,0.8993288590604027,PASS
+State,rf_16,"{""State"": ""Texas""}",Specificity,0.9870967741935484,0.9870967741935484,PASS
+State,rf_16,"{""State"": ""Texas""}",False Negative Rate,0.1728395061728395,0.1728395061728395,PASS
+State,rf_16,"{""State"": ""Texas""}",False Positive Rate,0.012903225806451613,0.012903225806451613,PASS
+State,rf_16,"{""State"": ""Texas""}",Actual Loss Rate,0.5110410094637224,0.5110410094637224,PASS
+State,rf_16,"{""State"": ""Texas""}",Predicted Loss Rate,0.42902208201892744,0.42902208201892744,PASS
+State,rf_16,"{""State"": ""Texas""}",Test ROC AUC,0.9842780880026842,0.9842780880026842,PASS
+State,rf_16,"{""State"": ""Texas""}",Test Average Precision,0.943846202887999,0.943846202887999,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Test Sales Lines,1668.0,1668.0,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Prediction Count,1668.0,1668.0,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Actual Loss Lines,320.0,320.0,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Predicted Loss Lines,236.0,236.0,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",True Positives,230.0,230.0,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",True Negatives,1342.0,1342.0,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",False Positives,6.0,6.0,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",False Negatives,90.0,90.0,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Accuracy,0.9424460431654677,0.9424460431654677,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Precision,0.9745762711864406,0.9745762711864406,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Recall,0.71875,0.71875,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",F1 Score,0.8273381294964028,0.8273381294964028,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Specificity,0.9955489614243324,0.9955489614243324,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",False Negative Rate,0.28125,0.28125,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",False Positive Rate,0.004451038575667656,0.004451038575667656,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Actual Loss Rate,0.19184652278177458,0.19184652278177458,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Predicted Loss Rate,0.14148681055155876,0.14148681055155876,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Test ROC AUC,0.9842780880026842,0.9842780880026842,PASS
+Segment,rf_16,"{""Segment"": ""Consumer""}",Test Average Precision,0.943846202887999,0.943846202887999,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Sales Lines,2.0,2.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Prediction Count,2.0,2.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Negatives,2.0,2.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Precision,,,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Recall,,,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test ROC AUC,0.9842780880026842,0.9842780880026842,PASS
+No actual positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Average Precision,0.943846202887999,0.943846202887999,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Sales Lines,2.0,2.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Prediction Count,2.0,2.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Lines,0.0,0.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Lines,0.0,0.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Positives,0.0,0.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",True Negatives,2.0,2.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positives,0.0,0.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negatives,0.0,0.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Accuracy,1.0,1.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Precision,,,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Recall,,,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",F1 Score,,,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Specificity,1.0,1.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Negative Rate,,,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",False Positive Rate,0.0,0.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Actual Loss Rate,0.0,0.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Predicted Loss Rate,0.0,0.0,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test ROC AUC,0.9842780880026842,0.9842780880026842,PASS
+No predicted positives,rf_16,"{""Category"": ""Furniture"", ""State"": ""Alabama"", ""DiscountGroup"": ""0%""}",Test Average Precision,0.943846202887999,0.943846202887999,PASS
+Multiple models,"knn_15,rf_16",{},Test Sales Lines,3312.0,3312.0,PASS
+Multiple models,"knn_15,rf_16",{},Prediction Count,6624.0,6624.0,PASS
+Multiple models,"knn_15,rf_16",{},Actual Loss Lines,,,PASS
+Multiple models,"knn_15,rf_16",{},Predicted Loss Lines,,,PASS
+Multiple models,"knn_15,rf_16",{},True Positives,,,PASS
+Multiple models,"knn_15,rf_16",{},True Negatives,,,PASS
+Multiple models,"knn_15,rf_16",{},False Positives,,,PASS
+Multiple models,"knn_15,rf_16",{},False Negatives,,,PASS
+Multiple models,"knn_15,rf_16",{},Accuracy,,,PASS
+Multiple models,"knn_15,rf_16",{},Precision,,,PASS
+Multiple models,"knn_15,rf_16",{},Recall,,,PASS
+Multiple models,"knn_15,rf_16",{},F1 Score,,,PASS
+Multiple models,"knn_15,rf_16",{},Specificity,,,PASS
+Multiple models,"knn_15,rf_16",{},False Negative Rate,,,PASS
+Multiple models,"knn_15,rf_16",{},False Positive Rate,,,PASS
+Multiple models,"knn_15,rf_16",{},Actual Loss Rate,,,PASS
+Multiple models,"knn_15,rf_16",{},Predicted Loss Rate,,,PASS
+Multiple models,"knn_15,rf_16",{},Test ROC AUC,,,PASS
+Multiple models,"knn_15,rf_16",{},Test Average Precision,,,PASS
+Multiple models,"knn_15,rf_16",{},Warehouse Total Sales,2297200.8603,2297200.8603,PASS
+All experiments,All,{},Test Sales Lines,3312.0,3312.0,PASS
+All experiments,All,{},Prediction Count,13248.0,13248.0,PASS
+All experiments,All,{},Actual Loss Lines,,,PASS
+All experiments,All,{},Predicted Loss Lines,,,PASS
+All experiments,All,{},True Positives,,,PASS
+All experiments,All,{},True Negatives,,,PASS
+All experiments,All,{},False Positives,,,PASS
+All experiments,All,{},False Negatives,,,PASS
+All experiments,All,{},Accuracy,,,PASS
+All experiments,All,{},Precision,,,PASS
+All experiments,All,{},Recall,,,PASS
+All experiments,All,{},F1 Score,,,PASS
+All experiments,All,{},Specificity,,,PASS
+All experiments,All,{},False Negative Rate,,,PASS
+All experiments,All,{},False Positive Rate,,,PASS
+All experiments,All,{},Actual Loss Rate,,,PASS
+All experiments,All,{},Predicted Loss Rate,,,PASS
+All experiments,All,{},Test ROC AUC,,,PASS
+All experiments,All,{},Test Average Precision,,,PASS
+All experiments,All,{},Warehouse Total Sales,2297200.8603,2297200.8603,PASS

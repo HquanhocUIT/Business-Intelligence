@@ -1,0 +1,3 @@
+FeatureSet,BothCorrect,BothIncorrect,OnlyKNNCorrect,OnlyRFCorrect,BothDetectLoss,OnlyKNNDetectsLoss,OnlyRFDetectsLoss,BothMissLoss
+features_16,3081,153,26,52,432,22,21,145
+features_15,3095,160,21,36,439,17,11,153

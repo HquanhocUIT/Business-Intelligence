@@ -45,7 +45,7 @@ acceptance values; zero orphan rows and invalid IsLoss; six enabled/trusted fact
 
 ### N4 implementation and evidence boundary
 
-External project: `E:\project\BI-Superstore-Deliverables\ssis\Superstore_ETL`.
+Local project: `deliverables/ssis/Superstore_ETL`.
 Package: Superstore_FullRefresh.dtsx, CM_SuperstoreCSV / CM_SuperstoreDW,
 User::RunID Int32. Tasks 00-06: initialize log; clear staging; extract CSV;
 validate staging; insert missing dimensions; transactional fact refresh; finalize log.
@@ -76,7 +76,7 @@ are not marked completed by this handoff. Teammate RF/feature-selection work is 
 
 ### N5 verified backup and receiver package
 
-Backup: `E:\project\BI-Superstore-Deliverables\database\SuperstoreDW_Final.bak`.
+Backup: `deliverables/database/SuperstoreDW_Final.bak`.
 Size 3354624 bytes; full COPY_ONLY WITH CHECKSUM and COMPRESSION.
 Both original SQL backup and copied artifact passed RESTORE VERIFYONLY WITH CHECKSUM.
 SHA256 `38C1614DEDCD1C28ECC15558AABBC9E500F3FA2F6E405A4DBC69EC42134C0D14`.
@@ -97,8 +97,66 @@ Send the database directory containing:
 
 Source machine: `DESKTOP-03BTI4P\HOANGNGUYEN`, database SuperstoreDW, Windows auth.
 Receiver must replace instance and file paths with their local values; never copy secrets.
-For SSIS reproduction open external dtproj in SSDT with SQL Server 2022 SSIS support,
+For SSIS reproduction open the local dtproj in SSDT with SQL Server 2022 SSIS support,
 set CM_SuperstoreCSV to the local CSV and CM_SuperstoreDW to the local restored instance.
 Review package EncryptSensitiveWithUserKey protection on the receiver; no SQL password
 is needed for Windows auth. SQL ? placeholders require the documented RunID/error bindings.
 Keep .bak, SSIS project/.ispac, .vs/bin/obj and user settings outside Git.
+
+## N6 Power BI semantic model
+
+- Dự án chỉnh sửa được đặt tại `deliverables/powerbi/Superstore_BI/Superstore_BI.pbip`.
+- Đã refresh SuperstoreDW bằng Windows Authentication trên máy Nguyên, đối chiếu SQL và DAX với 189/189 kiểm tra PASS.
+- [Hướng dẫn mở, đổi tham số SQL, refresh và chạy nghiệm thu](N6_POWER_BI.md). Quân xác minh kết nối trên máy nhận khi chạy chéo. Cache và thông tin xác thực cấp máy nằm ngoài Git.
+
+## N7 Power BI report
+
+- PBIP chỉnh sửa được tại `deliverables/powerbi/Superstore_BI/Superstore_BI.pbip`. Bản PBIX từ Power BI Desktop Save As tại `deliverables/powerbi/Superstore_BI.pbix`.
+- Xác minh lại 189 kiểm tra N6, 458 giá trị SQL–DAX N7 và 86 giá trị đọc từ ảnh MDX đã lưu của Quân. [Hướng dẫn N7 và bộ lọc](N7_POWER_BI.md) · [Biên bản nghiệm thu](../evidence/power_bi/N7_09_Final_Acceptance_Test.csv).
+- Đối chiếu đầy đủ cần kết quả SSAS Superstore Sales và ba Pivot `Sales_Profit_By_Time`, `Category_Region`, `BQ10_Ship_Mode`. [Bảng đối chiếu chung](reconciliation.csv).
+
+
+## N8 KNN classification
+
+Run 20261213T193142_065850Z contains the validation grid, 2017 test evaluation and two verified prediction exports. The 15-feature configuration was selected on Validation 2016. Its test F1 for the loss class was 0.8231.
+
+The local delivery folder is deliverables/knn/20261213T193142_065850Z. It contains test_predictions_features_15.csv and test_predictions_features_16.csv (3,312 sales lines each) plus the matching joblib pipelines. Join by source RowID and retain Model and FeatureSet as experiment identifiers. The row-level exports and fitted models stay in local storage.
+
+[N8 evaluation, reproduction and acceptance](N8_KNN.md) · [Vietnamese defense guide](N8_KNN_DEFENSE_GUIDE.md)
+
+
+## Một workspace trên máy Nguyên
+
+Chạy Git, Python và các lệnh xác minh từ `E:\project\Business-Intelligence`. Đường dẫn bên dưới tính từ gốc checkout. Các nhánh làm việc dùng chung thư mục này. [Quy tắc workspace](../project_rules.md)
+
+| Vị trí | Nội dung |
+| --- | --- |
+| `dataset/`, `data_mining/`, `scripts/`, `tests/`, `docs/`, `evidence/` | Code, CSV nguồn, split, kết quả ML tổng hợp, tài liệu và minh chứng được version hóa. |
+| `deliverables/database/` | Backup, script schema và xác minh, tài liệu restore/SSAS. |
+| `deliverables/ssis/Superstore_ETL/Superstore_ETL.slnx` | Source SSDT gồm dtproj, dtsx, Project.params và gói đã xác minh tại `bin/Development/Superstore_ETL.ispac`. |
+| `deliverables/powerbi/Superstore_BI/Superstore_BI.pbip` | Dự án chỉnh sửa, thư mục Report/PBIR và SemanticModel/TMDL. Bản PBIX nằm ở `deliverables/powerbi/Superstore_BI.pbix`. Các truy vấn N6/N7 và checkpoint trước đó nằm cạnh dự án. |
+| `deliverables/knn/20261213T193142_065850Z/` | Run N8 gốc, hai pipeline joblib và hai file test_predictions CSV. |
+| `deliverables/archive/bi-superstore/` | 10 tệp N1/N2 khác byte của thư mục cũ. CSV nguồn và log N1 khớp với hai bản đã có trong `dataset/`. |
+| `.tools/powerbi/`, `.tools/knn-tools/` | Công cụ Power BI cài cục bộ và matplotlib tùy chọn. Giữ lock metadata có sẵn trong node_modules. |
+| `.venv/`, `.tmp/` | Python 3.11 và tệp kiểm tra cục bộ, gồm manifest SHA-256 của lần di dời. |
+
+Git bỏ qua `deliverables/`, `.tools/`, `.venv/` và `.tmp/`. Backup, gói triển khai, PBIP/PBIX, file dự đoán từng dòng, pipeline KNN và công cụ cài đặt được bàn giao cục bộ. Code, kết quả tổng hợp và minh chứng đã duyệt vẫn ở các thư mục được version hóa.
+
+Trên máy Nguyên, MCP Power BI dùng `node` để gọi `.tools/powerbi/node_modules/@microsoft/powerbi-modeling-mcp/index.js --start --readonly` trong checkout. Giữ các server khác trong cấu hình Codex. Bản kiểm tra dùng Modeling MCP 1.0.1, Report Authoring 0.5.0 và Desktop Bridge 1.1.0. Khi dùng lệnh `open` của Desktop Bridge trên máy cài Desktop ngoài đường dẫn mặc định, đặt `PBI_DESKTOP_PATH` trong phiên shell đến PBIDesktop.exe đã cài. VS Code/Codex đã mở trước khi chuyển có thể cần khởi động lại phiên để nạp lệnh MCP mới.
+
+### Xác minh trước N9
+
+- Di dời có đối chiếu SHA-256 cho 3.949 tệp bàn giao và 1.009 tệp công cụ. Giữ nguyên backup, mô hình KNN, export, PBIX, các định nghĩa PBIR/TMDL và gói ISPAC. Hai tài liệu/script cục bộ cập nhật đường dẫn sau khi kiểm tra bản sao. Thư mục bàn giao, công cụ Power BI và thư mục khởi tạo cũ được đưa vào Thùng rác sau kiểm tra. Worktree phụ N8 được gỡ bằng Git, giữ nguyên nhánh.
+- SQL Server xác minh backup mới bằng RESTORE VERIFYONLY WITH CHECKSUM. SQL SELECT và DAX chỉ đọc cùng trả Sales 2297200.8603, Profit 286397.0217, 5009 đơn, 793 khách, 9994 dòng và 1871 dòng lỗ. SSDT Development build thành công, gói ISPAC đã kiểm tra CRC và giữ nguyên SHA-256. Lần di dời chỉ build, không chạy ETL.
+- Desktop mở PBIP và PBIX từ đường dẫn mới. Bridge reload PBIP và chụp đủ 7 trang, gồm Executive Overview và Excel Reconciliation. MCP tại vị trí mới tìm được 21 công cụ, chạy DAX trên model và xác nhận 11 measure, 6 relationship. Các ảnh kiểm tra di dời ở `.tmp/powerbi-render/`. Validator PBIR ghi cùng 2 lỗi thiếu khai báo schema trong shortcut và definition.pbir và 14 cảnh báo ở cả vị trí cũ lẫn mới. Kết quả mở/reload và render Desktop đạt.
+- Verify run N8 bằng `python -m data_mining.src.knn.verify_run deliverables/knn/20261213T193142_065850Z`. Cả hai pipeline cho cùng điểm và nhãn trên 3.312 RowID mỗi bộ. 27/27 unit tests, pip check và compileall đạt bằng Python 3.11. Các đầu ra sẵn sàng cho N9. Việc đối chiếu trực tiếp Excel Pivot và SSAS Superstore tiếp tục theo biên bản N7.
+
+## N9 Model comparison and Power BI
+
+The experiment files are in deliverables/ml_integration within the original workspace. Two RF row-level exports and the verified KNN replay feed the four-experiment Power BI import. The production Power BI paths stay under deliverables/powerbi; the pre-change PBIP/PBIX checkpoint is in .tmp/n9-prechange. The refreshed PBIP passed 880 live ML DAX checks and 1,240 existing BI checks. Check the interaction evidence, final PBIX and Git acceptance entries before delivery. [N9 reproduction and acceptance](N9_ML_INTEGRATION.md)
+
+## N10 final submission
+
+- The editable UIT report and PDF are in the local \`deliverables/report\` folder. The N9 Power BI deliverables are under \`deliverables/powerbi\`.
+- See [submission manifest and receiver instructions](N10_SUBMISSION_MANIFEST.md), [final demo and defense guide](N10_DEMO_DEFENSE_GUIDE.md) and [system acceptance](../evidence/final/N10_Final_System_Acceptance.csv).
+- The final deliverables preserve the original report and document which SSAS and Excel files the teammate still needs to supply for live reconciliation.

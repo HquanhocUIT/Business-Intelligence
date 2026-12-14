@@ -1,0 +1,31 @@
+Check,Status,Verification
+Workspace,PASS,One existing Git worktree
+Synchronization,PASS,Feature branch based on a34500a; main-only merge has no missing content
+Source dataset,PASS,SHA-256 and all source counts verified
+ML contract,PASS,Temporal splits and shared feature definitions preserved
+KNN artifacts,PASS,Exact saved-model replay across two sets of 3312 rows
+RF export,PASS,Two final RF exports agree with repository reference metrics and counts
+Four experiment comparison,PASS,Independent validation results and fixed test populations
+Feature-set analysis,PASS,Original feature definitions and 15-versus-16 comparisons documented
+Paired errors,PASS,Joined one-to-one on RowID and ActualIsLoss
+SQL alignment,PASS,13248 predictions match FactSales RowID and IsLoss in 2017
+Confusion flags,PASS,Exactly one outcome per experiment and row
+Power BI model definition,PASS,Desktop model has 8 active relationships and the expected two single-direction 1:M ML joins
+Prediction import,PASS,"Refreshed PBIP has 13248 predictions, 3312 distinct RowIDs and 4 experiment records"
+ML DAX correctness,PASS,880/880 Python-DAX fields passed across 46 contexts on the refreshed Desktop model
+Empty denominator test in Desktop,PASS,Actual Desktop DAX returned BLANK for empty and undefined contexts
+Model switch interaction,PENDING,DAX passed for all four experiments; manual slicer clicks requested because Desktop input is unavailable
+Risk analysis page,PASS,Final Bridge screenshot verified with RF 16 and all filters
+Comparison page,PASS,Final Bridge screenshot verified with all four rows in both comparison tables
+Data-bearing rendering,PASS,Desktop Bridge final screenshots of 06 and 07 inspected; no spinner tooltip or pointer obstructs data
+Existing BI regression,PASS,1240 unchanged N6/N7 comparisons via live Desktop DAX
+Existing seven page definitions,PASS,"All 7 original page definitions, 81 visuals and 7 TMDL table definitions retained semantically"
+PBIR validation,PASS,0 errors and 14 inherited warnings after fixing N9 textbox and restoring supported schema declarations
+PBIP reopen,PASS,N10 reopened the editable nine-page project at Executive Overview after restoring the supported PBIR schema URI.
+PBIX update and reopen,PASS,"N10 exported via Desktop Save As and reopened the nine-page production PBIX; live DAX confirmed 13248 predictions, 3312 lines, four experiments, and unchanged BI totals."
+ML evidence,PASS,Aggregate CSV and generated experiment plots
+Power BI acceptance evidence,PASS,"Both data-bearing pages rendered. Nguyen's two inspected screenshots show KNN 15 switching and Furniture, West, 0% filters."
+Documentation,PASS,Method and Vietnamese defense guide include executed results and limitations
+Automated tests,PASS,31 unittest cases plus pip check and compileall
+Direct Excel and SSAS reconciliation,PENDING,Existing reconciliation preserved
+Git integration,PENDING,PR #24 targets dev; final status is authoritative in GitHub.

@@ -14,4 +14,8 @@ bin/
 obj/
 *.log
 ~$*
-# Keep deliverables (.pbix, .xlsx, .bak, .abf) visible; use Git LFS or shared storage.
+# Machine-local files consolidated under the repository root.
+/deliverables/
+/.tools/
+/.tmp/
+.pytest_cache/

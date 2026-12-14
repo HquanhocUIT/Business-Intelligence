@@ -1,0 +1,190 @@
+TestID,Description,SQLExpected,DAXActual,Difference,Tolerance,Result
+KPI-1-01,All / Total Sales Lines,9994,9994,0,0,PASS
+KPI-1-02,All / Unique RowIDs,9994,9994,0,0,PASS
+KPI-1-03,All / Total Orders,5009,5009,0,0,PASS
+KPI-1-04,All / Total Customers,793,793,0,0,PASS
+KPI-1-05,All / Total Sales,2297200.8603,2297200.8603,0.0000,0.00005,PASS
+KPI-1-06,All / Total Profit,286397.0217,286397.0217,0.0000,0.00005,PASS
+KPI-1-07,All / Total Quantity,37873,37873,0,0,PASS
+KPI-1-08,All / Loss Lines,1871,1871,0,0,PASS
+KPI-1-09,All / Loss Rate,0.18721232739643786271,0.18721232739643787,7.29E-18,1E-12,PASS
+KPI-1-10,All / Profit Margin,0.12467217240315605152,0.12467217240315605,1.52E-18,1E-12,PASS
+KPI-1-11,All / Average Order Value,458.61466566180874426033,458.6146656618087,4.426033E-14,1E-9,PASS
+KPI-1-12,All / Average Discount,0.15620272163297978787,0.15620272163297977,1.787E-17,1E-12,PASS
+KPI-2-01,Year2017 / Total Sales Lines,3312,3312,0,0,PASS
+KPI-2-02,Year2017 / Unique RowIDs,3312,3312,0,0,PASS
+KPI-2-03,Year2017 / Total Orders,1687,1687,0,0,PASS
+KPI-2-04,Year2017 / Total Customers,693,693,0,0,PASS
+KPI-2-05,Year2017 / Total Sales,733215.2552,733215.2552,0.0000,0.00005,PASS
+KPI-2-06,Year2017 / Total Profit,93439.2696,93439.2696,0.0000,0.00005,PASS
+KPI-2-07,Year2017 / Total Quantity,12476,12476,0,0,PASS
+KPI-2-08,Year2017 / Loss Lines,620,620,0,0,PASS
+KPI-2-09,Year2017 / Loss Rate,0.18719806763285024154,0.18719806763285024,1.54E-18,1E-12,PASS
+KPI-2-10,Year2017 / Profit Margin,0.12743770528139442344,0.12743770528139442,3.44E-18,1E-12,PASS
+KPI-2-11,Year2017 / Average Order Value,434.62670729104919976289,434.62670729104923,3.023711E-14,1E-9,PASS
+KPI-2-12,Year2017 / Average Discount,0.15646739130434782608,0.15646739130434784,1.392E-17,1E-12,PASS
+KPI-3-01,Furniture / Total Sales Lines,2121,2121,0,0,PASS
+KPI-3-02,Furniture / Unique RowIDs,2121,2121,0,0,PASS
+KPI-3-03,Furniture / Total Orders,1764,1764,0,0,PASS
+KPI-3-04,Furniture / Total Customers,707,707,0,0,PASS
+KPI-3-05,Furniture / Total Sales,741999.7953,741999.7953,0.0000,0.00005,PASS
+KPI-3-06,Furniture / Total Profit,18451.2728,18451.2728,0.0000,0.00005,PASS
+KPI-3-07,Furniture / Total Quantity,8028,8028,0,0,PASS
+KPI-3-08,Furniture / Loss Lines,714,714,0,0,PASS
+KPI-3-09,Furniture / Loss Rate,0.33663366336633663366,0.33663366336633666,2.634E-17,1E-12,PASS
+KPI-3-10,Furniture / Profit Margin,0.02486695133458886548,0.024866951334588865,4.8E-19,1E-12,PASS
+KPI-3-11,Furniture / Average Order Value,420.63480459183673469387,420.6348045918367,3.469387E-14,1E-9,PASS
+KPI-3-12,Furniture / Average Discount,0.17392267798208392267,0.1739226779820839,2.267E-17,1E-12,PASS
+KPI-4-01,Furniture2017 / Total Sales Lines,686,686,0,0,PASS
+KPI-4-02,Furniture2017 / Unique RowIDs,686,686,0,0,PASS
+KPI-4-03,Furniture2017 / Total Orders,564,564,0,0,PASS
+KPI-4-04,Furniture2017 / Total Customers,403,403,0,0,PASS
+KPI-4-05,Furniture2017 / Total Sales,215387.2692,215387.2692,0.0000,0.00005,PASS
+KPI-4-06,Furniture2017 / Total Profit,3018.3913,3018.3913,0.0000,0.00005,PASS
+KPI-4-07,Furniture2017 / Total Quantity,2437,2437,0,0,PASS
+KPI-4-08,Furniture2017 / Loss Lines,235,235,0,0,PASS
+KPI-4-09,Furniture2017 / Loss Rate,0.34256559766763848396,0.3425655976676385,1.604E-17,1E-12,PASS
+KPI-4-10,Furniture2017 / Profit Margin,0.01401378693927003927,0.014013786939270039,2.7E-19,1E-12,PASS
+KPI-4-11,Furniture2017 / Average Order Value,381.89232127659574468085,381.89232127659574,4.68085E-15,1E-9,PASS
+KPI-4-12,Furniture2017 / Average Discount,0.16985422740524781341,0.1698542274052478,1.341E-17,1E-12,PASS
+KPI-5-01,West / Total Sales Lines,3203,3203,0,0,PASS
+KPI-5-02,West / Unique RowIDs,3203,3203,0,0,PASS
+KPI-5-03,West / Total Orders,1611,1611,0,0,PASS
+KPI-5-04,West / Total Customers,686,686,0,0,PASS
+KPI-5-05,West / Total Sales,725457.8245,725457.8245,0.0000,0.00005,PASS
+KPI-5-06,West / Total Profit,108418.4489,108418.4489,0.0000,0.00005,PASS
+KPI-5-07,West / Total Quantity,12266,12266,0,0,PASS
+KPI-5-08,West / Loss Lines,318,318,0,0,PASS
+KPI-5-09,West / Loss Rate,0.09928192319700280986,0.09928192319700281,1.4E-19,1E-12,PASS
+KPI-5-10,West / Profit Margin,0.14944831420727201764,0.149448314207272,1.764E-17,1E-12,PASS
+KPI-5-11,West / Average Order Value,450.31522315332091868404,450.3152231533209,1.868404E-14,1E-9,PASS
+KPI-5-12,West / Average Discount,0.10933499843896347174,0.10933499843896347,1.74E-18,1E-12,PASS
+KPI-6-01,Consumer / Total Sales Lines,5191,5191,0,0,PASS
+KPI-6-02,Consumer / Unique RowIDs,5191,5191,0,0,PASS
+KPI-6-03,Consumer / Total Orders,2586,2586,0,0,PASS
+KPI-6-04,Consumer / Total Customers,409,409,0,0,PASS
+KPI-6-05,Consumer / Total Sales,1161401.3450,1161401.345,0.0000,0.00005,PASS
+KPI-6-06,Consumer / Total Profit,134119.2092,134119.2092,0.0000,0.00005,PASS
+KPI-6-07,Consumer / Total Quantity,19521,19521,0,0,PASS
+KPI-6-08,Consumer / Loss Lines,1003,1003,0,0,PASS
+KPI-6-09,Consumer / Loss Rate,0.19321903294162974378,0.19321903294162973,1.378E-17,1E-12,PASS
+KPI-6-10,Consumer / Profit Margin,0.11548050101491831835,0.11548050101491832,1.65E-18,1E-12,PASS
+KPI-6-11,Consumer / Average Order Value,449.11111562258313998453,449.11111562258316,2.001547E-14,1E-9,PASS
+KPI-6-12,Consumer / Average Discount,0.15814101329223656328,0.15814101329223657,6.72E-18,1E-12,PASS
+KPI-7-01,ZeroDiscount / Total Sales Lines,4798,4798,0,0,PASS
+KPI-7-02,ZeroDiscount / Unique RowIDs,4798,4798,0,0,PASS
+KPI-7-03,ZeroDiscount / Total Orders,2644,2644,0,0,PASS
+KPI-7-04,ZeroDiscount / Total Customers,759,759,0,0,PASS
+KPI-7-05,ZeroDiscount / Total Sales,1087908.4700,1087908.47,0.0000,0.00005,PASS
+KPI-7-06,ZeroDiscount / Total Profit,320987.6032,320987.6032,0.0000,0.00005,PASS
+KPI-7-07,ZeroDiscount / Total Quantity,18267,18267,0,0,PASS
+KPI-7-08,ZeroDiscount / Loss Lines,0,0,0,0,PASS
+KPI-7-09,ZeroDiscount / Loss Rate,0E-20,0,0E-20,1E-12,PASS
+KPI-7-10,ZeroDiscount / Profit Margin,0.29505019222802815387,0.29505019222802814,1.387E-17,1E-12,PASS
+KPI-7-11,ZeroDiscount / Average Order Value,411.46311270801815431164,411.4631127080181,5.431164E-14,1E-9,PASS
+KPI-7-12,ZeroDiscount / Average Discount,0E-20,0,0E-20,1E-12,PASS
+KPI-8-01,StandardClass / Total Sales Lines,5968,5968,0,0,PASS
+KPI-8-02,StandardClass / Unique RowIDs,5968,5968,0,0,PASS
+KPI-8-03,StandardClass / Total Orders,2994,2994,0,0,PASS
+KPI-8-04,StandardClass / Total Customers,774,774,0,0,PASS
+KPI-8-05,StandardClass / Total Sales,1358215.7430,1358215.743,0.0000,0.00005,PASS
+KPI-8-06,StandardClass / Total Profit,164088.7875,164088.7875,0.0000,0.00005,PASS
+KPI-8-07,StandardClass / Total Quantity,22797,22797,0,0,PASS
+KPI-8-08,StandardClass / Loss Lines,1173,1173,0,0,PASS
+KPI-8-09,StandardClass / Loss Rate,0.19654825737265415549,0.19654825737265416,4.51E-18,1E-12,PASS
+KPI-8-10,StandardClass / Profit Margin,0.12081201999438170258,0.12081201999438171,7.42E-18,1E-12,PASS
+KPI-8-11,StandardClass / Average Order Value,453.64587274549098196392,453.645872745491,1.803608E-14,1E-9,PASS
+KPI-8-12,StandardClass / Average Discount,0.16002345844504021447,0.1600234584450402,1.447E-17,1E-12,PASS
+KPI-9-01,NoSales / Total Sales Lines,,,,0,PASS
+KPI-9-02,NoSales / Unique RowIDs,,,,0,PASS
+KPI-9-03,NoSales / Total Orders,,,,0,PASS
+KPI-9-04,NoSales / Total Customers,,,,0,PASS
+KPI-9-05,NoSales / Total Sales,,,,0.00005,PASS
+KPI-9-06,NoSales / Total Profit,,,,0.00005,PASS
+KPI-9-07,NoSales / Total Quantity,,,,0,PASS
+KPI-9-08,NoSales / Loss Lines,,,,0,PASS
+KPI-9-09,NoSales / Loss Rate,,,,1E-12,PASS
+KPI-9-10,NoSales / Profit Margin,,,,1E-12,PASS
+KPI-9-11,NoSales / Average Order Value,,,,1E-9,PASS
+KPI-9-12,NoSales / Average Discount,,,,1E-12,PASS
+COUNT-FactSales,SQL and model row count / FactSales,9994,9994,0,0,PASS
+BASE-FactSales,Warehouse acceptance baseline / FactSales,9994,9994,0,0,PASS
+COUNT-DimDate,SQL and model row count / DimDate,1458,1458,0,0,PASS
+BASE-DimDate,Warehouse acceptance baseline / DimDate,1458,1458,0,0,PASS
+COUNT-DimProduct,SQL and model row count / DimProduct,1894,1894,0,0,PASS
+BASE-DimProduct,Warehouse acceptance baseline / DimProduct,1894,1894,0,0,PASS
+COUNT-DimCustomer,SQL and model row count / DimCustomer,793,793,0,0,PASS
+BASE-DimCustomer,Warehouse acceptance baseline / DimCustomer,793,793,0,0,PASS
+COUNT-DimGeography,SQL and model row count / DimGeography,604,604,0,0,PASS
+BASE-DimGeography,Warehouse acceptance baseline / DimGeography,604,604,0,0,PASS
+COUNT-DimShipMode,SQL and model row count / DimShipMode,4,4,0,0,PASS
+BASE-DimShipMode,Warehouse acceptance baseline / DimShipMode,4,4,0,0,PASS
+COUNT-DimDiscount,SQL and model row count / DimDiscount,12,12,0,0,PASS
+BASE-DimDiscount,Warehouse acceptance baseline / DimDiscount,12,12,0,0,PASS
+ORPHAN-DimDate,Orphan fact rows / DimDate,0,0,0,0,PASS
+BLANK-DimDate,Blank dimension key member / DimDate (contract),0,0,0,0,PASS
+ORPHAN-DimProduct,Orphan fact rows / DimProduct,0,0,0,0,PASS
+BLANK-DimProduct,Blank dimension key member / DimProduct (contract),0,0,0,0,PASS
+ORPHAN-DimCustomer,Orphan fact rows / DimCustomer,0,0,0,0,PASS
+BLANK-DimCustomer,Blank dimension key member / DimCustomer (contract),0,0,0,0,PASS
+ORPHAN-DimGeography,Orphan fact rows / DimGeography,0,0,0,0,PASS
+BLANK-DimGeography,Blank dimension key member / DimGeography (contract),0,0,0,0,PASS
+ORPHAN-DimShipMode,Orphan fact rows / DimShipMode,0,0,0,0,PASS
+BLANK-DimShipMode,Blank dimension key member / DimShipMode (contract),0,0,0,0,PASS
+ORPHAN-DimDiscount,Orphan fact rows / DimDiscount,0,0,0,0,PASS
+BLANK-DimDiscount,Blank dimension key member / DimDiscount (contract),0,0,0,0,PASS
+REL-TOTAL,Active star schema relationship count (contract),6,6,0,0,PASS
+REL-DimDate,DimDate dimension filters FactSales (contract),FactSales.DateKey:Many -> DimDate.DateKey:One / OneDirection / true,FactSales.DateKey:Many -> DimDate.DateKey:One / OneDirection / true,,0,PASS
+REL-DimProduct,DimProduct dimension filters FactSales (contract),FactSales.ProductKey:Many -> DimProduct.ProductKey:One / OneDirection / true,FactSales.ProductKey:Many -> DimProduct.ProductKey:One / OneDirection / true,,0,PASS
+REL-DimCustomer,DimCustomer dimension filters FactSales (contract),FactSales.CustomerKey:Many -> DimCustomer.CustomerKey:One / OneDirection / true,FactSales.CustomerKey:Many -> DimCustomer.CustomerKey:One / OneDirection / true,,0,PASS
+REL-DimGeography,DimGeography dimension filters FactSales (contract),FactSales.GeographyKey:Many -> DimGeography.GeographyKey:One / OneDirection / true,FactSales.GeographyKey:Many -> DimGeography.GeographyKey:One / OneDirection / true,,0,PASS
+REL-DimShipMode,DimShipMode dimension filters FactSales (contract),FactSales.ShipModeKey:Many -> DimShipMode.ShipModeKey:One / OneDirection / true,FactSales.ShipModeKey:Many -> DimShipMode.ShipModeKey:One / OneDirection / true,,0,PASS
+REL-DimDiscount,DimDiscount dimension filters FactSales (contract),FactSales.DiscountKey:Many -> DimDiscount.DiscountKey:One / OneDirection / true,FactSales.DiscountKey:Many -> DimDiscount.DiscountKey:One / OneDirection / true,,0,PASS
+DATA-CustomerRows,CustomerRows,793,793,0,0,PASS
+DATA-CustomerKeys,CustomerKeys,793,793,0,0,PASS
+DATA-BusinessCustomerIDs,BusinessCustomerIDs,793,793,0,0,PASS
+DATA-FirstDate,FirstDate,2014-01-03,2014-01-03,,0,PASS
+DATA-LastDate,LastDate,2017-12-30,2017-12-30,,0,PASS
+DATA-DistinctDates,DistinctDates,1458,1458,0,0,PASS
+DATA-CalendarDays,CalendarDays,1458,1458,0,0,PASS
+SORT-DISCOUNT-1,Discount band order,0%,0%,,0,PASS
+SORT-DISCOUNT-2,Discount band order,"(0%, 20%]","(0%, 20%]",,0,PASS
+SORT-DISCOUNT-3,Discount band order,"(20%, 40%]","(20%, 40%]",,0,PASS
+SORT-DISCOUNT-4,Discount band order,> 40%,> 40%,,0,PASS
+DATE-MARK,DimDate data category and FullDate key (contract),Time / true,Time / true,,0,PASS
+DATE-AUTO,Auto Date/Time disabled (contract),0,0,,0,PASS
+SORT-DISCOUNT-META,DiscountGroup Sort by Column (contract),DiscountGroupSort,DiscountGroupSort,,0,PASS
+TABLES-IMPORT,Exactly seven named tables in Import mode (contract),DimCustomer / DimDate / DimDiscount / DimGeography / DimProduct / DimShipMode / FactSales,DimCustomer / DimDate / DimDiscount / DimGeography / DimProduct / DimShipMode / FactSales,,0,PASS
+TABLES-EXACT,Total model table count (contract),7,7,,0,PASS
+HIER-DimDate,DimDate.Order Calendar level order (contract),Year > Quarter > Month > FullDate,Year > Quarter > Month > FullDate,,0,PASS
+HIER-DimProduct,DimProduct.Product Drilldown level order (contract),Category > SubCategory > ProductName,Category > SubCategory > ProductName,,0,PASS
+HIER-DimGeography,DimGeography.Geography Drilldown level order (contract),Country > Region > State > City,Country > Region > State > City,,0,PASS
+TYPE-FactSales.Sales,FactSales.Sales model type (contract),Decimal,Decimal,,0,PASS
+TYPE-FactSales.Profit,FactSales.Profit model type (contract),Decimal,Decimal,,0,PASS
+TYPE-FactSales.Discount,FactSales.Discount model type (contract),Decimal,Decimal,,0,PASS
+TYPE-FactSales.Quantity,FactSales.Quantity model type (contract),Int64,Int64,,0,PASS
+TYPE-FactSales.IsLoss,FactSales.IsLoss model type (contract),Int64,Int64,,0,PASS
+TYPE-FactSales.RowID,FactSales.RowID model type (contract),Int64,Int64,,0,PASS
+TYPE-FactSales.OrderID,FactSales.OrderID model type (contract),String,String,,0,PASS
+TYPE-DimDate.FullDate,DimDate.FullDate model type (contract),DateTime,DateTime,,0,PASS
+TYPE-DimDate.Year,DimDate.Year model type (contract),Int64,Int64,,0,PASS
+TYPE-DimDate.Quarter,DimDate.Quarter model type (contract),Int64,Int64,,0,PASS
+TYPE-DimDate.Month,DimDate.Month model type (contract),Int64,Int64,,0,PASS
+TYPE-DimDate.YearMonth,DimDate.YearMonth model type (contract),Int64,Int64,,0,PASS
+TYPE-DimDate.YearQuarter,DimDate.YearQuarter model type (contract),Int64,Int64,,0,PASS
+FORMAT-DimDate.Year,DimDate.Year display without digit grouping (contract),0,0,,0,PASS
+FORMAT-DimDate.YearMonth,DimDate.YearMonth display without digit grouping (contract),0,0,,0,PASS
+FORMAT-DimDate.YearQuarter,DimDate.YearQuarter display without digit grouping (contract),0,0,,0,PASS
+MEASURE-01,"Total Sales definition, format, folder and description (contract)","{""expr"":""SUM(FactSales[Sales])"",""format"":""\""$\""#,0.0000;-\""$\""#,0.0000"",""folder"":""Sales and Profit"",""description"":""Sales amount summed across the selected sales lines.""}","{""expr"":""SUM(FactSales[Sales])"",""format"":""\""$\""#,0.0000;-\""$\""#,0.0000"",""folder"":""Sales and Profit"",""description"":""Sales amount summed across the selected sales lines.""}",,0,PASS
+MEASURE-02,"Total Profit definition, format, folder and description (contract)","{""expr"":""SUM(FactSales[Profit])"",""format"":""\""$\""#,0.0000;-\""$\""#,0.0000"",""folder"":""Sales and Profit"",""description"":""Profit amount summed across the selected sales lines.""}","{""expr"":""SUM(FactSales[Profit])"",""format"":""\""$\""#,0.0000;-\""$\""#,0.0000"",""folder"":""Sales and Profit"",""description"":""Profit amount summed across the selected sales lines.""}",,0,PASS
+MEASURE-03,"Total Quantity definition, format, folder and description (contract)","{""expr"":""SUM(FactSales[Quantity])"",""format"":""#,0"",""folder"":""Volume"",""description"":""Units summed across the selected sales lines.""}","{""expr"":""SUM(FactSales[Quantity])"",""format"":""#,0"",""folder"":""Volume"",""description"":""Units summed across the selected sales lines.""}",,0,PASS
+MEASURE-04,"Total Orders definition, format, folder and description (contract)","{""expr"":""DISTINCTCOUNT(FactSales[OrderID])"",""format"":""#,0"",""folder"":""Volume"",""description"":""Distinct source orders represented by the selected fact rows.""}","{""expr"":""DISTINCTCOUNT(FactSales[OrderID])"",""format"":""#,0"",""folder"":""Volume"",""description"":""Distinct source orders represented by the selected fact rows.""}",,0,PASS
+MEASURE-05,"Total Customers definition, format, folder and description (contract)","{""expr"":""DISTINCTCOUNT(FactSales[CustomerKey])"",""format"":""#,0"",""folder"":""Volume"",""description"":""Distinct customers represented by the selected fact rows. CustomerKey maps one-to-one to DimCustomer CustomerID.""}","{""expr"":""DISTINCTCOUNT(FactSales[CustomerKey])"",""format"":""#,0"",""folder"":""Volume"",""description"":""Distinct customers represented by the selected fact rows. CustomerKey maps one-to-one to DimCustomer CustomerID.""}",,0,PASS
+MEASURE-06,"Total Sales Lines definition, format, folder and description (contract)","{""expr"":""COUNTROWS(FactSales)"",""format"":""#,0"",""folder"":""Volume"",""description"":""Count of fact rows in the current filter context.""}","{""expr"":""COUNTROWS(FactSales)"",""format"":""#,0"",""folder"":""Volume"",""description"":""Count of fact rows in the current filter context.""}",,0,PASS
+MEASURE-07,"Loss Lines definition, format, folder and description (contract)","{""expr"":""SUM(FactSales[IsLoss])"",""format"":""#,0"",""folder"":""Loss and Discount"",""description"":""Sales lines with negative profit using the warehouse loss flag.""}","{""expr"":""SUM(FactSales[IsLoss])"",""format"":""#,0"",""folder"":""Loss and Discount"",""description"":""Sales lines with negative profit using the warehouse loss flag.""}",,0,PASS
+MEASURE-08,"Loss Rate definition, format, folder and description (contract)","{""expr"":""DIVIDE([Loss Lines], [Total Sales Lines])"",""format"":""0.00%"",""folder"":""Loss and Discount"",""description"":""Loss lines divided by sales lines in the current filter context. A zero denominator returns blank.""}","{""expr"":""DIVIDE([Loss Lines], [Total Sales Lines])"",""format"":""0.00%"",""folder"":""Loss and Discount"",""description"":""Loss lines divided by sales lines in the current filter context. A zero denominator returns blank.""}",,0,PASS
+MEASURE-09,"Profit Margin definition, format, folder and description (contract)","{""expr"":""DIVIDE([Total Profit], [Total Sales])"",""format"":""0.00%"",""folder"":""Sales and Profit"",""description"":""Aggregated profit divided by aggregated sales in the current filter context. A zero denominator returns blank.""}","{""expr"":""DIVIDE([Total Profit], [Total Sales])"",""format"":""0.00%"",""folder"":""Sales and Profit"",""description"":""Aggregated profit divided by aggregated sales in the current filter context. A zero denominator returns blank.""}",,0,PASS
+MEASURE-10,"Average Order Value definition, format, folder and description (contract)","{""expr"":""DIVIDE(CONVERT([Total Sales], DOUBLE), [Total Orders])"",""format"":""\""$\""#,0.0000;-\""$\""#,0.0000"",""folder"":""Sales and Profit"",""description"":""Aggregated sales divided by distinct orders. A zero denominator returns blank.""}","{""expr"":""DIVIDE(CONVERT([Total Sales], DOUBLE), [Total Orders])"",""format"":""\""$\""#,0.0000;-\""$\""#,0.0000"",""folder"":""Sales and Profit"",""description"":""Aggregated sales divided by distinct orders. A zero denominator returns blank.""}",,0,PASS
+MEASURE-11,"Average Discount definition, format, folder and description (contract)","{""expr"":""DIVIDE(CONVERT(SUM(FactSales[Discount]), DOUBLE), COUNT(FactSales[Discount]))"",""format"":""0.00%"",""folder"":""Loss and Discount"",""description"":""Unweighted arithmetic mean of discount across the selected sales lines.""}","{""expr"":""DIVIDE(CONVERT(SUM(FactSales[Discount]), DOUBLE), COUNT(FactSales[Discount]))"",""format"":""0.00%"",""folder"":""Loss and Discount"",""description"":""Unweighted arithmetic mean of discount across the selected sales lines.""}",,0,PASS
+PARAM-WarehouseServer,Power Query connection parameter WarehouseServer (contract),DESKTOP-03BTI4P\HOANGNGUYEN,DESKTOP-03BTI4P\HOANGNGUYEN,,0,PASS
+PARAM-WarehouseDatabase,Power Query connection parameter WarehouseDatabase (contract),SuperstoreDW,SuperstoreDW,,0,PASS

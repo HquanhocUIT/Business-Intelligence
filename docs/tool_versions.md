@@ -6,8 +6,10 @@
 | Thư viện Python | Khóa `==` trong `requirements.txt` gốc |
 | SQL Server / SSIS / SSAS | Ghi phiên bản thực tế khi làm ngoài workspace; SSAS dùng Multidimensional |
 | Visual Studio / SSDT / SSMS | Ghi phiên bản thực tế của hai máy |
-| Power BI Desktop / Excel | Ghi phiên bản thực tế của hai máy |
-| Nguồn Power BI | Chờ giảng viên xác nhận |
+| Power BI Desktop (Nguyên) | 2.160.1233.0 |
+| Excel | Hai máy ghi phiên bản khi đối chiếu |
+| Nguồn Power BI N6 | SuperstoreDW Import qua Windows Authentication. Nguồn nộp cuối theo xác nhận giảng viên |
+| Tự động hóa Power BI | Modeling MCP 1.0.1 chỉ đọc, Report Authoring CLI 0.5.0, Desktop Bridge CLI 1.1.0 |
 
 | Máy | Python 3.11.x cụ thể | Cài requirements / pip check |
 | --- | --- | --- |

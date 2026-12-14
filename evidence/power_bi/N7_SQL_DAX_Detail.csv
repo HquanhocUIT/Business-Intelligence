@@ -1,0 +1,459 @@
+TestID,Dimension,Group,FilterContext,Metric,SQL,DAX,Difference,Tolerance,Result
+BQ01,d.YearMonth,201401,All data (2014–2017),Sales,14236.8950,14236.895,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201402,All data (2014–2017),Sales,4519.8920,4519.892,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201403,All data (2014–2017),Sales,55691.0090,55691.009,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201404,All data (2014–2017),Sales,28295.3450,28295.345,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201405,All data (2014–2017),Sales,23648.2870,23648.287,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201406,All data (2014–2017),Sales,34595.1276,34595.1276,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201407,All data (2014–2017),Sales,33946.3930,33946.393,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201408,All data (2014–2017),Sales,27909.4685,27909.4685,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201409,All data (2014–2017),Sales,81777.3508,81777.3508,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201410,All data (2014–2017),Sales,31453.3930,31453.393,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201411,All data (2014–2017),Sales,78628.7167,78628.7167,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201412,All data (2014–2017),Sales,69545.6205,69545.6205,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201501,All data (2014–2017),Sales,18174.0756,18174.0756,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201502,All data (2014–2017),Sales,11951.4110,11951.411,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201503,All data (2014–2017),Sales,38726.2520,38726.252,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201504,All data (2014–2017),Sales,34195.2085,34195.2085,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201505,All data (2014–2017),Sales,30131.6865,30131.6865,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201506,All data (2014–2017),Sales,24797.2920,24797.292,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201507,All data (2014–2017),Sales,28765.3250,28765.325,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201508,All data (2014–2017),Sales,36898.3322,36898.3322,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201509,All data (2014–2017),Sales,64595.9180,64595.918,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201510,All data (2014–2017),Sales,31404.9235,31404.9235,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201511,All data (2014–2017),Sales,75972.5635,75972.5635,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201512,All data (2014–2017),Sales,74919.5212,74919.5212,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201601,All data (2014–2017),Sales,18542.4910,18542.491,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201602,All data (2014–2017),Sales,22978.8150,22978.815,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201603,All data (2014–2017),Sales,51715.8750,51715.875,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201604,All data (2014–2017),Sales,38750.0390,38750.039,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201605,All data (2014–2017),Sales,56987.7280,56987.728,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201606,All data (2014–2017),Sales,40344.5340,40344.534,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201607,All data (2014–2017),Sales,39261.9630,39261.963,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201608,All data (2014–2017),Sales,31115.3743,31115.3743,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201609,All data (2014–2017),Sales,73410.0249,73410.0249,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201610,All data (2014–2017),Sales,59687.7450,59687.745,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201611,All data (2014–2017),Sales,79411.9658,79411.9658,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201612,All data (2014–2017),Sales,96999.0430,96999.043,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201701,All data (2014–2017),Sales,43971.3740,43971.374,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201702,All data (2014–2017),Sales,20301.1334,20301.1334,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201703,All data (2014–2017),Sales,58872.3528,58872.3528,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201704,All data (2014–2017),Sales,36521.5361,36521.5361,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201705,All data (2014–2017),Sales,44261.1102,44261.1102,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201706,All data (2014–2017),Sales,52981.7257,52981.7257,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201707,All data (2014–2017),Sales,45264.4160,45264.416,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201708,All data (2014–2017),Sales,63120.8880,63120.888,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201709,All data (2014–2017),Sales,87866.6520,87866.652,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201710,All data (2014–2017),Sales,77776.9232,77776.9232,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201711,All data (2014–2017),Sales,118447.8250,118447.825,0.0000,0.00005,PASS
+BQ01,d.YearMonth,201712,All data (2014–2017),Sales,83829.3188,83829.3188,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20141,All data (2014–2017),Profit,3811.2290,3811.229,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20142,All data (2014–2017),Profit,11204.0692,11204.0692,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20143,All data (2014–2017),Profit,12804.7218,12804.7218,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20144,All data (2014–2017),Profit,21723.9541,21723.9541,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20151,All data (2014–2017),Profit,9264.9416,9264.9416,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20152,All data (2014–2017),Profit,12190.9224,12190.9224,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20153,All data (2014–2017),Profit,16853.6194,16853.6194,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20154,All data (2014–2017),Profit,23309.1203,23309.1203,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20161,All data (2014–2017),Profit,11441.3708,11441.3708,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20162,All data (2014–2017),Profit,16390.3394,16390.3394,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20163,All data (2014–2017),Profit,15823.6048,15823.6048,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20164,All data (2014–2017),Profit,38139.8593,38139.8593,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20171,All data (2014–2017),Profit,23506.2026,23506.2026,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20172,All data (2014–2017),Profit,15499.2085,15499.2085,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20173,All data (2014–2017),Profit,26985.1325,26985.1325,0.0000,0.00005,PASS
+BQ02,d.YearQuarter,20174,All data (2014–2017),Profit,27448.7260,27448.726,0.0000,0.00005,PASS
+BQ03,g.Region,Central,All data (2014–2017),Margin,0.07921628591177563954,0.07921628591177564,4.6E-19,1E-12,PASS
+BQ03,g.Region,East,All data (2014–2017),Margin,0.13483398568882074584,0.13483398568882074,5.84E-18,1E-12,PASS
+BQ03,g.Region,South,All data (2014–2017),Margin,0.11934341609004479849,0.1193434160900448,1.51E-18,1E-12,PASS
+BQ03,g.Region,West,All data (2014–2017),Margin,0.14944831420727201764,0.149448314207272,1.764E-17,1E-12,PASS
+BQ04,g.State,Alabama,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Arizona,All data (2014–2017),Loss,85,85,0,0,PASS
+BQ04,g.State,Arkansas,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,California,All data (2014–2017),Loss,105,105,0,0,PASS
+BQ04,g.State,Colorado,All data (2014–2017),Loss,66,66,0,0,PASS
+BQ04,g.State,Connecticut,All data (2014–2017),Loss,2,2,0,0,PASS
+BQ04,g.State,Delaware,All data (2014–2017),Loss,2,2,0,0,PASS
+BQ04,g.State,District of Columbia,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Florida,All data (2014–2017),Loss,126,126,0,0,PASS
+BQ04,g.State,Georgia,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Idaho,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Illinois,All data (2014–2017),Loss,255,255,0,0,PASS
+BQ04,g.State,Indiana,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Iowa,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Kansas,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Kentucky,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Louisiana,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Maine,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Maryland,All data (2014–2017),Loss,2,2,0,0,PASS
+BQ04,g.State,Massachusetts,All data (2014–2017),Loss,5,5,0,0,PASS
+BQ04,g.State,Michigan,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Minnesota,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Mississippi,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Missouri,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Montana,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Nebraska,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Nevada,All data (2014–2017),Loss,1,1,0,0,PASS
+BQ04,g.State,New Hampshire,All data (2014–2017),Loss,1,1,0,0,PASS
+BQ04,g.State,New Jersey,All data (2014–2017),Loss,2,2,0,0,PASS
+BQ04,g.State,New Mexico,All data (2014–2017),Loss,1,1,0,0,PASS
+BQ04,g.State,New York,All data (2014–2017),Loss,47,47,0,0,PASS
+BQ04,g.State,North Carolina,All data (2014–2017),Loss,68,68,0,0,PASS
+BQ04,g.State,North Dakota,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Ohio,All data (2014–2017),Loss,209,209,0,0,PASS
+BQ04,g.State,Oklahoma,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Oregon,All data (2014–2017),Loss,43,43,0,0,PASS
+BQ04,g.State,Pennsylvania,All data (2014–2017),Loss,278,278,0,0,PASS
+BQ04,g.State,Rhode Island,All data (2014–2017),Loss,4,4,0,0,PASS
+BQ04,g.State,South Carolina,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,South Dakota,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Tennessee,All data (2014–2017),Loss,65,65,0,0,PASS
+BQ04,g.State,Texas,All data (2014–2017),Loss,486,486,0,0,PASS
+BQ04,g.State,Utah,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Vermont,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Virginia,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Washington,All data (2014–2017),Loss,17,17,0,0,PASS
+BQ04,g.State,West Virginia,All data (2014–2017),Loss,1,1,0,0,PASS
+BQ04,g.State,Wisconsin,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ04,g.State,Wyoming,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ05,p.Category,Furniture,All data (2014–2017),Sales,741999.7953,741999.7953,0.0000,0.00005,PASS
+BQ05,p.Category,Office Supplies,All data (2014–2017),Sales,719047.0320,719047.032,0.0000,0.00005,PASS
+BQ05,p.Category,Technology,All data (2014–2017),Sales,836154.0330,836154.033,0.0000,0.00005,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Bookcases,All data (2014–2017),Rate,0.47807017543859649122,0.4780701754385965,8.78E-18,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Bookcases,All data (2014–2017),Loss,109,109,0,0,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Bookcases,All data (2014–2017),Lines,228,228,0,0,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Chairs,All data (2014–2017),Rate,0.38087520259319286871,0.38087520259319285,1.871E-17,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Chairs,All data (2014–2017),Loss,235,235,0,0,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Chairs,All data (2014–2017),Lines,617,617,0,0,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Furnishings,All data (2014–2017),Rate,0.17450365726227795193,0.17450365726227796,8.07E-18,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Furnishings,All data (2014–2017),Loss,167,167,0,0,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Furnishings,All data (2014–2017),Lines,957,957,0,0,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Tables,All data (2014–2017),Rate,0.63636363636363636363,0.6363636363636364,3.637E-17,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Tables,All data (2014–2017),Loss,203,203,0,0,PASS
+BQ06,p.Category × p.SubCategory,Furniture / Tables,All data (2014–2017),Lines,319,319,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Appliances,All data (2014–2017),Rate,0.14377682403433476394,0.14377682403433475,1.394E-17,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Appliances,All data (2014–2017),Loss,67,67,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Appliances,All data (2014–2017),Lines,466,466,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Art,All data (2014–2017),Rate,0E-20,0,0E-20,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Art,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Art,All data (2014–2017),Lines,796,796,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Binders,All data (2014–2017),Rate,0.40249507550886408404,0.4024950755088641,1.596E-17,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Binders,All data (2014–2017),Loss,613,613,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Binders,All data (2014–2017),Lines,1523,1523,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Envelopes,All data (2014–2017),Rate,0E-20,0,0E-20,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Envelopes,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Envelopes,All data (2014–2017),Lines,254,254,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Fasteners,All data (2014–2017),Rate,0.05529953917050691244,0.055299539170506916,3.56E-18,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Fasteners,All data (2014–2017),Loss,12,12,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Fasteners,All data (2014–2017),Lines,217,217,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Labels,All data (2014–2017),Rate,0E-20,0,0E-20,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Labels,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Labels,All data (2014–2017),Lines,364,364,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Paper,All data (2014–2017),Rate,0E-20,0,0E-20,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Paper,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Paper,All data (2014–2017),Lines,1370,1370,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Storage,All data (2014–2017),Rate,0.19030732860520094562,0.19030732860520094,5.62E-18,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Storage,All data (2014–2017),Loss,161,161,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Storage,All data (2014–2017),Lines,846,846,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Supplies,All data (2014–2017),Rate,0.17368421052631578947,0.1736842105263158,1.053E-17,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Supplies,All data (2014–2017),Loss,33,33,0,0,PASS
+BQ06,p.Category × p.SubCategory,Office Supplies / Supplies,All data (2014–2017),Lines,190,190,0,0,PASS
+BQ06,p.Category × p.SubCategory,Technology / Accessories,All data (2014–2017),Rate,0.11741935483870967741,0.11741935483870967,7.41E-18,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Technology / Accessories,All data (2014–2017),Loss,91,91,0,0,PASS
+BQ06,p.Category × p.SubCategory,Technology / Accessories,All data (2014–2017),Lines,775,775,0,0,PASS
+BQ06,p.Category × p.SubCategory,Technology / Copiers,All data (2014–2017),Rate,0E-20,0,0E-20,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Technology / Copiers,All data (2014–2017),Loss,0,0,0,0,PASS
+BQ06,p.Category × p.SubCategory,Technology / Copiers,All data (2014–2017),Lines,68,68,0,0,PASS
+BQ06,p.Category × p.SubCategory,Technology / Machines,All data (2014–2017),Rate,0.38260869565217391304,0.3826086956521739,1.304E-17,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Technology / Machines,All data (2014–2017),Loss,44,44,0,0,PASS
+BQ06,p.Category × p.SubCategory,Technology / Machines,All data (2014–2017),Lines,115,115,0,0,PASS
+BQ06,p.Category × p.SubCategory,Technology / Phones,All data (2014–2017),Rate,0.15298087739032620922,0.1529808773903262,9.22E-18,1E-12,PASS
+BQ06,p.Category × p.SubCategory,Technology / Phones,All data (2014–2017),Loss,136,136,0,0,PASS
+BQ06,p.Category × p.SubCategory,Technology / Phones,All data (2014–2017),Lines,889,889,0,0,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,1 / 0%,All data (2014–2017),Rate,0E-20,0,0E-20,1E-12,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,1 / 0%,All data (2014–2017),Lines,4798,4798,0,0,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,1 / 0%,All data (2014–2017),Profit,320987.6032,320987.6032,0.0000,0.00005,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,1 / 0%,All data (2014–2017),Margin,0.29505019222802815387,0.29505019222802814,1.387E-17,1E-12,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,"2 / (0%, 20%]",All data (2014–2017),Rate,0.13752300815145937417,0.13752300815145937,4.17E-18,1E-12,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,"2 / (0%, 20%]",All data (2014–2017),Lines,3803,3803,0,0,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,"2 / (0%, 20%]",All data (2014–2017),Profit,100785.4745,100785.4745,0.0000,0.00005,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,"2 / (0%, 20%]",All data (2014–2017),Margin,0.11905827121620675245,0.11905827121620675,2.45E-18,1E-12,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,"3 / (20%, 40%]",All data (2014–2017),Rate,0.90217391304347826086,0.9021739130434783,3.914E-17,1E-12,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,"3 / (20%, 40%]",All data (2014–2017),Lines,460,460,0,0,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,"3 / (20%, 40%]",All data (2014–2017),Profit,-35817.4655,-35817.4655,0.0000,0.00005,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,"3 / (20%, 40%]",All data (2014–2017),Margin,-0.15297594211166612772,-0.15297594211166612,7.72E-18,1E-12,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,4 / > 40%,All data (2014–2017),Rate,1.00000000000000000000,1,0E-20,1E-12,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,4 / > 40%,All data (2014–2017),Lines,933,933,0,0,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,4 / > 40%,All data (2014–2017),Profit,-99558.5905,-99558.5905,0.0000,0.00005,PASS
+BQ07,x.DiscountGroupSort × x.DiscountGroup,4 / > 40%,All data (2014–2017),Margin,-0.77397844593438354791,-0.7739784459343836,5.209E-17,1E-12,PASS
+BQ08,x.DiscountGroupSort × x.DiscountGroup,"3 / (20%, 40%]",All years and regions; Category = Furniture; aggregate Total Profit < 0,Profit,-29273.8514,-29273.8514,0.0000,0.00005,PASS
+BQ08,x.DiscountGroupSort × x.DiscountGroup,4 / > 40%,All years and regions; Category = Furniture; aggregate Total Profit < 0,Profit,-25203.9047,-25203.9047,0.0000,0.00005,PASS
+BQ09,c.Segment,Consumer,All data (2014–2017),Profit,134119.2092,134119.2092,0.0000,0.00005,PASS
+BQ09,c.Segment,Corporate,All data (2014–2017),Profit,91979.1340,91979.134,0.0000,0.00005,PASS
+BQ09,c.Segment,Home Office,All data (2014–2017),Profit,60298.6785,60298.6785,0.0000,0.00005,PASS
+BQ10,s.ShipMode,First Class,All data (2014–2017),Orders,787,787,0,0,PASS
+BQ10,s.ShipMode,Same Day,All data (2014–2017),Orders,264,264,0,0,PASS
+BQ10,s.ShipMode,Second Class,All data (2014–2017),Orders,964,964,0,0,PASS
+BQ10,s.ShipMode,Standard Class,All data (2014–2017),Orders,2994,2994,0,0,PASS
+ExcelTimeAll,,,All data (2014–2017),Sales,2297200.8603,2297200.8603,0.0000,0.00005,PASS
+ExcelTimeAll,,,All data (2014–2017),Profit,286397.0217,286397.0217,0.0000,0.00005,PASS
+ExcelTimeYear,d.Year,2014,All data (2014–2017),Sales,484247.4981,484247.4981,0.0000,0.00005,PASS
+ExcelTimeYear,d.Year,2014,All data (2014–2017),Profit,49543.9741,49543.9741,0.0000,0.00005,PASS
+ExcelTimeYear,d.Year,2015,All data (2014–2017),Sales,470532.5090,470532.509,0.0000,0.00005,PASS
+ExcelTimeYear,d.Year,2015,All data (2014–2017),Profit,61618.6037,61618.6037,0.0000,0.00005,PASS
+ExcelTimeYear,d.Year,2016,All data (2014–2017),Sales,609205.5980,609205.598,0.0000,0.00005,PASS
+ExcelTimeYear,d.Year,2016,All data (2014–2017),Profit,81795.1743,81795.1743,0.0000,0.00005,PASS
+ExcelTimeYear,d.Year,2017,All data (2014–2017),Sales,733215.2552,733215.2552,0.0000,0.00005,PASS
+ExcelTimeYear,d.Year,2017,All data (2014–2017),Profit,93439.2696,93439.2696,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2014 / 20141,All data (2014–2017),Sales,74447.7960,74447.796,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2014 / 20141,All data (2014–2017),Profit,3811.2290,3811.229,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2014 / 20142,All data (2014–2017),Sales,86538.7596,86538.7596,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2014 / 20142,All data (2014–2017),Profit,11204.0692,11204.0692,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2014 / 20143,All data (2014–2017),Sales,143633.2123,143633.2123,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2014 / 20143,All data (2014–2017),Profit,12804.7218,12804.7218,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2014 / 20144,All data (2014–2017),Sales,179627.7302,179627.7302,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2014 / 20144,All data (2014–2017),Profit,21723.9541,21723.9541,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2015 / 20151,All data (2014–2017),Sales,68851.7386,68851.7386,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2015 / 20151,All data (2014–2017),Profit,9264.9416,9264.9416,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2015 / 20152,All data (2014–2017),Sales,89124.1870,89124.187,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2015 / 20152,All data (2014–2017),Profit,12190.9224,12190.9224,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2015 / 20153,All data (2014–2017),Sales,130259.5752,130259.5752,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2015 / 20153,All data (2014–2017),Profit,16853.6194,16853.6194,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2015 / 20154,All data (2014–2017),Sales,182297.0082,182297.0082,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2015 / 20154,All data (2014–2017),Profit,23309.1203,23309.1203,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2016 / 20161,All data (2014–2017),Sales,93237.1810,93237.181,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2016 / 20161,All data (2014–2017),Profit,11441.3708,11441.3708,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2016 / 20162,All data (2014–2017),Sales,136082.3010,136082.301,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2016 / 20162,All data (2014–2017),Profit,16390.3394,16390.3394,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2016 / 20163,All data (2014–2017),Sales,143787.3622,143787.3622,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2016 / 20163,All data (2014–2017),Profit,15823.6048,15823.6048,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2016 / 20164,All data (2014–2017),Sales,236098.7538,236098.7538,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2016 / 20164,All data (2014–2017),Profit,38139.8593,38139.8593,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2017 / 20171,All data (2014–2017),Sales,123144.8602,123144.8602,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2017 / 20171,All data (2014–2017),Profit,23506.2026,23506.2026,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2017 / 20172,All data (2014–2017),Sales,133764.3720,133764.372,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2017 / 20172,All data (2014–2017),Profit,15499.2085,15499.2085,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2017 / 20173,All data (2014–2017),Sales,196251.9560,196251.956,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2017 / 20173,All data (2014–2017),Profit,26985.1325,26985.1325,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2017 / 20174,All data (2014–2017),Sales,280054.0670,280054.067,0.0000,0.00005,PASS
+ExcelTimeQuarter,d.Year × d.YearQuarter,2017 / 20174,All data (2014–2017),Profit,27448.7260,27448.726,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20141 / 201401,All data (2014–2017),Sales,14236.8950,14236.895,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20141 / 201401,All data (2014–2017),Profit,2450.1907,2450.1907,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20141 / 201402,All data (2014–2017),Sales,4519.8920,4519.892,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20141 / 201402,All data (2014–2017),Profit,862.3084,862.3084,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20141 / 201403,All data (2014–2017),Sales,55691.0090,55691.009,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20141 / 201403,All data (2014–2017),Profit,498.7299,498.7299,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20142 / 201404,All data (2014–2017),Sales,28295.3450,28295.345,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20142 / 201404,All data (2014–2017),Profit,3488.8352,3488.8352,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20142 / 201405,All data (2014–2017),Sales,23648.2870,23648.287,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20142 / 201405,All data (2014–2017),Profit,2738.7096,2738.7096,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20142 / 201406,All data (2014–2017),Sales,34595.1276,34595.1276,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20142 / 201406,All data (2014–2017),Profit,4976.5244,4976.5244,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20143 / 201407,All data (2014–2017),Sales,33946.3930,33946.393,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20143 / 201407,All data (2014–2017),Profit,-841.4826,-841.4826,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20143 / 201408,All data (2014–2017),Sales,27909.4685,27909.4685,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20143 / 201408,All data (2014–2017),Profit,5318.1050,5318.105,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20143 / 201409,All data (2014–2017),Sales,81777.3508,81777.3508,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20143 / 201409,All data (2014–2017),Profit,8328.0994,8328.0994,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20144 / 201410,All data (2014–2017),Sales,31453.3930,31453.393,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20144 / 201410,All data (2014–2017),Profit,3448.2573,3448.2573,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20144 / 201411,All data (2014–2017),Sales,78628.7167,78628.7167,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20144 / 201411,All data (2014–2017),Profit,9292.1269,9292.1269,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20144 / 201412,All data (2014–2017),Sales,69545.6205,69545.6205,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2014 / 20144 / 201412,All data (2014–2017),Profit,8983.5699,8983.5699,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20151 / 201501,All data (2014–2017),Sales,18174.0756,18174.0756,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20151 / 201501,All data (2014–2017),Profit,-3281.0070,-3281.007,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20151 / 201502,All data (2014–2017),Sales,11951.4110,11951.411,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20151 / 201502,All data (2014–2017),Profit,2813.8508,2813.8508,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20151 / 201503,All data (2014–2017),Sales,38726.2520,38726.252,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20151 / 201503,All data (2014–2017),Profit,9732.0978,9732.0978,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20152 / 201504,All data (2014–2017),Sales,34195.2085,34195.2085,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20152 / 201504,All data (2014–2017),Profit,4187.4962,4187.4962,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20152 / 201505,All data (2014–2017),Sales,30131.6865,30131.6865,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20152 / 201505,All data (2014–2017),Profit,4667.8690,4667.869,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20152 / 201506,All data (2014–2017),Sales,24797.2920,24797.292,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20152 / 201506,All data (2014–2017),Profit,3335.5572,3335.5572,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20153 / 201507,All data (2014–2017),Sales,28765.3250,28765.325,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20153 / 201507,All data (2014–2017),Profit,3288.6483,3288.6483,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20153 / 201508,All data (2014–2017),Sales,36898.3322,36898.3322,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20153 / 201508,All data (2014–2017),Profit,5355.8084,5355.8084,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20153 / 201509,All data (2014–2017),Sales,64595.9180,64595.918,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20153 / 201509,All data (2014–2017),Profit,8209.1627,8209.1627,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20154 / 201510,All data (2014–2017),Sales,31404.9235,31404.9235,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20154 / 201510,All data (2014–2017),Profit,2817.3660,2817.366,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20154 / 201511,All data (2014–2017),Sales,75972.5635,75972.5635,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20154 / 201511,All data (2014–2017),Profit,12474.7884,12474.7884,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20154 / 201512,All data (2014–2017),Sales,74919.5212,74919.5212,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2015 / 20154 / 201512,All data (2014–2017),Profit,8016.9659,8016.9659,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20161 / 201601,All data (2014–2017),Sales,18542.4910,18542.491,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20161 / 201601,All data (2014–2017),Profit,2824.8233,2824.8233,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20161 / 201602,All data (2014–2017),Sales,22978.8150,22978.815,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20161 / 201602,All data (2014–2017),Profit,5004.5795,5004.5795,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20161 / 201603,All data (2014–2017),Sales,51715.8750,51715.875,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20161 / 201603,All data (2014–2017),Profit,3611.9680,3611.968,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20162 / 201604,All data (2014–2017),Sales,38750.0390,38750.039,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20162 / 201604,All data (2014–2017),Profit,2977.8149,2977.8149,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20162 / 201605,All data (2014–2017),Sales,56987.7280,56987.728,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20162 / 201605,All data (2014–2017),Profit,8662.1464,8662.1464,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20162 / 201606,All data (2014–2017),Sales,40344.5340,40344.534,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20162 / 201606,All data (2014–2017),Profit,4750.3781,4750.3781,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20163 / 201607,All data (2014–2017),Sales,39261.9630,39261.963,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20163 / 201607,All data (2014–2017),Profit,4432.8779,4432.8779,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20163 / 201608,All data (2014–2017),Sales,31115.3743,31115.3743,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20163 / 201608,All data (2014–2017),Profit,2062.0693,2062.0693,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20163 / 201609,All data (2014–2017),Sales,73410.0249,73410.0249,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20163 / 201609,All data (2014–2017),Profit,9328.6576,9328.6576,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20164 / 201610,All data (2014–2017),Sales,59687.7450,59687.745,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20164 / 201610,All data (2014–2017),Profit,16243.1425,16243.1425,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20164 / 201611,All data (2014–2017),Sales,79411.9658,79411.9658,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20164 / 201611,All data (2014–2017),Profit,4011.4075,4011.4075,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20164 / 201612,All data (2014–2017),Sales,96999.0430,96999.043,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2016 / 20164 / 201612,All data (2014–2017),Profit,17885.3093,17885.3093,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20171 / 201701,All data (2014–2017),Sales,43971.3740,43971.374,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20171 / 201701,All data (2014–2017),Profit,7140.4391,7140.4391,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20171 / 201702,All data (2014–2017),Sales,20301.1334,20301.1334,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20171 / 201702,All data (2014–2017),Profit,1613.8720,1613.872,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20171 / 201703,All data (2014–2017),Sales,58872.3528,58872.3528,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20171 / 201703,All data (2014–2017),Profit,14751.8915,14751.8915,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20172 / 201704,All data (2014–2017),Sales,36521.5361,36521.5361,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20172 / 201704,All data (2014–2017),Profit,933.2900,933.29,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20172 / 201705,All data (2014–2017),Sales,44261.1102,44261.1102,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20172 / 201705,All data (2014–2017),Profit,6342.5828,6342.5828,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20172 / 201706,All data (2014–2017),Sales,52981.7257,52981.7257,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20172 / 201706,All data (2014–2017),Profit,8223.3357,8223.3357,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20173 / 201707,All data (2014–2017),Sales,45264.4160,45264.416,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20173 / 201707,All data (2014–2017),Profit,6952.6212,6952.6212,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20173 / 201708,All data (2014–2017),Sales,63120.8880,63120.888,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20173 / 201708,All data (2014–2017),Profit,9040.9557,9040.9557,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20173 / 201709,All data (2014–2017),Sales,87866.6520,87866.652,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20173 / 201709,All data (2014–2017),Profit,10991.5556,10991.5556,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20174 / 201710,All data (2014–2017),Sales,77776.9232,77776.9232,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20174 / 201710,All data (2014–2017),Profit,9275.2755,9275.2755,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20174 / 201711,All data (2014–2017),Sales,118447.8250,118447.825,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20174 / 201711,All data (2014–2017),Profit,9690.1037,9690.1037,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20174 / 201712,All data (2014–2017),Sales,83829.3188,83829.3188,0.0000,0.00005,PASS
+ExcelTimeMonth,d.Year × d.YearQuarter × d.YearMonth,2017 / 20174 / 201712,All data (2014–2017),Profit,8483.3468,8483.3468,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / Central,Year 2017,Sales,44522.2712,44522.2712,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / Central,Year 2017,Profit,-1281.2808,-1281.2808,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / Central,Year 2017,Rate,0.66442953020134228187,0.6644295302013423,1.813E-17,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / Central,Year 2017,Loss,99,99,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / Central,Year 2017,Lines,149,149,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / East,Year 2017,Sales,60853.8610,60853.861,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / East,Year 2017,Profit,2180.1244,2180.1244,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / East,Year 2017,Rate,0.28426395939086294416,0.28426395939086296,1.584E-17,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / East,Year 2017,Loss,56,56,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / East,Year 2017,Lines,197,197,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / South,Year 2017,Sales,38305.4255,38305.4255,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / South,Year 2017,Profit,-584.3960,-584.396,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / South,Year 2017,Rate,0.24770642201834862385,0.24770642201834864,1.615E-17,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / South,Year 2017,Loss,27,27,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / South,Year 2017,Lines,109,109,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / West,Year 2017,Sales,71705.7115,71705.7115,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / West,Year 2017,Profit,2703.9437,2703.9437,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / West,Year 2017,Rate,0.22943722943722943722,0.22943722943722944,2.78E-18,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / West,Year 2017,Loss,53,53,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Furniture / West,Year 2017,Lines,231,231,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / Central,Year 2017,Sales,58770.5440,58770.544,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / Central,Year 2017,Profit,85.4777,85.4777,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / Central,Year 2017,Rate,0.26347305389221556886,0.2634730538922156,3.114E-17,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / Central,Year 2017,Loss,132,132,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / Central,Year 2017,Lines,501,501,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / East,Year 2017,Sales,65090.6130,65090.613,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / East,Year 2017,Profit,11749.5203,11749.5203,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / East,Year 2017,Rate,0.14126394052044609665,0.1412639405204461,3.35E-18,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / East,Year 2017,Loss,76,76,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / East,Year 2017,Lines,538,538,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / South,Year 2017,Sales,39772.5120,39772.512,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / South,Year 2017,Profit,5780.4151,5780.4151,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / South,Year 2017,Rate,0.16346153846153846153,0.16346153846153846,1.53E-18,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / South,Year 2017,Loss,51,51,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / South,Year 2017,Lines,312,312,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / West,Year 2017,Sales,82463.5060,82463.506,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / West,Year 2017,Profit,22121.2086,22121.2086,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / West,Year 2017,Rate,0.05683563748079877112,0.05683563748079877,1.12E-18,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / West,Year 2017,Loss,37,37,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Office Supplies / West,Year 2017,Lines,651,651,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Technology / Central,Year 2017,Sales,43805.3130,43805.313,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Technology / Central,Year 2017,Profit,8746.6473,8746.6473,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Technology / Central,Year 2017,Rate,0.12500000000000000000,0.125,0E-20,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Technology / Central,Year 2017,Loss,16,16,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Technology / Central,Year 2017,Lines,128,128,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Technology / East,Year 2017,Sales,87138.4300,87138.43,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Technology / East,Year 2017,Profit,19300.9167,19300.9167,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Technology / East,Year 2017,Rate,0.24193548387096774193,0.24193548387096775,8.07E-18,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Technology / East,Year 2017,Loss,45,45,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Technology / East,Year 2017,Lines,186,186,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Technology / South,Year 2017,Sales,44827.9200,44827.92,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Technology / South,Year 2017,Profit,3652.8888,3652.8888,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Technology / South,Year 2017,Rate,0.12371134020618556701,0.12371134020618557,2.99E-18,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Technology / South,Year 2017,Loss,12,12,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Technology / South,Year 2017,Lines,97,97,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Technology / West,Year 2017,Sales,95959.1480,95959.148,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Technology / West,Year 2017,Profit,18983.8038,18983.8038,0.0000,0.00005,PASS
+Excel2017Cells,p.Category × g.Region,Technology / West,Year 2017,Rate,0.07511737089201877934,0.07511737089201878,6.6E-19,1E-12,PASS
+Excel2017Cells,p.Category × g.Region,Technology / West,Year 2017,Loss,16,16,0,0,PASS
+Excel2017Cells,p.Category × g.Region,Technology / West,Year 2017,Lines,213,213,0,0,PASS
+Excel2017Cat,p.Category,Furniture,Year 2017,Sales,215387.2692,215387.2692,0.0000,0.00005,PASS
+Excel2017Cat,p.Category,Furniture,Year 2017,Profit,3018.3913,3018.3913,0.0000,0.00005,PASS
+Excel2017Cat,p.Category,Furniture,Year 2017,Rate,0.34256559766763848396,0.3425655976676385,1.604E-17,1E-12,PASS
+Excel2017Cat,p.Category,Furniture,Year 2017,Loss,235,235,0,0,PASS
+Excel2017Cat,p.Category,Furniture,Year 2017,Lines,686,686,0,0,PASS
+Excel2017Cat,p.Category,Furniture,Year 2017,Customers,403,403,0,0,PASS
+Excel2017Cat,p.Category,Furniture,Year 2017,Orders,564,564,0,0,PASS
+Excel2017Cat,p.Category,Office Supplies,Year 2017,Sales,246097.1750,246097.175,0.0000,0.00005,PASS
+Excel2017Cat,p.Category,Office Supplies,Year 2017,Profit,39736.6217,39736.6217,0.0000,0.00005,PASS
+Excel2017Cat,p.Category,Office Supplies,Year 2017,Rate,0.14785214785214785214,0.14785214785214784,1.214E-17,1E-12,PASS
+Excel2017Cat,p.Category,Office Supplies,Year 2017,Loss,296,296,0,0,PASS
+Excel2017Cat,p.Category,Office Supplies,Year 2017,Lines,2002,2002,0,0,PASS
+Excel2017Cat,p.Category,Office Supplies,Year 2017,Customers,634,634,0,0,PASS
+Excel2017Cat,p.Category,Office Supplies,Year 2017,Orders,1272,1272,0,0,PASS
+Excel2017Cat,p.Category,Technology,Year 2017,Sales,271730.8110,271730.811,0.0000,0.00005,PASS
+Excel2017Cat,p.Category,Technology,Year 2017,Profit,50684.2566,50684.2566,0.0000,0.00005,PASS
+Excel2017Cat,p.Category,Technology,Year 2017,Rate,0.14262820512820512820,0.14262820512820512,8.20E-18,1E-12,PASS
+Excel2017Cat,p.Category,Technology,Year 2017,Loss,89,89,0,0,PASS
+Excel2017Cat,p.Category,Technology,Year 2017,Lines,624,624,0,0,PASS
+Excel2017Cat,p.Category,Technology,Year 2017,Customers,387,387,0,0,PASS
+Excel2017Cat,p.Category,Technology,Year 2017,Orders,526,526,0,0,PASS
+Excel2017Reg,g.Region,Central,Year 2017,Sales,147098.1282,147098.1282,0.0000,0.00005,PASS
+Excel2017Reg,g.Region,Central,Year 2017,Profit,7550.8442,7550.8442,0.0000,0.00005,PASS
+Excel2017Reg,g.Region,Central,Year 2017,Rate,0.31748071979434447300,0.31748071979434445,2.300E-17,1E-12,PASS
+Excel2017Reg,g.Region,Central,Year 2017,Loss,247,247,0,0,PASS
+Excel2017Reg,g.Region,Central,Year 2017,Lines,778,778,0,0,PASS
+Excel2017Reg,g.Region,East,Year 2017,Sales,213082.9040,213082.904,0.0000,0.00005,PASS
+Excel2017Reg,g.Region,East,Year 2017,Profit,33230.5614,33230.5614,0.0000,0.00005,PASS
+Excel2017Reg,g.Region,East,Year 2017,Rate,0.19218241042345276872,0.19218241042345277,1.28E-18,1E-12,PASS
+Excel2017Reg,g.Region,East,Year 2017,Loss,177,177,0,0,PASS
+Excel2017Reg,g.Region,East,Year 2017,Lines,921,921,0,0,PASS
+Excel2017Reg,g.Region,South,Year 2017,Sales,122905.8575,122905.8575,0.0000,0.00005,PASS
+Excel2017Reg,g.Region,South,Year 2017,Profit,8848.9079,8848.9079,0.0000,0.00005,PASS
+Excel2017Reg,g.Region,South,Year 2017,Rate,0.17374517374517374517,0.17374517374517376,1.483E-17,1E-12,PASS
+Excel2017Reg,g.Region,South,Year 2017,Loss,90,90,0,0,PASS
+Excel2017Reg,g.Region,South,Year 2017,Lines,518,518,0,0,PASS
+Excel2017Reg,g.Region,West,Year 2017,Sales,250128.3655,250128.3655,0.0000,0.00005,PASS
+Excel2017Reg,g.Region,West,Year 2017,Profit,43808.9561,43808.9561,0.0000,0.00005,PASS
+Excel2017Reg,g.Region,West,Year 2017,Rate,0.09680365296803652968,0.09680365296803653,3.2E-19,1E-12,PASS
+Excel2017Reg,g.Region,West,Year 2017,Loss,106,106,0,0,PASS
+Excel2017Reg,g.Region,West,Year 2017,Lines,1095,1095,0,0,PASS
+Excel2017All,,,Year 2017,Sales,733215.2552,733215.2552,0.0000,0.00005,PASS
+Excel2017All,,,Year 2017,Profit,93439.2696,93439.2696,0.0000,0.00005,PASS
+Excel2017All,,,Year 2017,Rate,0.18719806763285024154,0.18719806763285024,1.54E-18,1E-12,PASS
+Excel2017All,,,Year 2017,Loss,620,620,0,0,PASS
+Excel2017All,,,Year 2017,Lines,3312,3312,0,0,PASS
+ExcelShipAll,,,All data (2014–2017),Orders,5009,5009,0,0,PASS
+ProductMargin,p.SubCategory,Accessories,All data (2014–2017),Margin,0.25054699501765793036,0.2505469950176579,3.036E-17,1E-12,PASS
+ProductMargin,p.SubCategory,Appliances,All data (2014–2017),Margin,0.16867516872463857580,0.16867516872463859,1.420E-17,1E-12,PASS
+ProductMargin,p.SubCategory,Art,All data (2014–2017),Margin,0.24071083254740845388,0.24071083254740847,1.612E-17,1E-12,PASS
+ProductMargin,p.SubCategory,Binders,All data (2014–2017),Margin,0.14857360625502239331,0.1485736062550224,6.69E-18,1E-12,PASS
+ProductMargin,p.SubCategory,Bookcases,All data (2014–2017),Margin,-0.03022768203205452227,-0.03022768203205452,2.27E-18,1E-12,PASS
+ProductMargin,p.SubCategory,Chairs,All data (2014–2017),Margin,0.08095673289142762554,0.08095673289142763,4.46E-18,1E-12,PASS
+ProductMargin,p.SubCategory,Copiers,All data (2014–2017),Margin,0.37195584600425752950,0.3719558460042575,2.950E-17,1E-12,PASS
+ProductMargin,p.SubCategory,Envelopes,All data (2014–2017),Margin,0.42267581842200742613,0.4226758184220074,2.613E-17,1E-12,PASS
+ProductMargin,p.SubCategory,Fasteners,All data (2014–2017),Margin,0.31396504291930641342,0.31396504291930644,2.658E-17,1E-12,PASS
+ProductMargin,p.SubCategory,Furnishings,All data (2014–2017),Margin,0.14240357936658834174,0.14240357936658835,8.26E-18,1E-12,PASS
+ProductMargin,p.SubCategory,Labels,All data (2014–2017),Margin,0.44418672222830888736,0.4441867222283089,1.264E-17,1E-12,PASS
+ProductMargin,p.SubCategory,Machines,All data (2014–2017),Margin,0.01788618360909617867,0.01788618360909618,1.33E-18,1E-12,PASS
+ProductMargin,p.SubCategory,Paper,All data (2014–2017),Margin,0.43391837195702515135,0.43391837195702515,1.35E-18,1E-12,PASS
+ProductMargin,p.SubCategory,Phones,All data (2014–2017),Margin,0.13489326988749761694,0.1348932698874976,1.694E-17,1E-12,PASS
+ProductMargin,p.SubCategory,Storage,All data (2014–2017),Margin,0.09506113035847778150,0.09506113035847778,1.50E-18,1E-12,PASS
+ProductMargin,p.SubCategory,Supplies,All data (2014–2017),Margin,-0.02547695227218472274,-0.025476952272184723,2.6E-19,1E-12,PASS
+ProductMargin,p.SubCategory,Tables,All data (2014–2017),Margin,-0.08564460433923847764,-0.08564460433923848,2.36E-18,1E-12,PASS
